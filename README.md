@@ -62,28 +62,6 @@ python3 -m http.server 8891
 
 > `pose/pose.js` is an ES module that imports the bundled three.js (`pose/vendor/three.module.min.js`), so the page must be served over HTTP(S) — opening `index.html` via `file://` will not load the Pose Studio.
 
-## Repository layout
-
-| Path | Purpose |
-| --- | --- |
-| `index.html` | Page shell: fixed header, tag library, composer, About modal, Pose Studio modal |
-| `css/app.css` | Main-screen styles; light / dark theme variables |
-| `js/tags.js` | Generated tag library (50 tabs, 7,763 tags with en + zh) — do not edit by hand |
-| `js/presets.js` | 61 prompt templates, 13 negative presets, 6 combos |
-| `js/app.js` | Main interaction layer: categories, search, selection, weighting, templates, persistence, hover previews |
-| `js/footer.js` | Footer links module (static copy in this repo) |
-| `pose/pose.js` | Pose Studio controller (ES module) |
-| `pose/pose-viewer.js` | three.js viewport: mannequin, FK / IK, undo / redo, mirror, OpenPose / depth / normal export |
-| `pose/pose.css` | Pose Studio styles and responsive breakpoints (1240 / 1080 / 720) |
-| `pose/data/` | Generated data: `pose_presets.js`, `shisei_catalog.js`, `imgprompt_tags.js` |
-| `pose/shisei/` | Shisei line-art gallery (`w300/`, `w600/`, 1,212 webp images) + license |
-| `pose/vendor/` | three.js r160 and upstream LICENSE files |
-| `build/` | Reproducible generator scripts, checks and raw snapshots (not needed at runtime) |
-| `build/pose_assets.py` | Regenerates `pose/data/*.js`, copies Shisei images and licenses from upstream checkouts |
-| `build/check_ui.py`, `build/check_pose.py` | Playwright end-to-end checks (need a local Chrome) |
-| `build/gen_tags.py` + `build/*_prompts.py` | Pipeline that produces `js/tags.js` and `js/presets.js` |
-| `font/` | Self-hosted web fonts |
-
 ## Rebuilding data and running checks
 
 ```bash
