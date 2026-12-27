@@ -22,39 +22,6 @@
 样式、开关逻辑、拖拽逻辑、打赏弹窗混在一起，加一个分类要手工复制上百个 `<div class="tagbutton">`。
 现在拆成数据层 + 样式层 + 交互层，并接入 `site-links` 的公共页脚。
 
-### 目录结构
-
-| 路径 | 作用 |
-| --- | --- |
-| `index.html` | 只剩结构：固定顶栏、标签库、生成区、固定页脚、模板/关于弹窗 |
-| `css/app.css` | 全部样式；浅色/深色主题变量，`--header-h` / `--footer-h` 布局留位 |
-| `js/tags.js` | 标签库数据（50 个分类、7763 条标签，全部带英文 + 中文对照；负面词 106 条、语法片段 67 条、R18 616 条），由脚本生成，不手改 |
-| `js/presets.js` | 提示词模板 55 套（基础 / 风格配方 / 具名预设 / 结构框架 / MJ 主题 / 韩系真人）、负面词预设 13 套、组合长串 6 条 |
-| `js/app.js` | 交互：分类/搜索/已选区拖拽排序/加权/复制/持久化 |
-| `js/footer.js` | 公共页脚，由 `site-links` 生成，不手改 |
-| `build/gen_tags.py` | 从 `build/raw_tags.json` 生成 `js/tags.js`（清洗、去重、改分组名、追加新分类） |
-| `build/additions.py` | 调研整理的新增分类数据（11 类原有 + 摄影风格 / 胶片相机 / 构图机位 / 布光光位） |
-| `build/r18_extra.py` | R18 分类扩充词表（17 个分组，按 Danbooru 命名习惯整理） |
-| `build/r18_scope.py` | R18 收录边界说明：逐类统计收录/未收录与现存条数（`python3 build/r18_scope.py`） |
-| `build/github_prompts.py` | 从 GitHub 开源项目抽取 MJ / CLIP 词表，生成 `build/gh_prompts.json`（9 个分类 / 1765 条） |
-| `build/cn_prompts.py` | 解析 `vendor/paio/zh_CN.yaml`（sd-webui-prompt-all-in-one 中文词典），生成 `build/cn_prompts.json`，按分类并入 |
-| `build/danbooru_prompts.py` | 用 `vendor/db/danbooru.csv` 高频通用词补缺口（带中文名才收），生成 `build/db_prompts.json` |
-| `build/look_prompts.json` | 真人向（韩系 / 写实摄影）补词表，按分类 id 并入主库；条目支持 `neg: true` 标负面词 |
-| `build/zh_fill.py` | 给缺中文的词补对照：人工表 → 库内已有 → 本地缓存 → 在线接口（`--offline` 只走本地），产出 `build/zh_glossary.json` |
-| `build/zh_glossary_manual.json` | 人工中英对照表（颜色 / 光位 / 机位 / 材质 / 流派 / 画材 / 风味 / 艺术家人名等 1,700+ 条） |
-| `build/check_zh.py` | 校验脚本：逐条检查「每条词条都有中文对照」，缺一条即返回非 0 |
-| `build/vendor/` | 开源词表快照：MJ 风格页 21 篇、CLIP 词表 4 份、Danbooru 全量 140,782 行、tagcomplete 质量词表、中文词典 `zh_CN.yaml` |
-| `build/extract.py`、`build/raw_tags.json` | 历史版本标签抽取脚本与原始抽取结果 |
-| `build/check_ui.py`、`build/check_pose.py` | Playwright 自检：控制台报错、交互断言、悬停配图、姿势工坊全流程 |
-| `pose/pose.js` | 姿势工坊交互层（ES module）：预设/关节滑杆/机位画幅/导出/Shisei 图库/IMGPrompt 词库/提示词生成与插入 |
-| `pose/pose-viewer.js` | 姿势工坊 3D 视口（ES module，three.js）：人偶渲染、FK 拖拽、CCD IK、撤销重做、镜像、OpenPose/深度/法线导出 |
-| `pose/pose.css` | 姿势工坊全屏弹层样式与响应式断点（1240 / 1080 / 720） |
-| `pose/data/` | 生成的静态数据：`pose_presets.js`（16 骨骼 / 24 预设 / 7 机位 / 6 画幅）、`shisei_catalog.js`（286 姿势 × 5 机位）、`imgprompt_tags.js`（5040 条中英词条，第 5 位为配图 URL） |
-| `pose/shisei/` | Shisei 线稿图库 `w300/`、`w600/`（各 1212 张 webp）与图片许可 |
-| `pose/vendor/` | `three.module.min.js`（r160）与各上游项目 LICENSE |
-| `build/pose_assets.py` | 从上游仓库快照重新生成 `pose/data/*.js`、复制线稿与许可证（需配合 `--poseref / --shisei / --imgprompt / --openpose / --posethree` 五个目录参数） |
-| `build/check_pose.py` | 姿势工坊 Playwright 自检：3D 渲染、预设、滑杆、拖拽、导出、图库、词库、提示词与插入主提示词 |
-
 ### 常用命令
 
 ```bash
@@ -123,19 +90,6 @@ python3 build/check_pose.py
 顶栏「姿势编辑」打开的全屏弹层：一个离线可用的 3D 姿势编辑台 + 线稿姿势图库 + 英文提示词词库，
 最终产出一段可直接粘贴到 NovelAI / Stable Diffusion（ControlNet OpenPose / Depth）的姿势提示词，
 或一键插入主界面的已选标签。
-
-### 集成来源与许可
-
-| 上游 | 用到了什么 | 许可 |
-| --- | --- | --- |
-| [Termnix-IT/PoseRef](https://github.com/Termnix-IT/PoseRef) | 16 关节骨架与骨骼层级、24 套 Euler 预设、7 个机位、6 种画幅、构图/机位提示词模板与 `[Composition]` 格式、镜像公式 | MIT |
-| [wquguru/Shisei](https://github.com/wquguru/shisei) | 姿势目录（去重后 286 套 × 5 机位 = 1212 张线稿，w300 / w600 两档） | 代码 Apache-2.0 / 图片 CC0-1.0 |
-| [rockbenben/img-prompt](https://github.com/rockbenben/img-prompt) | `prompt-zh.json` 5040 条「英文 / 中文 / 对象 / 子类」词条（内置词库） | MIT |
-| [jtydhr88/pose-three](https://github.com/jtydhr88/pose-three) | CCD IK 解算、FK 拖拽、OpenPose / 深度 / 法线导出思路 | MIT |
-| [ZhUyU1997/open-pose-editor](https://github.com/ZhUyU1997/open-pose-editor) | 关节旋转编辑、撤销重做、导出交互 | MIT |
-| [three.js r160](https://threejs.org) | 3D 渲染（本地 vendor，无 CDN 依赖） | MIT |
-
-许可证副本都在 `pose/vendor/LICENSE-*.txt` 与 `pose/shisei/`。
 
 ### 能做什么
 
