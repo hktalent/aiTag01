@@ -83,21 +83,6 @@ python3 build/check_pose.py
 
 `build/vendor/` holds snapshots of the open datasets used to build the tag list (Danbooru tag CSV, CLIP / Midjourney word lists, sd-webui-prompt-all-in-one Chinese dictionary…). They are only needed when rebuilding data.
 
-## Credits
-
-Pose Studio integrates ideas and data from these open-source projects (license copies ship with the repo):
-
-| Upstream | What was used | License |
-| --- | --- | --- |
-| [Termnix-IT/PoseRef](https://github.com/Termnix-IT/PoseRef) | 16-joint skeleton, 24 Euler pose presets, camera presets, framing copy, prompt template, mirror formula | MIT |
-| [wquguru/shisei](https://github.com/wquguru/shisei) | 286-pose catalogue × 5 view angles (1,212 line-art images) | Code Apache-2.0 / images CC0-1.0 |
-| [rockbenben/img-prompt](https://github.com/rockbenben/img-prompt) | 5,040-entry bilingual dictionary with preview image URLs | MIT |
-| [jtydhr88/pose-three](https://github.com/jtydhr88/pose-three) | CCD IK / FK dragging, OpenPose / depth / normal export approach | MIT |
-| [ZhUyU1997/open-pose-editor](https://github.com/ZhUyU1997/open-pose-editor) | Joint rotation editing, undo / redo, export UX | MIT |
-| [three.js r160](https://threejs.org) | 3D rendering (vendored locally, no CDN needed) | MIT |
-
-Sample preview images are hot-linked from `img.aishort.top` (IMGPrompt's image host) — hover previews need network access; everything else works offline.
-
 ## Notes
 
 - `js/tags.js`, `js/footer.js` and `pose/data/*.js` are generated files.
@@ -106,4 +91,4 @@ Sample preview images are hot-linked from `img.aishort.top` (IMGPrompt's image h
 
 ## License
 
-[MIT](LICENSE) © hktalent. Third-party components keep their own licenses — see `pose/vendor/LICENSE-*.txt`, `pose/shisei/` and the Credits section above.
+[MIT](LICENSE) © hktalent. Third-party components keep their own licenses — see `pose/vendor/LICENSE-*.txt` and `pose/shisei/`.
