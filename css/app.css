@@ -222,6 +222,8 @@ header.topbar {
 }
 .btn.primary:hover { filter: brightness(1.06); color: #fff; }
 .btn.ghost { background: transparent; }
+.btn.chat-link { padding: 0 10px; font-size: 16px; line-height: 1; text-decoration: none; }
+.btn.chat-link:hover { text-decoration: none; }
 .btn.danger { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 35%, var(--line)); }
 .btn.danger:hover { background: var(--danger-soft); color: var(--danger); border-color: color-mix(in srgb, var(--danger) 55%, var(--line)); }
 
