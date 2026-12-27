@@ -1,0 +1,7242 @@
+{
+ "categories": [
+  {
+   "id": "mjstyle",
+   "name": "MJ 风格库",
+   "desc": "MidJourney 风格关键词表（设计风格 / 数字质感 / 题材主题）",
+   "groups": [
+    {
+     "name": "设计风格",
+     "tags": [
+      {
+       "en": "Simple",
+       "zh": ""
+      },
+      {
+       "en": "Simplicity",
+       "zh": ""
+      },
+      {
+       "en": "Basic",
+       "zh": ""
+      },
+      {
+       "en": "Detailed",
+       "zh": ""
+      },
+      {
+       "en": "Hyperdetailed",
+       "zh": ""
+      },
+      {
+       "en": "Ornate",
+       "zh": ""
+      },
+      {
+       "en": "Complex",
+       "zh": ""
+      },
+      {
+       "en": "Complexity",
+       "zh": ""
+      },
+      {
+       "en": "Multiplex",
+       "zh": ""
+      },
+      {
+       "en": "Kolmogorov Complexity",
+       "zh": ""
+      },
+      {
+       "en": "Cluttered",
+       "zh": ""
+      },
+      {
+       "en": "Greeble",
+       "zh": ""
+      },
+      {
+       "en": "Chaotic",
+       "zh": ""
+      },
+      {
+       "en": "Confusing",
+       "zh": ""
+      },
+      {
+       "en": "Incoherent",
+       "zh": ""
+      },
+      {
+       "en": "Intricate",
+       "zh": ""
+      },
+      {
+       "en": "Surface Detail",
+       "zh": ""
+      },
+      {
+       "en": "Intricate Surface Detail",
+       "zh": ""
+      },
+      {
+       "en": "Minimalist",
+       "zh": ""
+      },
+      {
+       "en": "Maximalist",
+       "zh": ""
+      },
+      {
+       "en": "Intricate Maximalism",
+       "zh": ""
+      },
+      {
+       "en": "Flat",
+       "zh": ""
+      },
+      {
+       "en": "Flat Design",
+       "zh": ""
+      },
+      {
+       "en": "Ukiyo-e Flat Design",
+       "zh": ""
+      },
+      {
+       "en": "Isotype",
+       "zh": ""
+      },
+      {
+       "en": "Flat Shading",
+       "zh": ""
+      },
+      {
+       "en": "Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Polka Dot",
+       "zh": ""
+      },
+      {
+       "en": "Pinstripe",
+       "zh": ""
+      },
+      {
+       "en": "Grid",
+       "zh": ""
+      },
+      {
+       "en": "Axis Lines",
+       "zh": ""
+      },
+      {
+       "en": "Checkerboard",
+       "zh": ""
+      },
+      {
+       "en": "Halftone",
+       "zh": ""
+      },
+      {
+       "en": "Camouflage",
+       "zh": ""
+      },
+      {
+       "en": "Damask Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Memphis Pattern",
+       "zh": ""
+      },
+      {
+       "en": "Parametric Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Diffraction Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Voronoi",
+       "zh": ""
+      },
+      {
+       "en": "Zebra Pattern",
+       "zh": ""
+      },
+      {
+       "en": "Tiger Pattern",
+       "zh": ""
+      },
+      {
+       "en": "Cow Pattern",
+       "zh": ""
+      },
+      {
+       "en": "Rorschach",
+       "zh": ""
+      },
+      {
+       "en": "Girih",
+       "zh": ""
+      },
+      {
+       "en": "Girih Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Zellij Patterns",
+       "zh": ""
+      },
+      {
+       "en": "Celtic Maze",
+       "zh": ""
+      },
+      {
+       "en": "Elegant",
+       "zh": ""
+      },
+      {
+       "en": "Elegance",
+       "zh": ""
+      },
+      {
+       "en": "Beauty",
+       "zh": ""
+      },
+      {
+       "en": "Beautiful",
+       "zh": ""
+      },
+      {
+       "en": "Appeal",
+       "zh": ""
+      },
+      {
+       "en": "Appealing",
+       "zh": ""
+      },
+      {
+       "en": "Marvelous",
+       "zh": ""
+      },
+      {
+       "en": "Luxury",
+       "zh": ""
+      },
+      {
+       "en": "Luxurious",
+       "zh": ""
+      },
+      {
+       "en": "Luxe",
+       "zh": ""
+      },
+      {
+       "en": "Low-Quality",
+       "zh": ""
+      },
+      {
+       "en": "Medium-Quality",
+       "zh": ""
+      },
+      {
+       "en": "High-Quality",
+       "zh": ""
+      },
+      {
+       "en": "Ultra-Quality",
+       "zh": ""
+      },
+      {
+       "en": "Ultra Quality",
+       "zh": ""
+      },
+      {
+       "en": "Perfection",
+       "zh": ""
+      },
+      {
+       "en": "Chart",
+       "zh": ""
+      },
+      {
+       "en": "Graph",
+       "zh": ""
+      },
+      {
+       "en": "Diagram",
+       "zh": ""
+      },
+      {
+       "en": "Ideogram",
+       "zh": ""
+      },
+      {
+       "en": "Pictogram",
+       "zh": ""
+      },
+      {
+       "en": "Phase-Space",
+       "zh": ""
+      },
+      {
+       "en": "Feynman Diagram",
+       "zh": ""
+      },
+      {
+       "en": "Map",
+       "zh": ""
+      },
+      {
+       "en": "Schematic",
+       "zh": ""
+      },
+      {
+       "en": "Exploded-View Diagram",
+       "zh": ""
+      },
+      {
+       "en": "Circuit Diagram",
+       "zh": ""
+      },
+      {
+       "en": "Heatmap",
+       "zh": ""
+      },
+      {
+       "en": "20s",
+       "zh": ""
+      },
+      {
+       "en": "20s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1920s Decor",
+       "zh": ""
+      },
+      {
+       "en": "30s",
+       "zh": ""
+      },
+      {
+       "en": "30s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1930s Decor",
+       "zh": ""
+      },
+      {
+       "en": "40s",
+       "zh": ""
+      },
+      {
+       "en": "40s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1940s Decor",
+       "zh": ""
+      },
+      {
+       "en": "50s",
+       "zh": ""
+      },
+      {
+       "en": "50s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1950s Decor",
+       "zh": ""
+      },
+      {
+       "en": "60s",
+       "zh": ""
+      },
+      {
+       "en": "60s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1960s Decor",
+       "zh": ""
+      },
+      {
+       "en": "70s",
+       "zh": ""
+      },
+      {
+       "en": "70s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1970s Decor",
+       "zh": ""
+      },
+      {
+       "en": "80s",
+       "zh": ""
+      },
+      {
+       "en": "80s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1980s Decor",
+       "zh": ""
+      },
+      {
+       "en": "90s",
+       "zh": ""
+      },
+      {
+       "en": "90s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "1990s Decor",
+       "zh": ""
+      },
+      {
+       "en": "Y2K Design",
+       "zh": ""
+      },
+      {
+       "en": "Y2K Pattern",
+       "zh": ""
+      },
+      {
+       "en": "2000s Pattern",
+       "zh": ""
+      },
+      {
+       "en": "2000s Decor",
+       "zh": ""
+      },
+      {
+       "en": "2010s Decor",
+       "zh": ""
+      },
+      {
+       "en": "2020s Decor",
+       "zh": ""
+      },
+      {
+       "en": "1100s",
+       "zh": ""
+      },
+      {
+       "en": "1200s",
+       "zh": ""
+      },
+      {
+       "en": "1300s",
+       "zh": ""
+      },
+      {
+       "en": "1400s",
+       "zh": ""
+      },
+      {
+       "en": "1500s",
+       "zh": ""
+      },
+      {
+       "en": "1600s",
+       "zh": ""
+      },
+      {
+       "en": "1700s",
+       "zh": ""
+      },
+      {
+       "en": "1800s",
+       "zh": ""
+      },
+      {
+       "en": "1900s",
+       "zh": ""
+      },
+      {
+       "en": "1950s",
+       "zh": ""
+      },
+      {
+       "en": "1960s",
+       "zh": ""
+      },
+      {
+       "en": "1970s",
+       "zh": ""
+      },
+      {
+       "en": "1980s",
+       "zh": ""
+      },
+      {
+       "en": "1990s",
+       "zh": ""
+      },
+      {
+       "en": "2000s",
+       "zh": ""
+      },
+      {
+       "en": "2010s",
+       "zh": ""
+      },
+      {
+       "en": "2020s",
+       "zh": ""
+      },
+      {
+       "en": "3000s",
+       "zh": ""
+      },
+      {
+       "en": "4000s",
+       "zh": ""
+      },
+      {
+       "en": "5000s",
+       "zh": ""
+      },
+      {
+       "en": "Morphism",
+       "zh": ""
+      },
+      {
+       "en": "Skeuomorphism",
+       "zh": ""
+      },
+      {
+       "en": "Neumorphism",
+       "zh": ""
+      },
+      {
+       "en": "Neomorphism",
+       "zh": ""
+      },
+      {
+       "en": "Glassmorphism",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "数字与渲染",
+     "tags": [
+      {
+       "en": "8-bit",
+       "zh": ""
+      },
+      {
+       "en": "Pixomondo",
+       "zh": ""
+      },
+      {
+       "en": "Microsoft Paint",
+       "zh": ""
+      },
+      {
+       "en": "MSPaint",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Kid Pix",
+       "zh": ""
+      },
+      {
+       "en": "Photoshop",
+       "zh": ""
+      },
+      {
+       "en": "Adobe Lightroom",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Illustrator",
+       "zh": ""
+      },
+      {
+       "en": "Adobe Premier",
+       "zh": ""
+      },
+      {
+       "en": "After Effects",
+       "zh": ""
+      },
+      {
+       "en": "Adobe Flash",
+       "zh": ""
+      },
+      {
+       "en": "Shockwave Flashplayer",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Paint.NET",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in GIMP",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Photo-Paint-X5",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Aseprite",
+       "zh": ""
+      },
+      {
+       "en": "Drawn in Pyxel Edit",
+       "zh": ""
+      },
+      {
+       "en": "Graphic",
+       "zh": ""
+      },
+      {
+       "en": "Graphics",
+       "zh": ""
+      },
+      {
+       "en": "Picture",
+       "zh": ""
+      },
+      {
+       "en": "Image",
+       "zh": ""
+      },
+      {
+       "en": "Raster",
+       "zh": ""
+      },
+      {
+       "en": "Vector Graphics",
+       "zh": ""
+      },
+      {
+       "en": "Bitmap",
+       "zh": ""
+      },
+      {
+       "en": "Jpeg",
+       "zh": ""
+      },
+      {
+       "en": "Icon",
+       "zh": ""
+      },
+      {
+       "en": "Animated GIF",
+       "zh": ""
+      },
+      {
+       "en": "Video",
+       "zh": ""
+      },
+      {
+       "en": "Render",
+       "zh": ""
+      },
+      {
+       "en": "Rendered",
+       "zh": ""
+      },
+      {
+       "en": "Rendering",
+       "zh": ""
+      },
+      {
+       "en": "3D Model",
+       "zh": ""
+      },
+      {
+       "en": "Precision Rendering",
+       "zh": ""
+      },
+      {
+       "en": "Wiremap",
+       "zh": ""
+      },
+      {
+       "en": "Lowpoly",
+       "zh": ""
+      },
+      {
+       "en": "Pre-Rendered Graphics",
+       "zh": ""
+      },
+      {
+       "en": "Physically Based Rendering",
+       "zh": ""
+      },
+      {
+       "en": "Computational Geometry",
+       "zh": ""
+      },
+      {
+       "en": "Holography",
+       "zh": ""
+      },
+      {
+       "en": "Seamless Texture",
+       "zh": ""
+      },
+      {
+       "en": "Digital Art",
+       "zh": ""
+      },
+      {
+       "en": "Voxel Art",
+       "zh": ""
+      },
+      {
+       "en": "Pixel-Perfect",
+       "zh": ""
+      },
+      {
+       "en": "ASCII",
+       "zh": ""
+      },
+      {
+       "en": "Tilemap",
+       "zh": ""
+      },
+      {
+       "en": "Meme",
+       "zh": ""
+      },
+      {
+       "en": "NFT",
+       "zh": ""
+      },
+      {
+       "en": "Clip Art",
+       "zh": ""
+      },
+      {
+       "en": "Photomontage",
+       "zh": ""
+      },
+      {
+       "en": "Stock Photo",
+       "zh": ""
+      },
+      {
+       "en": "Procedural Texture",
+       "zh": ""
+      },
+      {
+       "en": "Algorithmic Art",
+       "zh": ""
+      },
+      {
+       "en": "Character Design",
+       "zh": ""
+      },
+      {
+       "en": "Character Portrait",
+       "zh": ""
+      },
+      {
+       "en": "Creative Commons Attribution",
+       "zh": ""
+      },
+      {
+       "en": "Dither",
+       "zh": ""
+      },
+      {
+       "en": "Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Floyd-Steinberg Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Bayer-Matrix Dithering",
+       "zh": ""
+      },
+      {
+       "en": "2x2-Bayer-Matrix Dithering",
+       "zh": ""
+      },
+      {
+       "en": "4x4-Bayer-Matrix Dithering",
+       "zh": ""
+      },
+      {
+       "en": "8x8-Bayer-Matrix Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Burkes Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Stucki Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Atkinson Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Jarvis-Judice-Ninke Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Sierra Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Gradient-Based Error-Diffusion Dithering",
+       "zh": ""
+      },
+      {
+       "en": "Interpolation",
+       "zh": ""
+      },
+      {
+       "en": "Bicubic Interpolation",
+       "zh": ""
+      },
+      {
+       "en": "Bilinear Interpolation",
+       "zh": ""
+      },
+      {
+       "en": "Website",
+       "zh": ""
+      },
+      {
+       "en": "Webbrutalism",
+       "zh": ""
+      },
+      {
+       "en": "Geocities",
+       "zh": ""
+      },
+      {
+       "en": "Artstation",
+       "zh": ""
+      },
+      {
+       "en": "Trending on Artstation",
+       "zh": ""
+      },
+      {
+       "en": "Polycount",
+       "zh": ""
+      },
+      {
+       "en": "DeviantArt",
+       "zh": ""
+      },
+      {
+       "en": "Flickr",
+       "zh": ""
+      },
+      {
+       "en": "Behance",
+       "zh": ""
+      },
+      {
+       "en": "Social Media",
+       "zh": ""
+      },
+      {
+       "en": "Art on Instagram",
+       "zh": ""
+      },
+      {
+       "en": "Instagram-Art",
+       "zh": ""
+      },
+      {
+       "en": "Artstation-Art",
+       "zh": ""
+      },
+      {
+       "en": "CGSociety",
+       "zh": ""
+      },
+      {
+       "en": "Pixiv",
+       "zh": ""
+      },
+      {
+       "en": "Unsplash",
+       "zh": ""
+      },
+      {
+       "en": "Google Maps",
+       "zh": ""
+      },
+      {
+       "en": "Flaticon",
+       "zh": ""
+      },
+      {
+       "en": "Glitchcore",
+       "zh": ""
+      },
+      {
+       "en": "Matrix",
+       "zh": ""
+      },
+      {
+       "en": "Glitchy",
+       "zh": ""
+      },
+      {
+       "en": "Glitching",
+       "zh": ""
+      },
+      {
+       "en": "Data Moshing",
+       "zh": ""
+      },
+      {
+       "en": "Datamoshing",
+       "zh": ""
+      },
+      {
+       "en": "Databending",
+       "zh": ""
+      },
+      {
+       "en": "Data Manipulation",
+       "zh": ""
+      },
+      {
+       "en": "Artifacting",
+       "zh": ""
+      },
+      {
+       "en": "Fuzzing",
+       "zh": ""
+      },
+      {
+       "en": "Game",
+       "zh": ""
+      },
+      {
+       "en": "Video Game",
+       "zh": ""
+      },
+      {
+       "en": "Flash Game",
+       "zh": ""
+      },
+      {
+       "en": "HD Mod",
+       "zh": ""
+      },
+      {
+       "en": "Gamercore",
+       "zh": ""
+      },
+      {
+       "en": "Nintencore",
+       "zh": ""
+      },
+      {
+       "en": "Nintendo",
+       "zh": ""
+      },
+      {
+       "en": "Tetris",
+       "zh": ""
+      },
+      {
+       "en": "Tetris Style",
+       "zh": ""
+      },
+      {
+       "en": "Pacman",
+       "zh": ""
+      },
+      {
+       "en": "Pac-Man Style",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "题材主题",
+     "tags": [
+      {
+       "en": "Hyperrealistic",
+       "zh": ""
+      },
+      {
+       "en": "Hyper Real",
+       "zh": ""
+      },
+      {
+       "en": "Photorealism",
+       "zh": ""
+      },
+      {
+       "en": "Realism",
+       "zh": ""
+      },
+      {
+       "en": "Magic Realism",
+       "zh": ""
+      },
+      {
+       "en": "Fantastic Realism",
+       "zh": ""
+      },
+      {
+       "en": "Classical Realism",
+       "zh": ""
+      },
+      {
+       "en": "New Realism",
+       "zh": ""
+      },
+      {
+       "en": "Contemporary Realism",
+       "zh": ""
+      },
+      {
+       "en": "Surreal",
+       "zh": ""
+      },
+      {
+       "en": "Unrealistic",
+       "zh": ""
+      },
+      {
+       "en": "Non-Fiction",
+       "zh": ""
+      },
+      {
+       "en": "Fiction",
+       "zh": ""
+      },
+      {
+       "en": "Imagined",
+       "zh": ""
+      },
+      {
+       "en": "Imaginative",
+       "zh": ""
+      },
+      {
+       "en": "Imagination",
+       "zh": ""
+      },
+      {
+       "en": "Dreamlike",
+       "zh": ""
+      },
+      {
+       "en": "Dreamy",
+       "zh": ""
+      },
+      {
+       "en": "Fever-Dream",
+       "zh": ""
+      },
+      {
+       "en": "Dreampunk",
+       "zh": ""
+      },
+      {
+       "en": "Daydreampunk",
+       "zh": ""
+      },
+      {
+       "en": "Dreamcore",
+       "zh": ""
+      },
+      {
+       "en": "Weirdcore",
+       "zh": ""
+      },
+      {
+       "en": "Worldly",
+       "zh": ""
+      },
+      {
+       "en": "Otherworldly",
+       "zh": ""
+      },
+      {
+       "en": "Unworldly",
+       "zh": ""
+      },
+      {
+       "en": "From Another Realm",
+       "zh": ""
+      },
+      {
+       "en": "Wonderland",
+       "zh": ""
+      },
+      {
+       "en": "Lucid",
+       "zh": ""
+      },
+      {
+       "en": "Ethereal",
+       "zh": ""
+      },
+      {
+       "en": "Ethereality",
+       "zh": ""
+      },
+      {
+       "en": "Anemoiacore",
+       "zh": ""
+      },
+      {
+       "en": "Abstraction",
+       "zh": ""
+      },
+      {
+       "en": "Lyrical Abstraction",
+       "zh": ""
+      },
+      {
+       "en": "Ethereal Fantasy",
+       "zh": ""
+      },
+      {
+       "en": "Fantasy Map",
+       "zh": ""
+      },
+      {
+       "en": "Illusion",
+       "zh": ""
+      },
+      {
+       "en": "Impossible",
+       "zh": ""
+      },
+      {
+       "en": "Nonsense",
+       "zh": ""
+      },
+      {
+       "en": "Intangible",
+       "zh": ""
+      },
+      {
+       "en": "Visual Rhetoric",
+       "zh": ""
+      },
+      {
+       "en": "Visual Exaggeration",
+       "zh": ""
+      },
+      {
+       "en": "Exaggerated",
+       "zh": ""
+      },
+      {
+       "en": "Exaggeration",
+       "zh": ""
+      },
+      {
+       "en": "Retro",
+       "zh": ""
+      },
+      {
+       "en": "Nostalgiacore",
+       "zh": ""
+      },
+      {
+       "en": "Nostalgia",
+       "zh": ""
+      },
+      {
+       "en": "Vintage",
+       "zh": ""
+      },
+      {
+       "en": "Antique",
+       "zh": ""
+      },
+      {
+       "en": "Postcyberpunk",
+       "zh": ""
+      },
+      {
+       "en": "Atompunk",
+       "zh": ""
+      },
+      {
+       "en": "Nanopunk",
+       "zh": ""
+      },
+      {
+       "en": "Raypunk",
+       "zh": ""
+      },
+      {
+       "en": "Rollerwave",
+       "zh": ""
+      },
+      {
+       "en": "Rustic",
+       "zh": ""
+      },
+      {
+       "en": "Rusticcore",
+       "zh": ""
+      },
+      {
+       "en": "Rococopunk",
+       "zh": ""
+      },
+      {
+       "en": "Pre-Historic",
+       "zh": ""
+      },
+      {
+       "en": "Historic",
+       "zh": ""
+      },
+      {
+       "en": "Prehistoricore",
+       "zh": ""
+      },
+      {
+       "en": "Jurassic",
+       "zh": ""
+      },
+      {
+       "en": "Ice Age",
+       "zh": ""
+      },
+      {
+       "en": "Wild West",
+       "zh": ""
+      },
+      {
+       "en": "Modern",
+       "zh": ""
+      },
+      {
+       "en": "Modernismo",
+       "zh": ""
+      },
+      {
+       "en": "Futuristic",
+       "zh": ""
+      },
+      {
+       "en": "Futurism",
+       "zh": ""
+      },
+      {
+       "en": "Future Funk",
+       "zh": ""
+      },
+      {
+       "en": "Cassette Futurism",
+       "zh": ""
+      },
+      {
+       "en": "Afrofuturist",
+       "zh": ""
+      },
+      {
+       "en": "Sci-fi",
+       "zh": ""
+      },
+      {
+       "en": "Alchemy",
+       "zh": ""
+      },
+      {
+       "en": "Terrestrial",
+       "zh": ""
+      },
+      {
+       "en": "Extraterrestrial",
+       "zh": ""
+      },
+      {
+       "en": "Alien",
+       "zh": ""
+      },
+      {
+       "en": "Invaded",
+       "zh": ""
+      },
+      {
+       "en": "Invasion",
+       "zh": ""
+      },
+      {
+       "en": "Aurorae",
+       "zh": ""
+      },
+      {
+       "en": "Auroracore",
+       "zh": ""
+      },
+      {
+       "en": "Aurora Borealis",
+       "zh": ""
+      },
+      {
+       "en": "Magic",
+       "zh": ""
+      },
+      {
+       "en": "Magical",
+       "zh": ""
+      },
+      {
+       "en": "Magicpunk",
+       "zh": ""
+      },
+      {
+       "en": "Spell",
+       "zh": ""
+      },
+      {
+       "en": "Mystic",
+       "zh": ""
+      },
+      {
+       "en": "Mystical",
+       "zh": ""
+      },
+      {
+       "en": "Psychic",
+       "zh": ""
+      },
+      {
+       "en": "Metaphysical",
+       "zh": ""
+      },
+      {
+       "en": "UFO",
+       "zh": ""
+      },
+      {
+       "en": "Lightsaber",
+       "zh": ""
+      },
+      {
+       "en": "Aetherpunk",
+       "zh": ""
+      },
+      {
+       "en": "Decopunk",
+       "zh": ""
+      },
+      {
+       "en": "Dracopunk",
+       "zh": ""
+      },
+      {
+       "en": "Dragoncore",
+       "zh": ""
+      },
+      {
+       "en": "Unicorncore",
+       "zh": ""
+      },
+      {
+       "en": "Fairycore",
+       "zh": ""
+      },
+      {
+       "en": "Fairy Folk",
+       "zh": ""
+      },
+      {
+       "en": "Spriggancore",
+       "zh": ""
+      },
+      {
+       "en": "Angelcore",
+       "zh": ""
+      },
+      {
+       "en": "Supernatural",
+       "zh": ""
+      },
+      {
+       "en": "Cryptidcore",
+       "zh": ""
+      },
+      {
+       "en": "Ghostcore",
+       "zh": ""
+      },
+      {
+       "en": "Spiritcore",
+       "zh": ""
+      },
+      {
+       "en": "Cypernoir",
+       "zh": ""
+      },
+      {
+       "en": "Goblincore",
+       "zh": ""
+      },
+      {
+       "en": "Rangercore",
+       "zh": ""
+      },
+      {
+       "en": "Witchcore",
+       "zh": ""
+      },
+      {
+       "en": "Wizardcore",
+       "zh": ""
+      },
+      {
+       "en": "Magewave",
+       "zh": ""
+      },
+      {
+       "en": "Mythpunk",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "维度与结构",
+     "tags": [
+      {
+       "en": "0-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "0-D",
+       "zh": ""
+      },
+      {
+       "en": "1-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "1-D",
+       "zh": ""
+      },
+      {
+       "en": "2-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "2D",
+       "zh": ""
+      },
+      {
+       "en": "2.5-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "2.5D",
+       "zh": ""
+      },
+      {
+       "en": "3-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "4-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "4D",
+       "zh": ""
+      },
+      {
+       "en": "5-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "5D",
+       "zh": ""
+      },
+      {
+       "en": "Dimensionality",
+       "zh": ""
+      },
+      {
+       "en": "Overdimensional",
+       "zh": ""
+      },
+      {
+       "en": "Underdimensional",
+       "zh": ""
+      },
+      {
+       "en": "Hyperdimensional",
+       "zh": ""
+      },
+      {
+       "en": "Subdimensional",
+       "zh": ""
+      },
+      {
+       "en": "Everdimensional",
+       "zh": ""
+      },
+      {
+       "en": "Omnidimensional",
+       "zh": ""
+      },
+      {
+       "en": "Extradimensional",
+       "zh": ""
+      },
+      {
+       "en": "Beyond-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "Excessively-Dimensional",
+       "zh": ""
+      },
+      {
+       "en": "Alldimensional",
+       "zh": ""
+      },
+      {
+       "en": "Multiverse",
+       "zh": ""
+      },
+      {
+       "en": "Parallel-Universe",
+       "zh": ""
+      },
+      {
+       "en": "Perpendicular-Universe",
+       "zh": ""
+      },
+      {
+       "en": "Hexagonal",
+       "zh": ""
+      },
+      {
+       "en": "Sphere",
+       "zh": ""
+      },
+      {
+       "en": "Klein Bottle",
+       "zh": ""
+      },
+      {
+       "en": "Polygonal",
+       "zh": ""
+      },
+      {
+       "en": "Whirl",
+       "zh": ""
+      },
+      {
+       "en": "Spiraling",
+       "zh": ""
+      },
+      {
+       "en": "Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Hyperbolic Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Euler Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Fermat's Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Logarithmic Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Doyle Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Triskelion",
+       "zh": ""
+      },
+      {
+       "en": "Spiral of Theodorus",
+       "zh": ""
+      },
+      {
+       "en": "Archimedean Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Golden Spiral",
+       "zh": ""
+      },
+      {
+       "en": "Spiral Stairs",
+       "zh": ""
+      },
+      {
+       "en": "Spiral Staircase",
+       "zh": ""
+      },
+      {
+       "en": "Loop-De-Loop",
+       "zh": ""
+      },
+      {
+       "en": "Loopy",
+       "zh": ""
+      },
+      {
+       "en": "Helix",
+       "zh": ""
+      },
+      {
+       "en": "Double-Helix",
+       "zh": ""
+      },
+      {
+       "en": "Twisted",
+       "zh": ""
+      },
+      {
+       "en": "Coiled",
+       "zh": ""
+      },
+      {
+       "en": "Wave",
+       "zh": ""
+      },
+      {
+       "en": "Wavy",
+       "zh": ""
+      },
+      {
+       "en": "Curve",
+       "zh": ""
+      },
+      {
+       "en": "Bezier Curve",
+       "zh": ""
+      },
+      {
+       "en": "Curvaceous",
+       "zh": ""
+      },
+      {
+       "en": "Curvilinear",
+       "zh": ""
+      },
+      {
+       "en": "Sinuous",
+       "zh": ""
+      },
+      {
+       "en": "Curlicue",
+       "zh": ""
+      },
+      {
+       "en": "Ripple",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artmove",
+   "name": "艺术流派·画材",
+   "desc": "艺术运动、绘画媒介与手作技法词表（CLIP Interrogator + MJ 画材页）",
+   "groups": [
+    {
+     "name": "艺术流派",
+     "tags": [
+      {
+       "en": "abstract art",
+       "zh": ""
+      },
+      {
+       "en": "abstract expressionism",
+       "zh": ""
+      },
+      {
+       "en": "abstract illusionism",
+       "zh": ""
+      },
+      {
+       "en": "academic art",
+       "zh": ""
+      },
+      {
+       "en": "action painting",
+       "zh": ""
+      },
+      {
+       "en": "aestheticism",
+       "zh": ""
+      },
+      {
+       "en": "afrofuturism",
+       "zh": ""
+      },
+      {
+       "en": "altermodern",
+       "zh": ""
+      },
+      {
+       "en": "american barbizon school",
+       "zh": ""
+      },
+      {
+       "en": "american impressionism",
+       "zh": ""
+      },
+      {
+       "en": "american realism",
+       "zh": ""
+      },
+      {
+       "en": "american romanticism",
+       "zh": ""
+      },
+      {
+       "en": "american scene painting",
+       "zh": ""
+      },
+      {
+       "en": "analytical art",
+       "zh": ""
+      },
+      {
+       "en": "antipodeans",
+       "zh": ""
+      },
+      {
+       "en": "arabesque",
+       "zh": ""
+      },
+      {
+       "en": "art brut",
+       "zh": ""
+      },
+      {
+       "en": "art informel",
+       "zh": ""
+      },
+      {
+       "en": "art photography",
+       "zh": ""
+      },
+      {
+       "en": "arte povera",
+       "zh": ""
+      },
+      {
+       "en": "arts and crafts movement",
+       "zh": ""
+      },
+      {
+       "en": "ascii art",
+       "zh": ""
+      },
+      {
+       "en": "ashcan school",
+       "zh": ""
+      },
+      {
+       "en": "assemblage",
+       "zh": ""
+      },
+      {
+       "en": "australian tonalism",
+       "zh": ""
+      },
+      {
+       "en": "auto-destructive art",
+       "zh": ""
+      },
+      {
+       "en": "barbizon school",
+       "zh": ""
+      },
+      {
+       "en": "bauhaus",
+       "zh": ""
+      },
+      {
+       "en": "bengal school of art",
+       "zh": ""
+      },
+      {
+       "en": "berlin secession",
+       "zh": ""
+      },
+      {
+       "en": "black arts movement",
+       "zh": ""
+      },
+      {
+       "en": "brutalism",
+       "zh": ""
+      },
+      {
+       "en": "cloisonnism",
+       "zh": ""
+      },
+      {
+       "en": "cobra",
+       "zh": ""
+      },
+      {
+       "en": "color field",
+       "zh": ""
+      },
+      {
+       "en": "computer art",
+       "zh": ""
+      },
+      {
+       "en": "conceptual art",
+       "zh": ""
+      },
+      {
+       "en": "concrete art",
+       "zh": ""
+      },
+      {
+       "en": "constructivism",
+       "zh": ""
+      },
+      {
+       "en": "context art",
+       "zh": ""
+      },
+      {
+       "en": "crayon art",
+       "zh": ""
+      },
+      {
+       "en": "crystal cubism",
+       "zh": ""
+      },
+      {
+       "en": "cubism",
+       "zh": ""
+      },
+      {
+       "en": "cubo-futurism",
+       "zh": ""
+      },
+      {
+       "en": "cynical realism",
+       "zh": ""
+      },
+      {
+       "en": "dada",
+       "zh": ""
+      },
+      {
+       "en": "danube school",
+       "zh": ""
+      },
+      {
+       "en": "dau-al-set",
+       "zh": ""
+      },
+      {
+       "en": "de stijl",
+       "zh": ""
+      },
+      {
+       "en": "deconstructivism",
+       "zh": ""
+      },
+      {
+       "en": "ecological art",
+       "zh": ""
+      },
+      {
+       "en": "environmental art",
+       "zh": ""
+      },
+      {
+       "en": "excessivism",
+       "zh": ""
+      },
+      {
+       "en": "expressionism",
+       "zh": ""
+      },
+      {
+       "en": "fantasy art",
+       "zh": ""
+      },
+      {
+       "en": "fauvism",
+       "zh": ""
+      },
+      {
+       "en": "feminist art",
+       "zh": ""
+      },
+      {
+       "en": "figuration libre",
+       "zh": ""
+      },
+      {
+       "en": "figurative art",
+       "zh": ""
+      },
+      {
+       "en": "figurativism",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "绘画媒介",
+     "tags": [
+      {
+       "en": "a 3D render",
+       "zh": ""
+      },
+      {
+       "en": "a black and white photo",
+       "zh": ""
+      },
+      {
+       "en": "a bronze sculpture",
+       "zh": ""
+      },
+      {
+       "en": "a cartoon",
+       "zh": ""
+      },
+      {
+       "en": "a cave painting",
+       "zh": ""
+      },
+      {
+       "en": "a character portrait",
+       "zh": ""
+      },
+      {
+       "en": "a charcoal drawing",
+       "zh": ""
+      },
+      {
+       "en": "a child's drawing",
+       "zh": ""
+      },
+      {
+       "en": "a color pencil sketch",
+       "zh": ""
+      },
+      {
+       "en": "a colorized photo",
+       "zh": ""
+      },
+      {
+       "en": "a comic book panel",
+       "zh": ""
+      },
+      {
+       "en": "a computer rendering",
+       "zh": ""
+      },
+      {
+       "en": "a cross stitch",
+       "zh": ""
+      },
+      {
+       "en": "a cubist painting",
+       "zh": ""
+      },
+      {
+       "en": "a detailed drawing",
+       "zh": ""
+      },
+      {
+       "en": "a detailed matte painting",
+       "zh": ""
+      },
+      {
+       "en": "a detailed painting",
+       "zh": ""
+      },
+      {
+       "en": "a diagram",
+       "zh": ""
+      },
+      {
+       "en": "a digital painting",
+       "zh": ""
+      },
+      {
+       "en": "a digital rendering",
+       "zh": ""
+      },
+      {
+       "en": "a drawing",
+       "zh": ""
+      },
+      {
+       "en": "a fine art painting",
+       "zh": ""
+      },
+      {
+       "en": "a flemish Baroque",
+       "zh": ""
+      },
+      {
+       "en": "a gouache",
+       "zh": ""
+      },
+      {
+       "en": "a hologram",
+       "zh": ""
+      },
+      {
+       "en": "a hyperrealistic painting",
+       "zh": ""
+      },
+      {
+       "en": "a jigsaw puzzle",
+       "zh": ""
+      },
+      {
+       "en": "a low poly render",
+       "zh": ""
+      },
+      {
+       "en": "a macro photograph",
+       "zh": ""
+      },
+      {
+       "en": "a manga drawing",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "画材与技法",
+     "tags": [
+      {
+       "en": "Drawing",
+       "zh": ""
+      },
+      {
+       "en": "Doodle",
+       "zh": ""
+      },
+      {
+       "en": "Hand-Drawn",
+       "zh": ""
+      },
+      {
+       "en": "Hand-Written",
+       "zh": ""
+      },
+      {
+       "en": "Children's Drawing",
+       "zh": ""
+      },
+      {
+       "en": "Dot Art",
+       "zh": ""
+      },
+      {
+       "en": "Pointillism",
+       "zh": ""
+      },
+      {
+       "en": "Stipple",
+       "zh": ""
+      },
+      {
+       "en": "Line Art",
+       "zh": ""
+      },
+      {
+       "en": "Crosshatch",
+       "zh": ""
+      },
+      {
+       "en": "Caricature",
+       "zh": ""
+      },
+      {
+       "en": "Illustrated-Booklet",
+       "zh": ""
+      },
+      {
+       "en": "Whimsical Illustration",
+       "zh": ""
+      },
+      {
+       "en": "Archaeological Illustration",
+       "zh": ""
+      },
+      {
+       "en": "Assembly Drawing",
+       "zh": ""
+      },
+      {
+       "en": "Illuminated Manuscript",
+       "zh": ""
+      },
+      {
+       "en": "Visual Novel",
+       "zh": ""
+      },
+      {
+       "en": "Graphic Novel",
+       "zh": ""
+      },
+      {
+       "en": "Cartographic",
+       "zh": ""
+      },
+      {
+       "en": "Storyboard",
+       "zh": ""
+      },
+      {
+       "en": "Pencil Art",
+       "zh": ""
+      },
+      {
+       "en": "Graphite",
+       "zh": ""
+      },
+      {
+       "en": "Charcoal Art",
+       "zh": ""
+      },
+      {
+       "en": "Colored Pencil",
+       "zh": ""
+      },
+      {
+       "en": "Grease Pencil",
+       "zh": ""
+      },
+      {
+       "en": "Ink",
+       "zh": ""
+      },
+      {
+       "en": "Calligraphy",
+       "zh": ""
+      },
+      {
+       "en": "Ballpoint Pen",
+       "zh": ""
+      },
+      {
+       "en": "Fountain Pen",
+       "zh": ""
+      },
+      {
+       "en": "Fountain Pen Art",
+       "zh": ""
+      },
+      {
+       "en": "Gel Pen",
+       "zh": ""
+      },
+      {
+       "en": "Conductive Ink",
+       "zh": ""
+      },
+      {
+       "en": "Flexographic Ink",
+       "zh": ""
+      },
+      {
+       "en": "India Ink",
+       "zh": ""
+      },
+      {
+       "en": "Iron Gall Ink",
+       "zh": ""
+      },
+      {
+       "en": "Grease Pen",
+       "zh": ""
+      },
+      {
+       "en": "Marker Art",
+       "zh": ""
+      },
+      {
+       "en": "Dry-Erase Marker",
+       "zh": ""
+      },
+      {
+       "en": "Wet-Erase Marker",
+       "zh": ""
+      },
+      {
+       "en": "Whiteboard",
+       "zh": ""
+      },
+      {
+       "en": "Viscosity Print",
+       "zh": ""
+      },
+      {
+       "en": "Crayon",
+       "zh": ""
+      },
+      {
+       "en": "Chalk",
+       "zh": ""
+      },
+      {
+       "en": "Pastel Art",
+       "zh": ""
+      },
+      {
+       "en": "Blackboard",
+       "zh": ""
+      },
+      {
+       "en": "Chalkboard",
+       "zh": ""
+      },
+      {
+       "en": "Conte",
+       "zh": ""
+      },
+      {
+       "en": "Painting",
+       "zh": ""
+      },
+      {
+       "en": "Hard Edge Painting",
+       "zh": ""
+      },
+      {
+       "en": "Tempera Painting",
+       "zh": ""
+      },
+      {
+       "en": "Watercolor Painting",
+       "zh": ""
+      },
+      {
+       "en": "Gouache Painting",
+       "zh": ""
+      },
+      {
+       "en": "Fresco Painting",
+       "zh": ""
+      },
+      {
+       "en": "Still-Life",
+       "zh": ""
+      },
+      {
+       "en": "Fine Art",
+       "zh": ""
+      },
+      {
+       "en": "Modern Art",
+       "zh": ""
+      },
+      {
+       "en": "Brushwork",
+       "zh": ""
+      },
+      {
+       "en": "Paintwork",
+       "zh": ""
+      },
+      {
+       "en": "Impasto",
+       "zh": ""
+      },
+      {
+       "en": "Encaustic Painting",
+       "zh": ""
+      },
+      {
+       "en": "Gond Painting",
+       "zh": ""
+      },
+      {
+       "en": "Chinese Painting",
+       "zh": ""
+      },
+      {
+       "en": "Ancient Roman Painting",
+       "zh": ""
+      },
+      {
+       "en": "Romanesque Painting",
+       "zh": ""
+      },
+      {
+       "en": "Tibetan Painting",
+       "zh": ""
+      },
+      {
+       "en": "Japanese Painting",
+       "zh": ""
+      },
+      {
+       "en": "Warli Painting",
+       "zh": ""
+      },
+      {
+       "en": "Fayum Portrait",
+       "zh": ""
+      },
+      {
+       "en": "Caravaggio Painting",
+       "zh": ""
+      },
+      {
+       "en": "Madhubani Painting",
+       "zh": ""
+      },
+      {
+       "en": "Kalamkari Painting",
+       "zh": ""
+      },
+      {
+       "en": "Phad Painting",
+       "zh": ""
+      },
+      {
+       "en": "Paper-Marbling",
+       "zh": ""
+      },
+      {
+       "en": "Hydrodipped",
+       "zh": ""
+      },
+      {
+       "en": "Panel Painting",
+       "zh": ""
+      },
+      {
+       "en": "Sand Painting",
+       "zh": ""
+      },
+      {
+       "en": "Plein-Air Painting",
+       "zh": ""
+      },
+      {
+       "en": "Miniature Painting",
+       "zh": ""
+      },
+      {
+       "en": "Artwork",
+       "zh": ""
+      },
+      {
+       "en": "Mural",
+       "zh": ""
+      },
+      {
+       "en": "Street Art",
+       "zh": ""
+      },
+      {
+       "en": "Cave Art",
+       "zh": ""
+      },
+      {
+       "en": "Rock Art",
+       "zh": ""
+      },
+      {
+       "en": "Sandpainting",
+       "zh": ""
+      },
+      {
+       "en": "Easter Egg",
+       "zh": ""
+      },
+      {
+       "en": "Egg Decorating",
+       "zh": ""
+      },
+      {
+       "en": "Paint",
+       "zh": ""
+      },
+      {
+       "en": "Oil Paint",
+       "zh": ""
+      },
+      {
+       "en": "Tempera Paint",
+       "zh": ""
+      },
+      {
+       "en": "Acrylic Paint",
+       "zh": ""
+      },
+      {
+       "en": "Gouache Paint",
+       "zh": ""
+      },
+      {
+       "en": "Wet Paint",
+       "zh": ""
+      },
+      {
+       "en": "Dripping Paint",
+       "zh": ""
+      },
+      {
+       "en": "Splatter Paint",
+       "zh": ""
+      },
+      {
+       "en": "Graffiti",
+       "zh": ""
+      },
+      {
+       "en": "Stencil Graffiti",
+       "zh": ""
+      },
+      {
+       "en": "Graffiti Tag",
+       "zh": ""
+      },
+      {
+       "en": "Airbrush",
+       "zh": ""
+      },
+      {
+       "en": "1980s Airbrush Art",
+       "zh": ""
+      },
+      {
+       "en": "Puffy Paint",
+       "zh": ""
+      },
+      {
+       "en": "Spray",
+       "zh": ""
+      },
+      {
+       "en": "Spray Paint",
+       "zh": ""
+      },
+      {
+       "en": "Glass Paint",
+       "zh": ""
+      },
+      {
+       "en": "Blacklight Paint",
+       "zh": ""
+      },
+      {
+       "en": "Casein Paint",
+       "zh": ""
+      },
+      {
+       "en": "Coffee Paint",
+       "zh": ""
+      },
+      {
+       "en": "Powder Paint",
+       "zh": ""
+      },
+      {
+       "en": "Hypergraphy",
+       "zh": ""
+      },
+      {
+       "en": "Asemic Writing",
+       "zh": ""
+      },
+      {
+       "en": "Typeface",
+       "zh": ""
+      },
+      {
+       "en": "Font",
+       "zh": ""
+      },
+      {
+       "en": "Letters",
+       "zh": ""
+      },
+      {
+       "en": "Written Letters",
+       "zh": ""
+      },
+      {
+       "en": "Written Words",
+       "zh": ""
+      },
+      {
+       "en": "Lexemes",
+       "zh": ""
+      },
+      {
+       "en": "Graphemes",
+       "zh": ""
+      },
+      {
+       "en": "Says",
+       "zh": ""
+      },
+      {
+       "en": "Says Hello",
+       "zh": ""
+      },
+      {
+       "en": "Says 'Hello'",
+       "zh": ""
+      },
+      {
+       "en": "Caption",
+       "zh": ""
+      },
+      {
+       "en": "Print",
+       "zh": ""
+      },
+      {
+       "en": "Printed",
+       "zh": ""
+      },
+      {
+       "en": "3D Printed",
+       "zh": ""
+      },
+      {
+       "en": "Inkjet Printed",
+       "zh": ""
+      },
+      {
+       "en": "Laser Printed",
+       "zh": ""
+      },
+      {
+       "en": "Photolith Film",
+       "zh": ""
+      },
+      {
+       "en": "Album Art",
+       "zh": ""
+      },
+      {
+       "en": "Cover-Art",
+       "zh": ""
+      },
+      {
+       "en": "Newspaper",
+       "zh": ""
+      },
+      {
+       "en": "Newsprint",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjcam",
+   "name": "摄影·机位补充",
+   "desc": "MJ 相机页与视角页：镜头类型、取景方式、画面视角",
+   "groups": [
+    {
+     "name": "拍摄与镜头",
+     "tags": [
+      {
+       "en": "Photography",
+       "zh": ""
+      },
+      {
+       "en": "Closed Composition",
+       "zh": ""
+      },
+      {
+       "en": "Filmic",
+       "zh": ""
+      },
+      {
+       "en": "Dramatic",
+       "zh": ""
+      },
+      {
+       "en": "Glamor Shot",
+       "zh": ""
+      },
+      {
+       "en": "Award Winning Photography",
+       "zh": ""
+      },
+      {
+       "en": "Nightography",
+       "zh": ""
+      },
+      {
+       "en": "Photoshoot",
+       "zh": ""
+      },
+      {
+       "en": "Full Body Portrait",
+       "zh": ""
+      },
+      {
+       "en": "Portraiture",
+       "zh": ""
+      },
+      {
+       "en": "Cinematic Haze",
+       "zh": ""
+      },
+      {
+       "en": "Subject",
+       "zh": ""
+      },
+      {
+       "en": "Pose",
+       "zh": ""
+      },
+      {
+       "en": "Gesture",
+       "zh": ""
+      },
+      {
+       "en": "High-Speed Photograph",
+       "zh": ""
+      },
+      {
+       "en": "Time-Lapse",
+       "zh": ""
+      },
+      {
+       "en": "Claymation",
+       "zh": ""
+      },
+      {
+       "en": "Video Frame Capture",
+       "zh": ""
+      },
+      {
+       "en": "Stop Motion",
+       "zh": ""
+      },
+      {
+       "en": "Stop-Motion Animation Frame",
+       "zh": ""
+      },
+      {
+       "en": "Surveillance",
+       "zh": ""
+      },
+      {
+       "en": "Surveillance Footage",
+       "zh": ""
+      },
+      {
+       "en": "Security Footage",
+       "zh": ""
+      },
+      {
+       "en": "CCTV",
+       "zh": ""
+      },
+      {
+       "en": "Dashcam-Footage",
+       "zh": ""
+      },
+      {
+       "en": "Satellite Imagery",
+       "zh": ""
+      },
+      {
+       "en": "Paparazzi Photography",
+       "zh": ""
+      },
+      {
+       "en": "Wildlife Photography",
+       "zh": ""
+      },
+      {
+       "en": "National Geographic Photo",
+       "zh": ""
+      },
+      {
+       "en": "Editorial Photography",
+       "zh": ""
+      },
+      {
+       "en": "Associated Press Photo",
+       "zh": ""
+      },
+      {
+       "en": "Photojournalism",
+       "zh": ""
+      },
+      {
+       "en": "Action Scene",
+       "zh": ""
+      },
+      {
+       "en": "War Photography",
+       "zh": ""
+      },
+      {
+       "en": "Camcorder Effect",
+       "zh": ""
+      },
+      {
+       "en": "Night Vision",
+       "zh": ""
+      },
+      {
+       "en": "Drone Photography",
+       "zh": ""
+      },
+      {
+       "en": "GoPro Video",
+       "zh": ""
+      },
+      {
+       "en": "Unregistered Hypercam 2",
+       "zh": ""
+      },
+      {
+       "en": "Hyperspectral Imaging",
+       "zh": ""
+      },
+      {
+       "en": "Multispectral Imaging",
+       "zh": ""
+      },
+      {
+       "en": "Schlieren",
+       "zh": ""
+      },
+      {
+       "en": "Disposable Camera Photo",
+       "zh": ""
+      },
+      {
+       "en": "Ektachrome",
+       "zh": ""
+      },
+      {
+       "en": "Instax",
+       "zh": ""
+      },
+      {
+       "en": "Kodak Ektar",
+       "zh": ""
+      },
+      {
+       "en": "Nikon D750",
+       "zh": ""
+      },
+      {
+       "en": "Provia",
+       "zh": ""
+      },
+      {
+       "en": "Velvia",
+       "zh": ""
+      },
+      {
+       "en": "Lomo",
+       "zh": ""
+      },
+      {
+       "en": "Pinhole Photography",
+       "zh": ""
+      },
+      {
+       "en": "CinemaScope",
+       "zh": ""
+      },
+      {
+       "en": "Tri-X 400 TX",
+       "zh": ""
+      },
+      {
+       "en": "Ilford HP5",
+       "zh": ""
+      },
+      {
+       "en": "Photogram",
+       "zh": ""
+      },
+      {
+       "en": "VistaVision",
+       "zh": ""
+      },
+      {
+       "en": "Technirama",
+       "zh": ""
+      },
+      {
+       "en": "Techniscope",
+       "zh": ""
+      },
+      {
+       "en": "Super-35",
+       "zh": ""
+      },
+      {
+       "en": "Panavision",
+       "zh": ""
+      },
+      {
+       "en": "Super-Panavision-70",
+       "zh": ""
+      },
+      {
+       "en": "Cinerama",
+       "zh": ""
+      },
+      {
+       "en": "Kinopanorama",
+       "zh": ""
+      },
+      {
+       "en": "Cinemiracle",
+       "zh": ""
+      },
+      {
+       "en": "Daguerrotype",
+       "zh": ""
+      },
+      {
+       "en": "Ambrotype",
+       "zh": ""
+      },
+      {
+       "en": "Calotype",
+       "zh": ""
+      },
+      {
+       "en": "Tintype",
+       "zh": ""
+      },
+      {
+       "en": "Film-Negative",
+       "zh": ""
+      },
+      {
+       "en": "Full Frame",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 8mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 9.5mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 16mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 17.5mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 28mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 35mm",
+       "zh": ""
+      },
+      {
+       "en": "35mm",
+       "zh": ""
+      },
+      {
+       "en": "Expired 35mm Film",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 65mm",
+       "zh": ""
+      },
+      {
+       "en": "Expired 65mm Film",
+       "zh": ""
+      },
+      {
+       "en": "Shot on 70mm",
+       "zh": ""
+      },
+      {
+       "en": "Shot on IMAX 70mm",
+       "zh": ""
+      },
+      {
+       "en": "15mm Lens",
+       "zh": ""
+      },
+      {
+       "en": "100mm Lens",
+       "zh": ""
+      },
+      {
+       "en": "Macro View",
+       "zh": ""
+      },
+      {
+       "en": "Magnification",
+       "zh": ""
+      },
+      {
+       "en": "100x Magnification",
+       "zh": ""
+      },
+      {
+       "en": "200x Magnification",
+       "zh": ""
+      },
+      {
+       "en": "500x Magnification",
+       "zh": ""
+      },
+      {
+       "en": "1000x Magnification",
+       "zh": ""
+      },
+      {
+       "en": "Microscopic",
+       "zh": ""
+      },
+      {
+       "en": "Electron Microscope",
+       "zh": ""
+      },
+      {
+       "en": "Super-Resolution Microscopy",
+       "zh": ""
+      },
+      {
+       "en": "Telescope",
+       "zh": ""
+      },
+      {
+       "en": "Telescopic",
+       "zh": ""
+      },
+      {
+       "en": "Telescope Photography",
+       "zh": ""
+      },
+      {
+       "en": "360 Panorama",
+       "zh": ""
+      },
+      {
+       "en": "Ultra-Wide Angle",
+       "zh": ""
+      },
+      {
+       "en": "360 Angle",
+       "zh": ""
+      },
+      {
+       "en": "Fisheye Lens Effect",
+       "zh": ""
+      },
+      {
+       "en": "Color-Gel",
+       "zh": ""
+      },
+      {
+       "en": "Filter",
+       "zh": ""
+      },
+      {
+       "en": "Photographic-Filter",
+       "zh": ""
+      },
+      {
+       "en": "Diffusion-Filter",
+       "zh": ""
+      },
+      {
+       "en": "Dichroic-Filter",
+       "zh": ""
+      },
+      {
+       "en": "UV-Filter",
+       "zh": ""
+      },
+      {
+       "en": "Polarization-Filter",
+       "zh": ""
+      },
+      {
+       "en": "Polarizer",
+       "zh": ""
+      },
+      {
+       "en": "Infrared-Filter",
+       "zh": ""
+      },
+      {
+       "en": "Infrared-Cut-Off-Filter",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "视角与构图",
+     "tags": [
+      {
+       "en": "Top-View",
+       "zh": ""
+      },
+      {
+       "en": "Side-View",
+       "zh": ""
+      },
+      {
+       "en": "Satellite-View",
+       "zh": ""
+      },
+      {
+       "en": "Worms-Eye View",
+       "zh": ""
+      },
+      {
+       "en": "View From an Airplane",
+       "zh": ""
+      },
+      {
+       "en": "Closeup",
+       "zh": ""
+      },
+      {
+       "en": "Closeup-View",
+       "zh": ""
+      },
+      {
+       "en": "Extreme Closeup",
+       "zh": ""
+      },
+      {
+       "en": "Epic Wide Shot",
+       "zh": ""
+      },
+      {
+       "en": "Centered-Shot",
+       "zh": ""
+      },
+      {
+       "en": "Selfie",
+       "zh": ""
+      },
+      {
+       "en": "First-Person",
+       "zh": ""
+      },
+      {
+       "en": "First-Person View",
+       "zh": ""
+      },
+      {
+       "en": "Field of View",
+       "zh": ""
+      },
+      {
+       "en": "Third-Person",
+       "zh": ""
+      },
+      {
+       "en": "Third-Person View",
+       "zh": ""
+      },
+      {
+       "en": "Product-View",
+       "zh": ""
+      },
+      {
+       "en": "Perspective Projection",
+       "zh": ""
+      },
+      {
+       "en": "Panini Projection",
+       "zh": ""
+      },
+      {
+       "en": "Miniature Faking",
+       "zh": ""
+      },
+      {
+       "en": "Brenizer Method",
+       "zh": ""
+      },
+      {
+       "en": "Forced Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Aerial Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Isometric",
+       "zh": ""
+      },
+      {
+       "en": "Orthographic",
+       "zh": ""
+      },
+      {
+       "en": "Multiview Projection",
+       "zh": ""
+      },
+      {
+       "en": "Axonometric",
+       "zh": ""
+      },
+      {
+       "en": "Axonometric Projection",
+       "zh": ""
+      },
+      {
+       "en": "Dimetric Projection",
+       "zh": ""
+      },
+      {
+       "en": "Trimetric Projection",
+       "zh": ""
+      },
+      {
+       "en": "Parallel Projection",
+       "zh": ""
+      },
+      {
+       "en": "Oblique Projection",
+       "zh": ""
+      },
+      {
+       "en": "Anamorphosis",
+       "zh": ""
+      },
+      {
+       "en": "Accelerated Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Linear Perspective",
+       "zh": ""
+      },
+      {
+       "en": "One-Point Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Two-Point Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Three-Point Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Curvilinear Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Cylindrical Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Reverse Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Inverse Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Inverted Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Divergent Perspective",
+       "zh": ""
+      },
+      {
+       "en": "Cross-Section",
+       "zh": ""
+      },
+      {
+       "en": "Cutaway",
+       "zh": ""
+      },
+      {
+       "en": "Cutaway-View",
+       "zh": ""
+      },
+      {
+       "en": "Cutaway Drawing",
+       "zh": ""
+      },
+      {
+       "en": "Exploded-View",
+       "zh": ""
+      },
+      {
+       "en": "Exploded-View Drawing",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjlight",
+   "name": "布光补充",
+   "desc": "MJ 灯光页：灯位、光型与光影效果",
+   "groups": [
+    {
+     "name": "灯光类型",
+     "tags": [
+      {
+       "en": "Floodlight",
+       "zh": ""
+      },
+      {
+       "en": "Frontlight",
+       "zh": ""
+      },
+      {
+       "en": "Halfrear Lighting",
+       "zh": ""
+      },
+      {
+       "en": "Backlight",
+       "zh": ""
+      },
+      {
+       "en": "Rim Lights",
+       "zh": ""
+      },
+      {
+       "en": "Marquee",
+       "zh": ""
+      },
+      {
+       "en": "Strobe",
+       "zh": ""
+      },
+      {
+       "en": "Strobe Light",
+       "zh": ""
+      },
+      {
+       "en": "Stroboscope",
+       "zh": ""
+      },
+      {
+       "en": "Flickering Light",
+       "zh": ""
+      },
+      {
+       "en": "Bubble Light",
+       "zh": ""
+      },
+      {
+       "en": "Dim",
+       "zh": ""
+      },
+      {
+       "en": "Dim Lighting",
+       "zh": ""
+      },
+      {
+       "en": "Dark Lighting",
+       "zh": ""
+      },
+      {
+       "en": "Bright",
+       "zh": ""
+      },
+      {
+       "en": "Ultrabright",
+       "zh": ""
+      },
+      {
+       "en": "Blinding Light",
+       "zh": ""
+      },
+      {
+       "en": "Rays of Shimmering Light",
+       "zh": ""
+      },
+      {
+       "en": "Godrays",
+       "zh": ""
+      },
+      {
+       "en": "Artificial Lighting",
+       "zh": ""
+      },
+      {
+       "en": "Direct Sunlight",
+       "zh": ""
+      },
+      {
+       "en": "Sunshine Ray",
+       "zh": ""
+      },
+      {
+       "en": "Sunshaft",
+       "zh": ""
+      },
+      {
+       "en": "Moonbeams",
+       "zh": ""
+      },
+      {
+       "en": "Waning Light",
+       "zh": ""
+      },
+      {
+       "en": "Radiant Light",
+       "zh": ""
+      },
+      {
+       "en": "Incandescent",
+       "zh": ""
+      },
+      {
+       "en": "Fluorescent",
+       "zh": ""
+      },
+      {
+       "en": "CFL",
+       "zh": ""
+      },
+      {
+       "en": "CFL Light",
+       "zh": ""
+      },
+      {
+       "en": "Torch",
+       "zh": ""
+      },
+      {
+       "en": "Torch Light",
+       "zh": ""
+      },
+      {
+       "en": "Northern Lights",
+       "zh": ""
+      },
+      {
+       "en": "Tesla Coil",
+       "zh": ""
+      },
+      {
+       "en": "Electric Arc",
+       "zh": ""
+      },
+      {
+       "en": "Glow Stick",
+       "zh": ""
+      },
+      {
+       "en": "Blacklight",
+       "zh": ""
+      },
+      {
+       "en": "Laser",
+       "zh": ""
+      },
+      {
+       "en": "Laser Light Show",
+       "zh": ""
+      },
+      {
+       "en": "Dye-Laser",
+       "zh": ""
+      },
+      {
+       "en": "Ion-Laser",
+       "zh": ""
+      },
+      {
+       "en": "Gas-Laser",
+       "zh": ""
+      },
+      {
+       "en": "Gobo",
+       "zh": ""
+      },
+      {
+       "en": "Gobo Light",
+       "zh": ""
+      },
+      {
+       "en": "Halogen",
+       "zh": ""
+      },
+      {
+       "en": "Argon Flash",
+       "zh": ""
+      },
+      {
+       "en": "Lantern",
+       "zh": ""
+      },
+      {
+       "en": "Schwarz Lantern",
+       "zh": ""
+      },
+      {
+       "en": "Coleman Lantern",
+       "zh": ""
+      },
+      {
+       "en": "Flare",
+       "zh": ""
+      },
+      {
+       "en": "Ember Light",
+       "zh": ""
+      },
+      {
+       "en": "Edison Bulb",
+       "zh": ""
+      },
+      {
+       "en": "Nightlight",
+       "zh": ""
+      },
+      {
+       "en": "Christmas Lights",
+       "zh": ""
+      },
+      {
+       "en": "Optical Fiber",
+       "zh": ""
+      },
+      {
+       "en": "Electroluminescent Wire",
+       "zh": ""
+      },
+      {
+       "en": "Electromagnetic Spectrum",
+       "zh": ""
+      },
+      {
+       "en": "Infrared",
+       "zh": ""
+      },
+      {
+       "en": "Ultraviolet",
+       "zh": ""
+      },
+      {
+       "en": "UV",
+       "zh": ""
+      },
+      {
+       "en": "X-Ray",
+       "zh": ""
+      },
+      {
+       "en": "Lightspeed",
+       "zh": ""
+      },
+      {
+       "en": "Nightclub",
+       "zh": ""
+      },
+      {
+       "en": "Glowing Radioactivity",
+       "zh": ""
+      },
+      {
+       "en": "Nuclear Waste",
+       "zh": ""
+      },
+      {
+       "en": "Glowing Nuclear Waste",
+       "zh": ""
+      },
+      {
+       "en": "Flash-Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Flashtube",
+       "zh": ""
+      },
+      {
+       "en": "Incandescent Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Fluorescent Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Plasma Globe",
+       "zh": ""
+      },
+      {
+       "en": "Plasma Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Lava Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Crackle Tube",
+       "zh": ""
+      },
+      {
+       "en": "Halogen Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Neon Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Xenon Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Krypton Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Argon Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Helium Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Carbide Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Argand Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Diya Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Arc Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Gas Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Gas Mantle",
+       "zh": ""
+      },
+      {
+       "en": "Kerosene Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Tilley Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Oil Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Mercury-Vapor Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Metal-Halide Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Sodium-Vapor Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Sulfur Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Hollow-Cathode Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Electrodeless Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Nixie Tube",
+       "zh": ""
+      },
+      {
+       "en": "Rubens-Tube",
+       "zh": ""
+      },
+      {
+       "en": "Vacuum Tube Lamp",
+       "zh": ""
+      },
+      {
+       "en": "Geissler Tube",
+       "zh": ""
+      },
+      {
+       "en": "Dekatron",
+       "zh": ""
+      },
+      {
+       "en": "7 Segment Display",
+       "zh": ""
+      },
+      {
+       "en": "Dot Matrix Display",
+       "zh": ""
+      },
+      {
+       "en": "Electroluminescent Display",
+       "zh": ""
+      },
+      {
+       "en": "CRT",
+       "zh": ""
+      },
+      {
+       "en": "Vacuum Fluorescent Display",
+       "zh": ""
+      },
+      {
+       "en": "Phosphor Display",
+       "zh": ""
+      },
+      {
+       "en": "LCD",
+       "zh": ""
+      },
+      {
+       "en": "LED",
+       "zh": ""
+      },
+      {
+       "en": "OLED",
+       "zh": ""
+      },
+      {
+       "en": "AMOLED",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjmat",
+   "name": "材质·表面",
+   "desc": "MJ 材质页与材料属性页：材质、表面处理与光学属性",
+   "groups": [
+    {
+     "name": "材质",
+     "tags": [
+      {
+       "en": "Wooden",
+       "zh": ""
+      },
+      {
+       "en": "Plywood",
+       "zh": ""
+      },
+      {
+       "en": "Particle-Board",
+       "zh": ""
+      },
+      {
+       "en": "Hardboard",
+       "zh": ""
+      },
+      {
+       "en": "Lumber",
+       "zh": ""
+      },
+      {
+       "en": "Planks",
+       "zh": ""
+      },
+      {
+       "en": "Wooden Planks",
+       "zh": ""
+      },
+      {
+       "en": "Cork",
+       "zh": ""
+      },
+      {
+       "en": "Sawdust",
+       "zh": ""
+      },
+      {
+       "en": "Nailed-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Wood Veneer",
+       "zh": ""
+      },
+      {
+       "en": "Spalting",
+       "zh": ""
+      },
+      {
+       "en": "Petrified Wood",
+       "zh": ""
+      },
+      {
+       "en": "Oak-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Maple-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Acacia-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Pine-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Cherry-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Birch-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Cedar-Wood",
+       "zh": ""
+      },
+      {
+       "en": "Wood-Stain",
+       "zh": ""
+      },
+      {
+       "en": "Wooden Fence",
+       "zh": ""
+      },
+      {
+       "en": "Containerboard",
+       "zh": ""
+      },
+      {
+       "en": "Cardboard",
+       "zh": ""
+      },
+      {
+       "en": "Corrugated Fiberboard",
+       "zh": ""
+      },
+      {
+       "en": "Paperboard",
+       "zh": ""
+      },
+      {
+       "en": "Cardstock",
+       "zh": ""
+      },
+      {
+       "en": "Paper",
+       "zh": ""
+      },
+      {
+       "en": "Construction Paper",
+       "zh": ""
+      },
+      {
+       "en": "Tracing Paper",
+       "zh": ""
+      },
+      {
+       "en": "Glassine",
+       "zh": ""
+      },
+      {
+       "en": "Post-It Note",
+       "zh": ""
+      },
+      {
+       "en": "Tissue Paper",
+       "zh": ""
+      },
+      {
+       "en": "Graph Paper",
+       "zh": ""
+      },
+      {
+       "en": "Kraft Paper",
+       "zh": ""
+      },
+      {
+       "en": "Tissue",
+       "zh": ""
+      },
+      {
+       "en": "Tissues",
+       "zh": ""
+      },
+      {
+       "en": "Wove Paper",
+       "zh": ""
+      },
+      {
+       "en": "Lokta Paper",
+       "zh": ""
+      },
+      {
+       "en": "Washi",
+       "zh": ""
+      },
+      {
+       "en": "Vellum",
+       "zh": ""
+      },
+      {
+       "en": "Papyrus",
+       "zh": ""
+      },
+      {
+       "en": "Ancient Egyptian Papyri",
+       "zh": ""
+      },
+      {
+       "en": "Manuscript Paper",
+       "zh": ""
+      },
+      {
+       "en": "Medieval Parchment",
+       "zh": ""
+      },
+      {
+       "en": "Toilet Paper",
+       "zh": ""
+      },
+      {
+       "en": "Paper Towel",
+       "zh": ""
+      },
+      {
+       "en": "Hemp Fiber",
+       "zh": ""
+      },
+      {
+       "en": "Tar Paper",
+       "zh": ""
+      },
+      {
+       "en": "Seed Paper",
+       "zh": ""
+      },
+      {
+       "en": "Stone",
+       "zh": ""
+      },
+      {
+       "en": "Cobblestone",
+       "zh": ""
+      },
+      {
+       "en": "Pebbles",
+       "zh": ""
+      },
+      {
+       "en": "Rock",
+       "zh": ""
+      },
+      {
+       "en": "Rocky",
+       "zh": ""
+      },
+      {
+       "en": "Bedrock",
+       "zh": ""
+      },
+      {
+       "en": "Sandstone",
+       "zh": ""
+      },
+      {
+       "en": "Basalt",
+       "zh": ""
+      },
+      {
+       "en": "Flint",
+       "zh": ""
+      },
+      {
+       "en": "Gypsum",
+       "zh": ""
+      },
+      {
+       "en": "Borax",
+       "zh": ""
+      },
+      {
+       "en": "Granite",
+       "zh": ""
+      },
+      {
+       "en": "Diorite",
+       "zh": ""
+      },
+      {
+       "en": "Andesite",
+       "zh": ""
+      },
+      {
+       "en": "Coal",
+       "zh": ""
+      },
+      {
+       "en": "Sulfur",
+       "zh": ""
+      },
+      {
+       "en": "Slag",
+       "zh": ""
+      },
+      {
+       "en": "Slate",
+       "zh": ""
+      },
+      {
+       "en": "Limestone",
+       "zh": ""
+      },
+      {
+       "en": "Sodalime",
+       "zh": ""
+      },
+      {
+       "en": "Travertine",
+       "zh": ""
+      },
+      {
+       "en": "Carbon Fiber",
+       "zh": ""
+      },
+      {
+       "en": "Graphene",
+       "zh": ""
+      },
+      {
+       "en": "Carbon Nanotubes",
+       "zh": ""
+      },
+      {
+       "en": "Sidewalk",
+       "zh": ""
+      },
+      {
+       "en": "Asphalt",
+       "zh": ""
+      },
+      {
+       "en": "Road",
+       "zh": ""
+      },
+      {
+       "en": "Stone Tablet",
+       "zh": ""
+      },
+      {
+       "en": "Terracotta",
+       "zh": ""
+      },
+      {
+       "en": "Pottery",
+       "zh": ""
+      },
+      {
+       "en": "Enamel",
+       "zh": ""
+      },
+      {
+       "en": "Tile",
+       "zh": ""
+      },
+      {
+       "en": "Fossil",
+       "zh": ""
+      },
+      {
+       "en": "Meteorite",
+       "zh": ""
+      },
+      {
+       "en": "Fluorescent Dugway Geode",
+       "zh": ""
+      },
+      {
+       "en": "Metallic",
+       "zh": ""
+      },
+      {
+       "en": "Liquid Metal",
+       "zh": ""
+      },
+      {
+       "en": "Foil",
+       "zh": ""
+      },
+      {
+       "en": "Rusty",
+       "zh": ""
+      },
+      {
+       "en": "Tarnish",
+       "zh": ""
+      },
+      {
+       "en": "Pewter",
+       "zh": ""
+      },
+      {
+       "en": "Tin",
+       "zh": ""
+      },
+      {
+       "en": "Aluminum",
+       "zh": ""
+      },
+      {
+       "en": "Brushed Aluminum",
+       "zh": ""
+      },
+      {
+       "en": "Bronze",
+       "zh": ""
+      },
+      {
+       "en": "Brass",
+       "zh": ""
+      },
+      {
+       "en": "Tarnished Brass",
+       "zh": ""
+      },
+      {
+       "en": "Iron",
+       "zh": ""
+      },
+      {
+       "en": "Wrought Iron",
+       "zh": ""
+      },
+      {
+       "en": "Steel",
+       "zh": ""
+      },
+      {
+       "en": "Stainless Steel",
+       "zh": ""
+      },
+      {
+       "en": "Damascus Steel",
+       "zh": ""
+      },
+      {
+       "en": "Titanium",
+       "zh": ""
+      },
+      {
+       "en": "Anodized Titanium",
+       "zh": ""
+      },
+      {
+       "en": "Damascus Titanium",
+       "zh": ""
+      },
+      {
+       "en": "Sterling Silver",
+       "zh": ""
+      },
+      {
+       "en": "Sterling",
+       "zh": ""
+      },
+      {
+       "en": "Tarnished Silver",
+       "zh": ""
+      },
+      {
+       "en": "Rose-Gold",
+       "zh": ""
+      },
+      {
+       "en": "Tarnished Gold",
+       "zh": ""
+      },
+      {
+       "en": "Platinum",
+       "zh": ""
+      },
+      {
+       "en": "Chromium",
+       "zh": ""
+      },
+      {
+       "en": "Bismuth",
+       "zh": ""
+      },
+      {
+       "en": "Bismuth Crystals",
+       "zh": ""
+      },
+      {
+       "en": "Liquid Bismuth",
+       "zh": ""
+      },
+      {
+       "en": "Melted Bismuth",
+       "zh": ""
+      },
+      {
+       "en": "Mercury",
+       "zh": ""
+      },
+      {
+       "en": "Mercury Metal",
+       "zh": ""
+      },
+      {
+       "en": "Molten Mercury",
+       "zh": ""
+      },
+      {
+       "en": "Molten Mercury Metal",
+       "zh": ""
+      },
+      {
+       "en": "Gallium",
+       "zh": ""
+      },
+      {
+       "en": "Melted Gallium",
+       "zh": ""
+      },
+      {
+       "en": "Indium",
+       "zh": ""
+      },
+      {
+       "en": "Melted Indium",
+       "zh": ""
+      },
+      {
+       "en": "Magnesium",
+       "zh": ""
+      },
+      {
+       "en": "Zinc",
+       "zh": ""
+      },
+      {
+       "en": "Lead",
+       "zh": ""
+      },
+      {
+       "en": "Tungsten",
+       "zh": ""
+      },
+      {
+       "en": "Cobalt",
+       "zh": ""
+      },
+      {
+       "en": "Zirconium",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "表面属性",
+     "tags": [
+      {
+       "en": "Opacity",
+       "zh": ""
+      },
+      {
+       "en": "Transparent",
+       "zh": ""
+      },
+      {
+       "en": "Opaque",
+       "zh": ""
+      },
+      {
+       "en": "Optics",
+       "zh": ""
+      },
+      {
+       "en": "Materiality",
+       "zh": ""
+      },
+      {
+       "en": "Scattering",
+       "zh": ""
+      },
+      {
+       "en": "Subsurface-Scattering",
+       "zh": ""
+      },
+      {
+       "en": "Opalescent",
+       "zh": ""
+      },
+      {
+       "en": "Polarization",
+       "zh": ""
+      },
+      {
+       "en": "Polarized",
+       "zh": ""
+      },
+      {
+       "en": "Solarization",
+       "zh": ""
+      },
+      {
+       "en": "Solarized",
+       "zh": ""
+      },
+      {
+       "en": "Dispersion",
+       "zh": ""
+      },
+      {
+       "en": "Chromatic",
+       "zh": ""
+      },
+      {
+       "en": "Prismatic",
+       "zh": ""
+      },
+      {
+       "en": "Glitter",
+       "zh": ""
+      },
+      {
+       "en": "Sparkly",
+       "zh": ""
+      },
+      {
+       "en": "Scintillating",
+       "zh": ""
+      },
+      {
+       "en": "Glowing Neon",
+       "zh": ""
+      },
+      {
+       "en": "Glow-In-The-Dark",
+       "zh": ""
+      },
+      {
+       "en": "Radiant",
+       "zh": ""
+      },
+      {
+       "en": "Cherenkov Radiation",
+       "zh": ""
+      },
+      {
+       "en": "Photoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Chemiluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Cathodoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Electroluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Radioluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Fluorescence",
+       "zh": ""
+      },
+      {
+       "en": "Phosphorescence",
+       "zh": ""
+      },
+      {
+       "en": "Thermoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Electrochemiluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Crystalloluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Piezoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Triboluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Mechanoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Lyoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Candoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Fractoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Sonoluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Translucidluminescence",
+       "zh": ""
+      },
+      {
+       "en": "Chromism",
+       "zh": ""
+      },
+      {
+       "en": "Piezochromism",
+       "zh": ""
+      },
+      {
+       "en": "Tribochromism",
+       "zh": ""
+      },
+      {
+       "en": "Metallochromism",
+       "zh": ""
+      },
+      {
+       "en": "Ionochromism",
+       "zh": ""
+      },
+      {
+       "en": "Goniochromism",
+       "zh": ""
+      },
+      {
+       "en": "Hydrochromism",
+       "zh": ""
+      },
+      {
+       "en": "Cryochromism",
+       "zh": ""
+      },
+      {
+       "en": "Radiochromism",
+       "zh": ""
+      },
+      {
+       "en": "Concentratochromism",
+       "zh": ""
+      },
+      {
+       "en": "Vapochromism",
+       "zh": ""
+      },
+      {
+       "en": "Solvatochromism",
+       "zh": ""
+      },
+      {
+       "en": "Solvatophotochromism",
+       "zh": ""
+      },
+      {
+       "en": "Thermochromism",
+       "zh": ""
+      },
+      {
+       "en": "Thermosolvatochromism",
+       "zh": ""
+      },
+      {
+       "en": "Thermochromatic",
+       "zh": ""
+      },
+      {
+       "en": "Photochromism",
+       "zh": ""
+      },
+      {
+       "en": "Photovoltachromism",
+       "zh": ""
+      },
+      {
+       "en": "Photoelectrochromism",
+       "zh": ""
+      },
+      {
+       "en": "Halochromism",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjcolor",
+   "name": "配色·色彩",
+   "desc": "MJ 颜色页：颜色名、配色方案与色彩处理",
+   "groups": [
+    {
+     "name": "颜色",
+     "tags": [
+      {
+       "en": "White",
+       "zh": ""
+      },
+      {
+       "en": "Black",
+       "zh": ""
+      },
+      {
+       "en": "Brown",
+       "zh": ""
+      },
+      {
+       "en": "Light-Gray",
+       "zh": ""
+      },
+      {
+       "en": "Gray",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Gray",
+       "zh": ""
+      },
+      {
+       "en": "Maroon",
+       "zh": ""
+      },
+      {
+       "en": "Red",
+       "zh": ""
+      },
+      {
+       "en": "Orange",
+       "zh": ""
+      },
+      {
+       "en": "Yellow",
+       "zh": ""
+      },
+      {
+       "en": "Lime",
+       "zh": ""
+      },
+      {
+       "en": "Green",
+       "zh": ""
+      },
+      {
+       "en": "Cyan",
+       "zh": ""
+      },
+      {
+       "en": "Teal",
+       "zh": ""
+      },
+      {
+       "en": "Blue",
+       "zh": ""
+      },
+      {
+       "en": "Indigo",
+       "zh": ""
+      },
+      {
+       "en": "Purple",
+       "zh": ""
+      },
+      {
+       "en": "Violet",
+       "zh": ""
+      },
+      {
+       "en": "Fuchsia",
+       "zh": ""
+      },
+      {
+       "en": "Magenta",
+       "zh": ""
+      },
+      {
+       "en": "Pink",
+       "zh": ""
+      },
+      {
+       "en": "Tan",
+       "zh": ""
+      },
+      {
+       "en": "Beige",
+       "zh": ""
+      },
+      {
+       "en": "Scarlet",
+       "zh": ""
+      },
+      {
+       "en": "Olive-Green",
+       "zh": ""
+      },
+      {
+       "en": "Chartreuse",
+       "zh": ""
+      },
+      {
+       "en": "Turquoise",
+       "zh": ""
+      },
+      {
+       "en": "Aqua",
+       "zh": ""
+      },
+      {
+       "en": "Azure",
+       "zh": ""
+      },
+      {
+       "en": "Dark-White",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Brown",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Maroon",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Red",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Orange",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Yellow",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Lime",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Green",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Cyan",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Blue",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Purple",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Magenta",
+       "zh": ""
+      },
+      {
+       "en": "Dark-Pink",
+       "zh": ""
+      },
+      {
+       "en": "Light-Black",
+       "zh": ""
+      },
+      {
+       "en": "Light-Brown",
+       "zh": ""
+      },
+      {
+       "en": "Light-Maroon",
+       "zh": ""
+      },
+      {
+       "en": "Light-Red",
+       "zh": ""
+      },
+      {
+       "en": "Light-Orange",
+       "zh": ""
+      },
+      {
+       "en": "Light-Yellow",
+       "zh": ""
+      },
+      {
+       "en": "Light-Lime",
+       "zh": ""
+      },
+      {
+       "en": "Light-Green",
+       "zh": ""
+      },
+      {
+       "en": "Light-Cyan",
+       "zh": ""
+      },
+      {
+       "en": "Light-Blue",
+       "zh": ""
+      },
+      {
+       "en": "Light-Purple",
+       "zh": ""
+      },
+      {
+       "en": "Light-Magenta",
+       "zh": ""
+      },
+      {
+       "en": "Light-Pink",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Brown",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Maroon",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Red",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Orange",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Yellow",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Lime",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Green",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Cyan",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Blue",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Purple",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Magenta",
+       "zh": ""
+      },
+      {
+       "en": "Vivid-Pink",
+       "zh": ""
+      },
+      {
+       "en": "Color",
+       "zh": ""
+      },
+      {
+       "en": "Colorized",
+       "zh": ""
+      },
+      {
+       "en": "Color Wheel",
+       "zh": ""
+      },
+      {
+       "en": "Hue",
+       "zh": ""
+      },
+      {
+       "en": "Tone",
+       "zh": ""
+      },
+      {
+       "en": "Color Blend",
+       "zh": ""
+      },
+      {
+       "en": "False-Color",
+       "zh": ""
+      },
+      {
+       "en": "Vibrance",
+       "zh": ""
+      },
+      {
+       "en": "Vibrant Colors",
+       "zh": ""
+      },
+      {
+       "en": "Vivid",
+       "zh": ""
+      },
+      {
+       "en": "Bright Colors",
+       "zh": ""
+      },
+      {
+       "en": "Light Colors",
+       "zh": ""
+      },
+      {
+       "en": "Dark Colors",
+       "zh": ""
+      },
+      {
+       "en": "Darkened",
+       "zh": ""
+      },
+      {
+       "en": "Neutral",
+       "zh": ""
+      },
+      {
+       "en": "Dingy Colors",
+       "zh": ""
+      },
+      {
+       "en": "Spectrum",
+       "zh": ""
+      },
+      {
+       "en": "Pigment",
+       "zh": ""
+      },
+      {
+       "en": "Variegated",
+       "zh": ""
+      },
+      {
+       "en": "Pure",
+       "zh": ""
+      },
+      {
+       "en": "Purity",
+       "zh": ""
+      },
+      {
+       "en": "Faded Colors",
+       "zh": ""
+      },
+      {
+       "en": "Faded",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjscene",
+   "name": "场景·物件",
+   "desc": "MJ 物件、自然、地理与宇宙页：可复用的场景与主体词汇",
+   "groups": [
+    {
+     "name": "物件",
+     "tags": [
+      {
+       "en": "Vegetable",
+       "zh": ""
+      },
+      {
+       "en": "Fig",
+       "zh": ""
+      },
+      {
+       "en": "Mango",
+       "zh": ""
+      },
+      {
+       "en": "Cauliflower",
+       "zh": ""
+      },
+      {
+       "en": "Beef",
+       "zh": ""
+      },
+      {
+       "en": "Wagyu",
+       "zh": ""
+      },
+      {
+       "en": "Tallow",
+       "zh": ""
+      },
+      {
+       "en": "Pork",
+       "zh": ""
+      },
+      {
+       "en": "Bacon",
+       "zh": ""
+      },
+      {
+       "en": "Cheese",
+       "zh": ""
+      },
+      {
+       "en": "Egg",
+       "zh": ""
+      },
+      {
+       "en": "Egg Yolk",
+       "zh": ""
+      },
+      {
+       "en": "Made of Bread",
+       "zh": ""
+      },
+      {
+       "en": "Pretzel",
+       "zh": ""
+      },
+      {
+       "en": "Shortcrust-Pastry",
+       "zh": ""
+      },
+      {
+       "en": "Flaky-Pastry",
+       "zh": ""
+      },
+      {
+       "en": "Puff-Pastry",
+       "zh": ""
+      },
+      {
+       "en": "Choux-Pastry",
+       "zh": ""
+      },
+      {
+       "en": "Phyllo",
+       "zh": ""
+      },
+      {
+       "en": "Beans",
+       "zh": ""
+      },
+      {
+       "en": "Peanut",
+       "zh": ""
+      },
+      {
+       "en": "Coconut",
+       "zh": ""
+      },
+      {
+       "en": "Pizza",
+       "zh": ""
+      },
+      {
+       "en": "Hotdog",
+       "zh": ""
+      },
+      {
+       "en": "Pasta",
+       "zh": ""
+      },
+      {
+       "en": "Spaghetti",
+       "zh": ""
+      },
+      {
+       "en": "Fettuccine",
+       "zh": ""
+      },
+      {
+       "en": "Gnocchi",
+       "zh": ""
+      },
+      {
+       "en": "Macaroni and Cheese",
+       "zh": ""
+      },
+      {
+       "en": "Vegetable Oil",
+       "zh": ""
+      },
+      {
+       "en": "Olive Oil",
+       "zh": ""
+      },
+      {
+       "en": "Butter",
+       "zh": ""
+      },
+      {
+       "en": "Margarine",
+       "zh": ""
+      },
+      {
+       "en": "Peanut Butter",
+       "zh": ""
+      },
+      {
+       "en": "Jelly",
+       "zh": ""
+      },
+      {
+       "en": "Alfredo",
+       "zh": ""
+      },
+      {
+       "en": "Sour Cream",
+       "zh": ""
+      },
+      {
+       "en": "Sauce",
+       "zh": ""
+      },
+      {
+       "en": "Pasta Sauce",
+       "zh": ""
+      },
+      {
+       "en": "Ketchup",
+       "zh": ""
+      },
+      {
+       "en": "Mustard",
+       "zh": ""
+      },
+      {
+       "en": "Mayonnaise",
+       "zh": ""
+      },
+      {
+       "en": "Mayo",
+       "zh": ""
+      },
+      {
+       "en": "Cinnamon",
+       "zh": ""
+      },
+      {
+       "en": "Wedding Cake",
+       "zh": ""
+      },
+      {
+       "en": "Cake Decorating",
+       "zh": ""
+      },
+      {
+       "en": "Brownies",
+       "zh": ""
+      },
+      {
+       "en": "Churros",
+       "zh": ""
+      },
+      {
+       "en": "Syrup",
+       "zh": ""
+      },
+      {
+       "en": "Maple Syrup",
+       "zh": ""
+      },
+      {
+       "en": "Cream",
+       "zh": ""
+      },
+      {
+       "en": "Whipped Cream",
+       "zh": ""
+      },
+      {
+       "en": "Lollipop",
+       "zh": ""
+      },
+      {
+       "en": "Taffy",
+       "zh": ""
+      },
+      {
+       "en": "Cotton-Candy",
+       "zh": ""
+      },
+      {
+       "en": "Candy-Floss",
+       "zh": ""
+      },
+      {
+       "en": "Gummy Candy",
+       "zh": ""
+      },
+      {
+       "en": "Gummies",
+       "zh": ""
+      },
+      {
+       "en": "Caramel",
+       "zh": ""
+      },
+      {
+       "en": "Marzipan",
+       "zh": ""
+      },
+      {
+       "en": "Gum Paste",
+       "zh": ""
+      },
+      {
+       "en": "Modeling Chocolate",
+       "zh": ""
+      },
+      {
+       "en": "Sprinkles",
+       "zh": ""
+      },
+      {
+       "en": "Nonpareils",
+       "zh": ""
+      },
+      {
+       "en": "Fondant Icing",
+       "zh": ""
+      },
+      {
+       "en": "Royal Icing",
+       "zh": ""
+      },
+      {
+       "en": "Honeycomb",
+       "zh": ""
+      },
+      {
+       "en": "Creme Brule",
+       "zh": ""
+      },
+      {
+       "en": "Eclair",
+       "zh": ""
+      },
+      {
+       "en": "Cannoli",
+       "zh": ""
+      },
+      {
+       "en": "Fruit-Tart",
+       "zh": ""
+      },
+      {
+       "en": "Gumdrop",
+       "zh": ""
+      },
+      {
+       "en": "Gum",
+       "zh": ""
+      },
+      {
+       "en": "Dessertwave",
+       "zh": ""
+      },
+      {
+       "en": "Wine",
+       "zh": ""
+      },
+      {
+       "en": "White-Wine",
+       "zh": ""
+      },
+      {
+       "en": "Red-Wine",
+       "zh": ""
+      },
+      {
+       "en": "Champagne",
+       "zh": ""
+      },
+      {
+       "en": "Corona",
+       "zh": ""
+      },
+      {
+       "en": "Corona-Phenomenon",
+       "zh": ""
+      },
+      {
+       "en": "Food",
+       "zh": ""
+      },
+      {
+       "en": "Macaroni",
+       "zh": ""
+      },
+      {
+       "en": "Gelatin",
+       "zh": ""
+      },
+      {
+       "en": "Agar",
+       "zh": ""
+      },
+      {
+       "en": "Edible Ink",
+       "zh": ""
+      },
+      {
+       "en": "Food Coloring",
+       "zh": ""
+      },
+      {
+       "en": "Food Dye",
+       "zh": ""
+      },
+      {
+       "en": "Deep-Fried",
+       "zh": ""
+      },
+      {
+       "en": "Molecular Gastronomy",
+       "zh": ""
+      },
+      {
+       "en": "Tincture",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "自然与动物",
+     "tags": [
+      {
+       "en": "Morning",
+       "zh": ""
+      },
+      {
+       "en": "Midday",
+       "zh": ""
+      },
+      {
+       "en": "Noon",
+       "zh": ""
+      },
+      {
+       "en": "Afternoon",
+       "zh": ""
+      },
+      {
+       "en": "Midnight",
+       "zh": ""
+      },
+      {
+       "en": "Dawn",
+       "zh": ""
+      },
+      {
+       "en": "Auroral Light",
+       "zh": ""
+      },
+      {
+       "en": "Aurora Australis",
+       "zh": ""
+      },
+      {
+       "en": "Southern Lights",
+       "zh": ""
+      },
+      {
+       "en": "Zodiacal Light",
+       "zh": ""
+      },
+      {
+       "en": "Upper-Atmospheric Lightning",
+       "zh": ""
+      },
+      {
+       "en": "Biome",
+       "zh": ""
+      },
+      {
+       "en": "Surroundings",
+       "zh": ""
+      },
+      {
+       "en": "Setting",
+       "zh": ""
+      },
+      {
+       "en": "Woodland",
+       "zh": ""
+      },
+      {
+       "en": "Rainforest",
+       "zh": ""
+      },
+      {
+       "en": "Coniferous Forest",
+       "zh": ""
+      },
+      {
+       "en": "Deciduous Forest",
+       "zh": ""
+      },
+      {
+       "en": "Jungle",
+       "zh": ""
+      },
+      {
+       "en": "Junglecore",
+       "zh": ""
+      },
+      {
+       "en": "Tropical",
+       "zh": ""
+      },
+      {
+       "en": "Scrubland",
+       "zh": ""
+      },
+      {
+       "en": "Shrubland",
+       "zh": ""
+      },
+      {
+       "en": "Heathland",
+       "zh": ""
+      },
+      {
+       "en": "Thicket",
+       "zh": ""
+      },
+      {
+       "en": "Orchard",
+       "zh": ""
+      },
+      {
+       "en": "Chaparral",
+       "zh": ""
+      },
+      {
+       "en": "Park",
+       "zh": ""
+      },
+      {
+       "en": "Plains",
+       "zh": ""
+      },
+      {
+       "en": "Meadow",
+       "zh": ""
+      },
+      {
+       "en": "Grassland",
+       "zh": ""
+      },
+      {
+       "en": "Rangeland",
+       "zh": ""
+      },
+      {
+       "en": "Pasture",
+       "zh": ""
+      },
+      {
+       "en": "Prairie",
+       "zh": ""
+      },
+      {
+       "en": "Steppe",
+       "zh": ""
+      },
+      {
+       "en": "Valley",
+       "zh": ""
+      },
+      {
+       "en": "Foothills",
+       "zh": ""
+      },
+      {
+       "en": "Grove",
+       "zh": ""
+      },
+      {
+       "en": "Mangrove",
+       "zh": ""
+      },
+      {
+       "en": "Swamp",
+       "zh": ""
+      },
+      {
+       "en": "Bayou",
+       "zh": ""
+      },
+      {
+       "en": "Bog",
+       "zh": ""
+      },
+      {
+       "en": "Marsh",
+       "zh": ""
+      },
+      {
+       "en": "Wetland",
+       "zh": ""
+      },
+      {
+       "en": "Muskeg",
+       "zh": ""
+      },
+      {
+       "en": "Fen",
+       "zh": ""
+      },
+      {
+       "en": "Tundra",
+       "zh": ""
+      },
+      {
+       "en": "Glacier",
+       "zh": ""
+      },
+      {
+       "en": "Arctic",
+       "zh": ""
+      },
+      {
+       "en": "Polar",
+       "zh": ""
+      },
+      {
+       "en": "Desertwave",
+       "zh": ""
+      },
+      {
+       "en": "Dunes",
+       "zh": ""
+      },
+      {
+       "en": "Mesa",
+       "zh": ""
+      },
+      {
+       "en": "Mesa Bryce",
+       "zh": ""
+      },
+      {
+       "en": "Savanna",
+       "zh": ""
+      },
+      {
+       "en": "Dryland",
+       "zh": ""
+      },
+      {
+       "en": "Mediterranean",
+       "zh": ""
+      },
+      {
+       "en": "Seaside",
+       "zh": ""
+      },
+      {
+       "en": "Deep Sea",
+       "zh": ""
+      },
+      {
+       "en": "Ocean",
+       "zh": ""
+      },
+      {
+       "en": "Ocean Grunge",
+       "zh": ""
+      },
+      {
+       "en": "Aquascape",
+       "zh": ""
+      },
+      {
+       "en": "Pond",
+       "zh": ""
+      },
+      {
+       "en": "Springs",
+       "zh": ""
+      },
+      {
+       "en": "Coral Reef",
+       "zh": ""
+      },
+      {
+       "en": "Reefwave",
+       "zh": ""
+      },
+      {
+       "en": "Kelp Forest",
+       "zh": ""
+      },
+      {
+       "en": "Estuary",
+       "zh": ""
+      },
+      {
+       "en": "Floodplain",
+       "zh": ""
+      },
+      {
+       "en": "Hot Springs",
+       "zh": ""
+      },
+      {
+       "en": "Canyon",
+       "zh": ""
+      },
+      {
+       "en": "Mountains",
+       "zh": ""
+      },
+      {
+       "en": "Elevation",
+       "zh": ""
+      },
+      {
+       "en": "Crag",
+       "zh": ""
+      },
+      {
+       "en": "Cave",
+       "zh": ""
+      },
+      {
+       "en": "Volcano",
+       "zh": ""
+      },
+      {
+       "en": "Volcanic",
+       "zh": ""
+      },
+      {
+       "en": "Wasteland",
+       "zh": ""
+      },
+      {
+       "en": "Nature",
+       "zh": ""
+      },
+      {
+       "en": "Naturecore",
+       "zh": ""
+      },
+      {
+       "en": "Natural",
+       "zh": ""
+      },
+      {
+       "en": "Botanical",
+       "zh": ""
+      },
+      {
+       "en": "Atmosphere",
+       "zh": ""
+      },
+      {
+       "en": "Environment",
+       "zh": ""
+      },
+      {
+       "en": "Ozone",
+       "zh": ""
+      },
+      {
+       "en": "Bloomcore",
+       "zh": ""
+      },
+      {
+       "en": "Flowercore",
+       "zh": ""
+      },
+      {
+       "en": "Mosscore",
+       "zh": ""
+      },
+      {
+       "en": "Mushroomcore",
+       "zh": ""
+      },
+      {
+       "en": "Earthcore",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "地理与文化",
+     "tags": [
+      {
+       "en": "Country",
+       "zh": ""
+      },
+      {
+       "en": "Nation",
+       "zh": ""
+      },
+      {
+       "en": "American-Style",
+       "zh": ""
+      },
+      {
+       "en": "Canadian-Style",
+       "zh": ""
+      },
+      {
+       "en": "Canadian Realism",
+       "zh": ""
+      },
+      {
+       "en": "Europunk",
+       "zh": ""
+      },
+      {
+       "en": "Brazilian-Style",
+       "zh": ""
+      },
+      {
+       "en": "Brazilian Realism",
+       "zh": ""
+      },
+      {
+       "en": "Incan",
+       "zh": ""
+      },
+      {
+       "en": "Tiwanaku",
+       "zh": ""
+      },
+      {
+       "en": "Mexican-Style",
+       "zh": ""
+      },
+      {
+       "en": "Mexican Realism",
+       "zh": ""
+      },
+      {
+       "en": "African-Style",
+       "zh": ""
+      },
+      {
+       "en": "African Realism",
+       "zh": ""
+      },
+      {
+       "en": "Mali",
+       "zh": ""
+      },
+      {
+       "en": "Benin",
+       "zh": ""
+      },
+      {
+       "en": "Australian-Style",
+       "zh": ""
+      },
+      {
+       "en": "Australian Realism",
+       "zh": ""
+      },
+      {
+       "en": "Spanish-Style",
+       "zh": ""
+      },
+      {
+       "en": "Spanish Realism",
+       "zh": ""
+      },
+      {
+       "en": "French-Style",
+       "zh": ""
+      },
+      {
+       "en": "French Realism",
+       "zh": ""
+      },
+      {
+       "en": "Italian-Style",
+       "zh": ""
+      },
+      {
+       "en": "Italian Realism",
+       "zh": ""
+      },
+      {
+       "en": "Turkish-Style",
+       "zh": ""
+      },
+      {
+       "en": "Turkish Realism",
+       "zh": ""
+      },
+      {
+       "en": "British-Style",
+       "zh": ""
+      },
+      {
+       "en": "British Realism",
+       "zh": ""
+      },
+      {
+       "en": "German-Style",
+       "zh": ""
+      },
+      {
+       "en": "German Realism",
+       "zh": ""
+      },
+      {
+       "en": "German Romanticism",
+       "zh": ""
+      },
+      {
+       "en": "Greek-Style",
+       "zh": ""
+      },
+      {
+       "en": "Greek Realism",
+       "zh": ""
+      },
+      {
+       "en": "Greek Icon",
+       "zh": ""
+      },
+      {
+       "en": "Greek God",
+       "zh": ""
+      },
+      {
+       "en": "Greek Goddess",
+       "zh": ""
+      },
+      {
+       "en": "Polish-Style",
+       "zh": ""
+      },
+      {
+       "en": "Polish Realism",
+       "zh": ""
+      },
+      {
+       "en": "Hungarian-Style",
+       "zh": ""
+      },
+      {
+       "en": "Hungarian Realism",
+       "zh": ""
+      },
+      {
+       "en": "Swiss-Style",
+       "zh": ""
+      },
+      {
+       "en": "Swiss Realism",
+       "zh": ""
+      },
+      {
+       "en": "Swedish-Style",
+       "zh": ""
+      },
+      {
+       "en": "Swedish Realism",
+       "zh": ""
+      },
+      {
+       "en": "Irish-Style",
+       "zh": ""
+      },
+      {
+       "en": "Irish Realism",
+       "zh": ""
+      },
+      {
+       "en": "Roman-Style",
+       "zh": ""
+      },
+      {
+       "en": "Roman Realism",
+       "zh": ""
+      },
+      {
+       "en": "Roman Icon",
+       "zh": ""
+      },
+      {
+       "en": "Roman Mythology",
+       "zh": ""
+      },
+      {
+       "en": "Roman God",
+       "zh": ""
+      },
+      {
+       "en": "Roman Goddess",
+       "zh": ""
+      },
+      {
+       "en": "Dominican-Style",
+       "zh": ""
+      },
+      {
+       "en": "Dominican Realism",
+       "zh": ""
+      },
+      {
+       "en": "Chinese-Style",
+       "zh": ""
+      },
+      {
+       "en": "Chinese Realism",
+       "zh": ""
+      },
+      {
+       "en": "Tang Dynasty",
+       "zh": ""
+      },
+      {
+       "en": "Timurid",
+       "zh": ""
+      },
+      {
+       "en": "Taisho Period",
+       "zh": ""
+      },
+      {
+       "en": "Japanese-Style",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "宇宙与天体",
+     "tags": [
+      {
+       "en": "Galaxy",
+       "zh": ""
+      },
+      {
+       "en": "Nebula",
+       "zh": ""
+      },
+      {
+       "en": "Supernova",
+       "zh": ""
+      },
+      {
+       "en": "Hypernova",
+       "zh": ""
+      },
+      {
+       "en": "Vela Pulsar",
+       "zh": ""
+      },
+      {
+       "en": "Quasar",
+       "zh": ""
+      },
+      {
+       "en": "Microquasar",
+       "zh": ""
+      },
+      {
+       "en": "Asteroid",
+       "zh": ""
+      },
+      {
+       "en": "Blackhole",
+       "zh": ""
+      },
+      {
+       "en": "Wormhole",
+       "zh": ""
+      },
+      {
+       "en": "Planet",
+       "zh": ""
+      },
+      {
+       "en": "Planets",
+       "zh": ""
+      },
+      {
+       "en": "Planetary",
+       "zh": ""
+      },
+      {
+       "en": "Planet Mercury",
+       "zh": ""
+      },
+      {
+       "en": "Planet Venus",
+       "zh": ""
+      },
+      {
+       "en": "Earth",
+       "zh": ""
+      },
+      {
+       "en": "Planet Earth",
+       "zh": ""
+      },
+      {
+       "en": "Global",
+       "zh": ""
+      },
+      {
+       "en": "Mars",
+       "zh": ""
+      },
+      {
+       "en": "Planet Mars",
+       "zh": ""
+      },
+      {
+       "en": "Jupiter",
+       "zh": ""
+      },
+      {
+       "en": "Planet Jupiter",
+       "zh": ""
+      },
+      {
+       "en": "Saturn",
+       "zh": ""
+      },
+      {
+       "en": "Planet Saturn",
+       "zh": ""
+      },
+      {
+       "en": "Uranus",
+       "zh": ""
+      },
+      {
+       "en": "Planet Uranus",
+       "zh": ""
+      },
+      {
+       "en": "Neptune",
+       "zh": ""
+      },
+      {
+       "en": "Planet Neptune",
+       "zh": ""
+      },
+      {
+       "en": "Pluto",
+       "zh": ""
+      },
+      {
+       "en": "Planet Pluto",
+       "zh": ""
+      },
+      {
+       "en": "Starry",
+       "zh": ""
+      },
+      {
+       "en": "Stellar Corona",
+       "zh": ""
+      },
+      {
+       "en": "Neutron Star",
+       "zh": ""
+      },
+      {
+       "en": "Magnetar",
+       "zh": ""
+      },
+      {
+       "en": "Constellation",
+       "zh": ""
+      },
+      {
+       "en": "Antimatter",
+       "zh": ""
+      },
+      {
+       "en": "Dark Matter",
+       "zh": ""
+      },
+      {
+       "en": "Solar Eclipse",
+       "zh": ""
+      },
+      {
+       "en": "Spacecore",
+       "zh": ""
+      },
+      {
+       "en": "Cosmic",
+       "zh": ""
+      }
+     ]
+    },
+    {
+     "name": "特效与着色",
+     "tags": [
+      {
+       "en": "Ray Tracing Reflections",
+       "zh": ""
+      },
+      {
+       "en": "Lumen Reflections",
+       "zh": ""
+      },
+      {
+       "en": "Screen Space Reflections",
+       "zh": ""
+      },
+      {
+       "en": "Diffraction Grading",
+       "zh": ""
+      },
+      {
+       "en": "Reflection in a Puddle",
+       "zh": ""
+      },
+      {
+       "en": "Water Reflection",
+       "zh": ""
+      },
+      {
+       "en": "Blur",
+       "zh": ""
+      },
+      {
+       "en": "Blurred",
+       "zh": ""
+      },
+      {
+       "en": "Blur Effect",
+       "zh": ""
+      },
+      {
+       "en": "Tilt Blur",
+       "zh": ""
+      },
+      {
+       "en": "Surface-Blur",
+       "zh": ""
+      },
+      {
+       "en": "Radial-Blur",
+       "zh": ""
+      },
+      {
+       "en": "Gaussian-Blur",
+       "zh": ""
+      },
+      {
+       "en": "Motion",
+       "zh": ""
+      },
+      {
+       "en": "Motion-Blur",
+       "zh": ""
+      },
+      {
+       "en": "Drifting",
+       "zh": ""
+      },
+      {
+       "en": "Field-Blur",
+       "zh": ""
+      },
+      {
+       "en": "Parallax",
+       "zh": ""
+      },
+      {
+       "en": "Anaglyph",
+       "zh": ""
+      },
+      {
+       "en": "Multiscopy",
+       "zh": ""
+      },
+      {
+       "en": "Autostereoscopy",
+       "zh": ""
+      },
+      {
+       "en": "Stereoscopy",
+       "zh": ""
+      },
+      {
+       "en": "Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Phase Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Barrel Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Radial Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Amplitude Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Harmonic Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Frequency Response Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Group Delay Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Pincushion Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Mustache Distortion",
+       "zh": ""
+      },
+      {
+       "en": "Morph",
+       "zh": ""
+      },
+      {
+       "en": "Morphing",
+       "zh": ""
+      },
+      {
+       "en": "Interlace",
+       "zh": ""
+      },
+      {
+       "en": "Interlaced",
+       "zh": ""
+      },
+      {
+       "en": "Lenticular",
+       "zh": ""
+      },
+      {
+       "en": "Continuous Droste",
+       "zh": ""
+      },
+      {
+       "en": "Tornadic",
+       "zh": ""
+      },
+      {
+       "en": "RGB Displacement",
+       "zh": ""
+      },
+      {
+       "en": "Spherical Aberration",
+       "zh": ""
+      },
+      {
+       "en": "Harris Shutter",
+       "zh": ""
+      },
+      {
+       "en": "Color Banding",
+       "zh": ""
+      },
+      {
+       "en": "Scan Lines",
+       "zh": ""
+      },
+      {
+       "en": "Edge Detection",
+       "zh": ""
+      },
+      {
+       "en": "Posterization",
+       "zh": ""
+      },
+      {
+       "en": "Quantization",
+       "zh": ""
+      },
+      {
+       "en": "Sobel Operator",
+       "zh": ""
+      },
+      {
+       "en": "Convolution Matrix",
+       "zh": ""
+      },
+      {
+       "en": "Moire Patterns",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artistname",
+   "name": "艺术家·人名",
+   "desc": "可直接拼接的艺术家名（in the style of / by …），来自 CLIP Interrogator 与 MJ 艺术家页",
+   "groups": [
+    {
+     "name": "艺术家",
+     "tags": [
+      {
+       "en": "A. B. Jackson",
+       "zh": ""
+      },
+      {
+       "en": "Abraham Storck",
+       "zh": ""
+      },
+      {
+       "en": "Adolf Bierbrauer",
+       "zh": ""
+      },
+      {
+       "en": "Aertgen van Leyden",
+       "zh": ""
+      },
+      {
+       "en": "Al Williamson",
+       "zh": ""
+      },
+      {
+       "en": "Albert Irvin",
+       "zh": ""
+      },
+      {
+       "en": "Alejandro Burdisio",
+       "zh": ""
+      },
+      {
+       "en": "Alexander Archipenko",
+       "zh": ""
+      },
+      {
+       "en": "Alexander Roslin",
+       "zh": ""
+      },
+      {
+       "en": "Alfred Edward Chalon",
+       "zh": ""
+      },
+      {
+       "en": "Alice Prin",
+       "zh": ""
+      },
+      {
+       "en": "Altichiero",
+       "zh": ""
+      },
+      {
+       "en": "Amos Ferguson",
+       "zh": ""
+      },
+      {
+       "en": "Andreas Gursky",
+       "zh": ""
+      },
+      {
+       "en": "Andrey Esionov",
+       "zh": ""
+      },
+      {
+       "en": "Anna Boch",
+       "zh": ""
+      },
+      {
+       "en": "Anni Albers",
+       "zh": ""
+      },
+      {
+       "en": "Anton Fadeev",
+       "zh": ""
+      },
+      {
+       "en": "Antonio Rotta",
+       "zh": ""
+      },
+      {
+       "en": "Arlington Nelson Lindenmuth",
+       "zh": ""
+      },
+      {
+       "en": "Arthur Adams",
+       "zh": ""
+      },
+      {
+       "en": "Arturo Rivera",
+       "zh": ""
+      },
+      {
+       "en": "Augustus John",
+       "zh": ""
+      },
+      {
+       "en": "Barbara Greg",
+       "zh": ""
+      },
+      {
+       "en": "Bastien L. Deharme",
+       "zh": ""
+      },
+      {
+       "en": "Bencho Obreshkov",
+       "zh": ""
+      },
+      {
+       "en": "Bernat Sanjuan",
+       "zh": ""
+      },
+      {
+       "en": "Bikash Bhattacharjee",
+       "zh": ""
+      },
+      {
+       "en": "Boris Kustodiev",
+       "zh": ""
+      },
+      {
+       "en": "Brian Froud",
+       "zh": ""
+      },
+      {
+       "en": "Bruno Liljefors",
+       "zh": ""
+      },
+      {
+       "en": "Canaletto",
+       "zh": ""
+      },
+      {
+       "en": "Carl Larsson",
+       "zh": ""
+      },
+      {
+       "en": "Carlos Schwabe",
+       "zh": ""
+      },
+      {
+       "en": "Caterina Tarabotti",
+       "zh": ""
+      },
+      {
+       "en": "Charles Addams",
+       "zh": ""
+      },
+      {
+       "en": "Charles H. Woodbury",
+       "zh": ""
+      },
+      {
+       "en": "Charles S. Kaelin",
+       "zh": ""
+      },
+      {
+       "en": "Chen Jiru",
+       "zh": ""
+      },
+      {
+       "en": "Chris Cold",
+       "zh": ""
+      },
+      {
+       "en": "Christoffer Wilhelm Eckersberg",
+       "zh": ""
+      },
+      {
+       "en": "Claire Dalby",
+       "zh": ""
+      },
+      {
+       "en": "Clint Cearley",
+       "zh": ""
+      },
+      {
+       "en": "Constant",
+       "zh": ""
+      },
+      {
+       "en": "Cornelis van Poelenburgh",
+       "zh": ""
+      },
+      {
+       "en": "D. Howard Hitchcock",
+       "zh": ""
+      },
+      {
+       "en": "Daniel Lieske",
+       "zh": ""
+      },
+      {
+       "en": "Dave Gibbons",
+       "zh": ""
+      },
+      {
+       "en": "David Cooke Gibson",
+       "zh": ""
+      },
+      {
+       "en": "David Palumbo",
+       "zh": ""
+      },
+      {
+       "en": "Dechko Uzunov",
+       "zh": ""
+      },
+      {
+       "en": "Diane Arbus",
+       "zh": ""
+      },
+      {
+       "en": "Dirck van Baburen",
+       "zh": ""
+      },
+      {
+       "en": "Don Arday",
+       "zh": ""
+      },
+      {
+       "en": "Dorothea Tanning",
+       "zh": ""
+      },
+      {
+       "en": "Drew Tucker",
+       "zh": ""
+      },
+      {
+       "en": "Ed Benedict",
+       "zh": ""
+      },
+      {
+       "en": "Edmund Charles Tarbell",
+       "zh": ""
+      },
+      {
+       "en": "Edward Clark",
+       "zh": ""
+      },
+      {
+       "en": "Edward Wadsworth",
+       "zh": ""
+      },
+      {
+       "en": "Eizan Kikukawa",
+       "zh": ""
+      },
+      {
+       "en": "Eliot Hodgkin",
+       "zh": ""
+      },
+      {
+       "en": "Elsa Beskow",
+       "zh": ""
+      },
+      {
+       "en": "Emile Auguste Carolus-Duran",
+       "zh": ""
+      },
+      {
+       "en": "Enzo Cucchi",
+       "zh": ""
+      },
+      {
+       "en": "Ernest Morgan",
+       "zh": ""
+      },
+      {
+       "en": "Eszter Mattioni",
+       "zh": ""
+      },
+      {
+       "en": "Evaristo Baschenis",
+       "zh": ""
+      },
+      {
+       "en": "Fang Congyi",
+       "zh": ""
+      },
+      {
+       "en": "Fenghua Zhong",
+       "zh": ""
+      },
+      {
+       "en": "Flavia Blois",
+       "zh": ""
+      },
+      {
+       "en": "Francesco Clemente",
+       "zh": ""
+      },
+      {
+       "en": "Francisco de Holanda",
+       "zh": ""
+      },
+      {
+       "en": "Frank Stella",
+       "zh": ""
+      },
+      {
+       "en": "Franz Xaver Winterhalter",
+       "zh": ""
+      },
+      {
+       "en": "Frida Kahlo",
+       "zh": ""
+      },
+      {
+       "en": "Fuller Potter",
+       "zh": ""
+      },
+      {
+       "en": "Gao Kegong",
+       "zh": ""
+      },
+      {
+       "en": "Gentile Bellini",
+       "zh": ""
+      },
+      {
+       "en": "George Barret, Jr.",
+       "zh": ""
+      },
+      {
+       "en": "George Henry",
+       "zh": ""
+      },
+      {
+       "en": "Georges Braque",
+       "zh": ""
+      },
+      {
+       "en": "Gerard Sekoto",
+       "zh": ""
+      },
+      {
+       "en": "Gilbert Stuart",
+       "zh": ""
+      },
+      {
+       "en": "Giovanni Battista Piranesi",
+       "zh": ""
+      },
+      {
+       "en": "Giuseppe Bernardino Bison",
+       "zh": ""
+      },
+      {
+       "en": "Gordon Parks",
+       "zh": ""
+      },
+      {
+       "en": "Gregorio Lazzarini",
+       "zh": ""
+      },
+      {
+       "en": "Guillermo del Toro",
+       "zh": ""
+      },
+      {
+       "en": "Gwenny Griffiths",
+       "zh": ""
+      },
+      {
+       "en": "Hans Asper",
+       "zh": ""
+      },
+      {
+       "en": "Hans Makart",
+       "zh": ""
+      },
+      {
+       "en": "Harriet Zeitlin",
+       "zh": ""
+      },
+      {
+       "en": "Hedi Xandt",
+       "zh": ""
+      },
+      {
+       "en": "Helen Thomas Dranga",
+       "zh": ""
+      },
+      {
+       "en": "Henri Alphonse Barnoin",
+       "zh": ""
+      },
+      {
+       "en": "Henry B. Christian",
+       "zh": ""
+      },
+      {
+       "en": "Henry Wallis",
+       "zh": ""
+      },
+      {
+       "en": "Hieronim Bosch",
+       "zh": ""
+      },
+      {
+       "en": "Hisui Sugiura",
+       "zh": ""
+      },
+      {
+       "en": "Howard Pyle",
+       "zh": ""
+      },
+      {
+       "en": "Hubert von Herkomer",
+       "zh": ""
+      },
+      {
+       "en": "IAN SPRIGGS",
+       "zh": ""
+      },
+      {
+       "en": "Ilya Kuvshinov",
+       "zh": ""
+      },
+      {
+       "en": "Isabel Naftel",
+       "zh": ""
+      },
+      {
+       "en": "Ivan Grohar",
+       "zh": ""
+      },
+      {
+       "en": "J. Ottis Adams",
+       "zh": ""
+      },
+      {
+       "en": "Jacob Adriaensz Backer",
+       "zh": ""
+      },
+      {
+       "en": "Jacob Steinhardt",
+       "zh": ""
+      },
+      {
+       "en": "Jacques-Laurent Agasse",
+       "zh": ""
+      },
+      {
+       "en": "James C. Christensen",
+       "zh": ""
+      },
+      {
+       "en": "James McBey",
+       "zh": ""
+      },
+      {
+       "en": "Jan Antonisz van Ravesteyn",
+       "zh": ""
+      },
+      {
+       "en": "Jan Kip",
+       "zh": ""
+      },
+      {
+       "en": "Jan van Kessel the Elder",
+       "zh": ""
+      },
+      {
+       "en": "Jang Seung-eop",
+       "zh": ""
+      },
+      {
+       "en": "Jean Baptiste Debret",
+       "zh": ""
+      },
+      {
+       "en": "jean moebius giraud",
+       "zh": ""
+      },
+      {
+       "en": "Jean-Yves Couliou",
+       "zh": ""
+      },
+      {
+       "en": "jeonseok lee",
+       "zh": ""
+      },
+      {
+       "en": "Jessie Newbery",
+       "zh": ""
+      },
+      {
+       "en": "Jo Baer",
+       "zh": ""
+      },
+      {
+       "en": "Joel Shapiro",
+       "zh": ""
+      },
+      {
+       "en": "Johann Ludwig Bleuler",
+       "zh": ""
+      },
+      {
+       "en": "John Altoon",
+       "zh": ""
+      },
+      {
+       "en": "John Byrne",
+       "zh": ""
+      },
+      {
+       "en": "John Fabian Carlson",
+       "zh": ""
+      },
+      {
+       "en": "John James Audubon",
+       "zh": ""
+      },
+      {
+       "en": "John Moonan",
+       "zh": ""
+      },
+      {
+       "en": "John Russell Fulton",
+       "zh": ""
+      },
+      {
+       "en": "John Wonnacott",
+       "zh": ""
+      },
+      {
+       "en": "Josef Jackerson",
+       "zh": ""
+      },
+      {
+       "en": "Joseph Noel Paton",
+       "zh": ""
+      },
+      {
+       "en": "Jozef Czapski",
+       "zh": ""
+      },
+      {
+       "en": "Jules Olitski",
+       "zh": ""
+      },
+      {
+       "en": "Juliusz Kossak",
+       "zh": ""
+      },
+      {
+       "en": "Kamagurka",
+       "zh": ""
+      },
+      {
+       "en": "Karl Schmidt-Rottluff",
+       "zh": ""
+      },
+      {
+       "en": "Katsukawa Shun'ei",
+       "zh": ""
+      },
+      {
+       "en": "Keith Mallett",
+       "zh": ""
+      },
+      {
+       "en": "Kevin Connor",
+       "zh": ""
+      },
+      {
+       "en": "Kiyohara Tama",
+       "zh": ""
+      },
+      {
+       "en": "Koryusai Isoda",
+       "zh": ""
+      },
+      {
+       "en": "Kusumi Morikage",
+       "zh": ""
+      },
+      {
+       "en": "Larry Rivers",
+       "zh": ""
+      },
+      {
+       "en": "Leandro Erlich",
+       "zh": ""
+      },
+      {
+       "en": "Leon Chwistek",
+       "zh": ""
+      },
+      {
+       "en": "Les Edwards",
+       "zh": ""
+      },
+      {
+       "en": "Li Tiefu",
+       "zh": ""
+      },
+      {
+       "en": "Lisa Nankivil",
+       "zh": ""
+      },
+      {
+       "en": "Lotte Reiniger",
+       "zh": ""
+      },
+      {
+       "en": "Louis Wain",
+       "zh": ""
+      },
+      {
+       "en": "Lucas Graciano",
+       "zh": ""
+      },
+      {
+       "en": "Ludwik Konarzewski Jr",
+       "zh": ""
+      },
+      {
+       "en": "M. C. Escher",
+       "zh": ""
+      },
+      {
+       "en": "Maginel Wright Enright Barney",
+       "zh": ""
+      },
+      {
+       "en": "Manolo Millares",
+       "zh": ""
+      },
+      {
+       "en": "Margaret Boden",
+       "zh": ""
+      },
+      {
+       "en": "Marie Angel",
+       "zh": ""
+      },
+      {
+       "en": "Marjorie May Bacon",
+       "zh": ""
+      },
+      {
+       "en": "Martin Desjardins",
+       "zh": ""
+      },
+      {
+       "en": "Mary Cameron",
+       "zh": ""
+      },
+      {
+       "en": "Master of Affligem",
+       "zh": ""
+      },
+      {
+       "en": "Matthias Jung",
+       "zh": ""
+      },
+      {
+       "en": "Max Beckmann",
+       "zh": ""
+      },
+      {
+       "en": "May de Montravel Edwardes",
+       "zh": ""
+      },
+      {
+       "en": "Micha Klein",
+       "zh": ""
+      },
+      {
+       "en": "Michael Whelan",
+       "zh": ""
+      },
+      {
+       "en": "Mike Winkelmann",
+       "zh": ""
+      },
+      {
+       "en": "Mirabello Cavalori",
+       "zh": ""
+      },
+      {
+       "en": "Moses Soyer",
+       "zh": ""
+      },
+      {
+       "en": "Nadim Karam",
+       "zh": ""
+      },
+      {
+       "en": "Natasha Tan",
+       "zh": ""
+      },
+      {
+       "en": "NEVERCREW",
+       "zh": ""
+      },
+      {
+       "en": "Nicolas Toussaint Charlet",
+       "zh": ""
+      },
+      {
+       "en": "Nina Hamnett",
+       "zh": ""
+      },
+      {
+       "en": "O'Keeffe",
+       "zh": ""
+      },
+      {
+       "en": "Olivia de Berardinis",
+       "zh": ""
+      },
+      {
+       "en": "Ottilie Maclaren Wallace",
+       "zh": ""
+      },
+      {
+       "en": "Pamela Coleman Smith",
+       "zh": ""
+      },
+      {
+       "en": "Patrick Henry Bruce",
+       "zh": ""
+      },
+      {
+       "en": "Paul Georges",
+       "zh": ""
+      },
+      {
+       "en": "Paul Resika",
+       "zh": ""
+      },
+      {
+       "en": "Penny Rimbaud",
+       "zh": ""
+      },
+      {
+       "en": "Peter Doig",
+       "zh": ""
+      },
+      {
+       "en": "Peter Snow",
+       "zh": ""
+      },
+      {
+       "en": "Phillip Peter Price",
+       "zh": ""
+      },
+      {
+       "en": "Pierre Toutain-Dorbec",
+       "zh": ""
+      },
+      {
+       "en": "Pieter Jansz Saenredam",
+       "zh": ""
+      },
+      {
+       "en": "Pogus Caesar",
+       "zh": ""
+      },
+      {
+       "en": "Quinton Hoover",
+       "zh": ""
+      },
+      {
+       "en": "Ralph Albert Blakelock",
+       "zh": ""
+      },
+      {
+       "en": "Raphael Soyer",
+       "zh": ""
+      },
+      {
+       "en": "Reginald Richard Redford",
+       "zh": ""
+      },
+      {
+       "en": "RHADS",
+       "zh": ""
+      },
+      {
+       "en": "Richard Gruelle",
+       "zh": ""
+      },
+      {
+       "en": "ridley scott",
+       "zh": ""
+      },
+      {
+       "en": "Robert Bechtle",
+       "zh": ""
+      },
+      {
+       "en": "Robert Feke",
+       "zh": ""
+      },
+      {
+       "en": "Robert Medley",
+       "zh": ""
+      },
+      {
+       "en": "Roberto Parada",
+       "zh": ""
+      },
+      {
+       "en": "Roger Wilson Dennis",
+       "zh": ""
+      },
+      {
+       "en": "Rosalie Emslie",
+       "zh": ""
+      },
+      {
+       "en": "Rudolf Ernst",
+       "zh": ""
+      },
+      {
+       "en": "Ruth Brandt",
+       "zh": ""
+      },
+      {
+       "en": "Salomon de Bray",
+       "zh": ""
+      },
+      {
+       "en": "Samuel Shelley",
+       "zh": ""
+      },
+      {
+       "en": "Saul Tepper",
+       "zh": ""
+      },
+      {
+       "en": "Serafino De Tivoli",
+       "zh": ""
+      },
+      {
+       "en": "Shen Zhou",
+       "zh": ""
+      },
+      {
+       "en": "Sidney Simon",
+       "zh": ""
+      },
+      {
+       "en": "Sir Alfred Munnings",
+       "zh": ""
+      },
+      {
+       "en": "sparth",
+       "zh": ""
+      },
+      {
+       "en": "Stephen Bone",
+       "zh": ""
+      },
+      {
+       "en": "Stuart Davis",
+       "zh": ""
+      },
+      {
+       "en": "Svend Rasmussen Svendsen",
+       "zh": ""
+      },
+      {
+       "en": "Tadashi Nakayama",
+       "zh": ""
+      },
+      {
+       "en": "Tang Di",
+       "zh": ""
+      },
+      {
+       "en": "Terry Marks",
+       "zh": ""
+      },
+      {
+       "en": "Thomas Barker",
+       "zh": ""
+      },
+      {
+       "en": "Thomas Gainsborough",
+       "zh": ""
+      },
+      {
+       "en": "Thomas Wijck",
+       "zh": ""
+      },
+      {
+       "en": "Tobias Stimmer",
+       "zh": ""
+      },
+      {
+       "en": "Tomer Hanuka",
+       "zh": ""
+      },
+      {
+       "en": "Toros Roslin",
+       "zh": ""
+      },
+      {
+       "en": "Tsukioka Yoshitoshi",
+       "zh": ""
+      },
+      {
+       "en": "Utagawa Kunimasu",
+       "zh": ""
+      },
+      {
+       "en": "Vasile Hutopila",
+       "zh": ""
+      },
+      {
+       "en": "Victor Surbek",
+       "zh": ""
+      },
+      {
+       "en": "Vint Lawrence",
+       "zh": ""
+      },
+      {
+       "en": "Volkan Baga",
+       "zh": ""
+      },
+      {
+       "en": "Walter Stuempfig",
+       "zh": ""
+      },
+      {
+       "en": "Wang Zhongyu",
+       "zh": ""
+      },
+      {
+       "en": "Wendell Minor",
+       "zh": ""
+      },
+      {
+       "en": "Wilhelmina Weber Furlong",
+       "zh": ""
+      },
+      {
+       "en": "Willem van de Velde the Younger",
+       "zh": ""
+      },
+      {
+       "en": "William Dobson",
+       "zh": ""
+      },
+      {
+       "en": "William Holmes Sullivan",
+       "zh": ""
+      },
+      {
+       "en": "William Simpson",
+       "zh": ""
+      },
+      {
+       "en": "Winona Nelson",
+       "zh": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjparam",
+   "name": "MJ 参数",
+   "desc": "MidJourney 参数与权重写法，点击插入到正面提示词",
+   "groups": [
+    {
+     "name": "参数与权重",
+     "tags": [
+      {
+       "en": "--ar 9:16",
+       "zh": "竖构图 9:16",
+       "insert": true
+      },
+      {
+       "en": "--ar 4:5",
+       "zh": "社交媒体 4:5",
+       "insert": true
+      },
+      {
+       "en": "--ar 21:9",
+       "zh": "宽银幕 21:9",
+       "insert": true
+      },
+      {
+       "en": "--ar 1:1",
+       "zh": "方图 1:1",
+       "insert": true
+      },
+      {
+       "en": "--v 6",
+       "zh": "版本 6",
+       "insert": true
+      },
+      {
+       "en": "--v 5.2",
+       "zh": "版本 5.2",
+       "insert": true
+      },
+      {
+       "en": "--style expressive",
+       "zh": "表现力风格（niji）",
+       "insert": true
+      },
+      {
+       "en": "--style cute",
+       "zh": "可爱风格（niji）",
+       "insert": true
+      },
+      {
+       "en": "--chaos 20",
+       "zh": "混沌度 20（构图更跳）",
+       "insert": true
+      },
+      {
+       "en": "--weird 500",
+       "zh": "怪异度 500",
+       "insert": true
+      },
+      {
+       "en": "--no text, watermark",
+       "zh": "排除文字与水印",
+       "insert": true
+      },
+      {
+       "en": "--tile",
+       "zh": "无缝平铺",
+       "insert": true
+      },
+      {
+       "en": "--q 2",
+       "zh": "质量 2",
+       "insert": true
+      },
+      {
+       "en": "::2",
+       "zh": "前半段权重 ×2",
+       "insert": true
+      },
+      {
+       "en": "--seed 1234",
+       "zh": "固定种子",
+       "insert": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

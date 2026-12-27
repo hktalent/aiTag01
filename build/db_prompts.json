@@ -1,0 +1,3600 @@
+{
+ "source": "DominikDoom/a1111-sd-webui-tagcomplete danbooru.csv",
+ "categories": [
+  {
+   "id": "clothes",
+   "name": "clothes",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "black gloves",
+       "zh": "黑色手套"
+      },
+      {
+       "en": "black skirt",
+       "zh": "黑色短裙"
+      },
+      {
+       "en": "black dress",
+       "zh": "黑色连衣裙"
+      },
+      {
+       "en": "black jacket",
+       "zh": "黑色夹克衫"
+      },
+      {
+       "en": "black shirt",
+       "zh": "黑色衬衫"
+      },
+      {
+       "en": "blue skirt",
+       "zh": "蓝色短裙"
+      },
+      {
+       "en": "blue dress",
+       "zh": "蓝色连衣裙"
+      },
+      {
+       "en": "black bikini",
+       "zh": "黑色比基尼"
+      },
+      {
+       "en": "red skirt",
+       "zh": "红色短裙"
+      },
+      {
+       "en": "blue shirt",
+       "zh": "蓝色衬衫"
+      },
+      {
+       "en": "blue jacket",
+       "zh": "蓝色夹克衫"
+      },
+      {
+       "en": "red dress",
+       "zh": "红色连衣裙"
+      },
+      {
+       "en": "red shirt",
+       "zh": "红色衬衫"
+      },
+      {
+       "en": "blue sailor collar",
+       "zh": "蓝色水手服项圈"
+      },
+      {
+       "en": "green skirt",
+       "zh": "森林绿色短裙"
+      },
+      {
+       "en": "pink dress",
+       "zh": "粉色连衣裙"
+      },
+      {
+       "en": "red jacket",
+       "zh": "红色夹克衫"
+      },
+      {
+       "en": "purple dress",
+       "zh": "紫色连衣裙"
+      },
+      {
+       "en": "clothes writing",
+       "zh": "衣服上的字"
+      },
+      {
+       "en": "red gloves",
+       "zh": "红色手套"
+      },
+      {
+       "en": "black vest",
+       "zh": "黑色背心(正式)"
+      },
+      {
+       "en": "pink shirt",
+       "zh": "粉色衬衫"
+      },
+      {
+       "en": "blue bikini",
+       "zh": "蓝色比基尼"
+      },
+      {
+       "en": "black sailor collar",
+       "zh": "黑色水手服项圈"
+      },
+      {
+       "en": "pink skirt",
+       "zh": "粉色短裙"
+      },
+      {
+       "en": "frilled apron",
+       "zh": "褶边围裙"
+      },
+      {
+       "en": "yellow shirt",
+       "zh": "黄色衬衫"
+      },
+      {
+       "en": "frilled shirt collar",
+       "zh": "褶边衬衫项圈"
+      },
+      {
+       "en": "green jacket",
+       "zh": "森林绿色夹克衫"
+      },
+      {
+       "en": "green dress",
+       "zh": "森林绿色连衣裙"
+      },
+      {
+       "en": "brown jacket",
+       "zh": "棕色夹克衫"
+      },
+      {
+       "en": "purple skirt",
+       "zh": "紫色短裙"
+      },
+      {
+       "en": "green shirt",
+       "zh": "森林绿色衬衫"
+      },
+      {
+       "en": "brown skirt",
+       "zh": "棕色短裙"
+      },
+      {
+       "en": "red bikini",
+       "zh": "红色比基尼"
+      },
+      {
+       "en": "purple shirt",
+       "zh": "紫色衬衫"
+      },
+      {
+       "en": "pink jacket",
+       "zh": "粉色夹克衫"
+      },
+      {
+       "en": "red cape",
+       "zh": "红色披肩"
+      },
+      {
+       "en": "black collar",
+       "zh": "黑色项圈"
+      },
+      {
+       "en": "blue gloves",
+       "zh": "蓝色手套"
+      },
+      {
+       "en": "black cape",
+       "zh": "黑色披肩"
+      },
+      {
+       "en": "blue kimono",
+       "zh": "蓝色和服"
+      },
+      {
+       "en": "brown dress",
+       "zh": "棕色连衣裙"
+      },
+      {
+       "en": "red vest",
+       "zh": "红色背心(正式)"
+      },
+      {
+       "en": "brown shirt",
+       "zh": "棕色衬衫"
+      },
+      {
+       "en": "yellow jacket",
+       "zh": "黄色夹克衫"
+      },
+      {
+       "en": "black sweater",
+       "zh": "黑色毛衣"
+      },
+      {
+       "en": "pink bikini",
+       "zh": "粉色比基尼"
+      },
+      {
+       "en": "mecha pilot suit",
+       "zh": "机甲飞行员西装"
+      },
+      {
+       "en": "purple jacket",
+       "zh": "紫色夹克衫"
+      },
+      {
+       "en": "black kimono",
+       "zh": "黑色和服"
+      },
+      {
+       "en": "two-tone dress",
+       "zh": "双色连衣裙"
+      },
+      {
+       "en": "yellow neckerchief",
+       "zh": "黄色领巾"
+      },
+      {
+       "en": "purple gloves",
+       "zh": "紫色手套"
+      },
+      {
+       "en": "black hoodie",
+       "zh": "黑色卫衣"
+      },
+      {
+       "en": "red kimono",
+       "zh": "红色和服"
+      },
+      {
+       "en": "blue neckerchief",
+       "zh": "蓝色领巾"
+      },
+      {
+       "en": "purple bikini",
+       "zh": "紫色比基尼"
+      },
+      {
+       "en": "blue vest",
+       "zh": "蓝色背心(正式)"
+      },
+      {
+       "en": "yellow dress",
+       "zh": "黄色连衣裙"
+      },
+      {
+       "en": "yellow bikini",
+       "zh": "黄色比基尼"
+      },
+      {
+       "en": "blue cape",
+       "zh": "蓝色披肩"
+      },
+      {
+       "en": "pink kimono",
+       "zh": "粉色和服"
+      },
+      {
+       "en": "green bikini",
+       "zh": "森林绿色比基尼"
+      },
+      {
+       "en": "orange shirt",
+       "zh": "橙色衬衫"
+      },
+      {
+       "en": "yellow skirt",
+       "zh": "黄色短裙"
+      },
+      {
+       "en": "purple kimono",
+       "zh": "紫色和服"
+      },
+      {
+       "en": "black neckerchief",
+       "zh": "黑色领巾"
+      },
+      {
+       "en": "green vest",
+       "zh": "森林绿色背心(正式)"
+      },
+      {
+       "en": "gym shirt",
+       "zh": "健身房衬衫"
+      },
+      {
+       "en": "blue sweater",
+       "zh": "蓝色毛衣"
+      },
+      {
+       "en": "red collar",
+       "zh": "红色项圈"
+      },
+      {
+       "en": "black suit",
+       "zh": "黑色西装"
+      },
+      {
+       "en": "pink sweater",
+       "zh": "粉色毛衣"
+      },
+      {
+       "en": "pink gloves",
+       "zh": "粉色手套"
+      },
+      {
+       "en": "orange skirt",
+       "zh": "橙色短裙"
+      },
+      {
+       "en": "blue hoodie",
+       "zh": "蓝色卫衣"
+      },
+      {
+       "en": "fur-trimmed cape",
+       "zh": "毛边的披肩"
+      },
+      {
+       "en": "red sweater",
+       "zh": "红色毛衣"
+      },
+      {
+       "en": "see-through shirt",
+       "zh": "透明衬衫"
+      },
+      {
+       "en": "green kimono",
+       "zh": "森林绿色和服"
+      },
+      {
+       "en": "two-tone shirt",
+       "zh": "双色衬衫"
+      },
+      {
+       "en": "sleeveless jacket",
+       "zh": "无袖夹克衫"
+      },
+      {
+       "en": "green gloves",
+       "zh": "森林绿色手套"
+      },
+      {
+       "en": "yellow gloves",
+       "zh": "黄色手套"
+      },
+      {
+       "en": "plaid vest",
+       "zh": "格子呢图案背心(正式)"
+      },
+      {
+       "en": "suit jacket",
+       "zh": "西装夹克衫"
+      },
+      {
+       "en": "yellow sweater",
+       "zh": "黄色毛衣"
+      },
+      {
+       "en": "orange jacket",
+       "zh": "橙色夹克衫"
+      },
+      {
+       "en": "orange dress",
+       "zh": "橙色连衣裙"
+      },
+      {
+       "en": "black cloak",
+       "zh": "黑色斗篷"
+      },
+      {
+       "en": "pink neckerchief",
+       "zh": "粉色领巾"
+      },
+      {
+       "en": "striped jacket",
+       "zh": "横条纹夹克衫"
+      },
+      {
+       "en": "orange bikini",
+       "zh": "橙色比基尼"
+      },
+      {
+       "en": "two-tone gloves",
+       "zh": "双色手套"
+      },
+      {
+       "en": "black robe",
+       "zh": "黑色长袍"
+      },
+      {
+       "en": "green sailor collar",
+       "zh": "森林绿色水手服项圈"
+      },
+      {
+       "en": "red sailor collar",
+       "zh": "红色水手服项圈"
+      },
+      {
+       "en": "green cape",
+       "zh": "森林绿色披肩"
+      },
+      {
+       "en": "blue overalls",
+       "zh": "蓝色工作服"
+      },
+      {
+       "en": "green sweater",
+       "zh": "森林绿色毛衣"
+      },
+      {
+       "en": "purple vest",
+       "zh": "紫色背心(正式)"
+      },
+      {
+       "en": "two-tone skirt",
+       "zh": "双色短裙"
+      },
+      {
+       "en": "ribbed shirt",
+       "zh": "棱纹衬衫"
+      },
+      {
+       "en": "yellow kimono",
+       "zh": "黄色和服"
+      },
+      {
+       "en": "purple cape",
+       "zh": "紫色披肩"
+      },
+      {
+       "en": "sleeveless sweater",
+       "zh": "无袖毛衣"
+      },
+      {
+       "en": "two-tone bikini",
+       "zh": "双色比基尼"
+      },
+      {
+       "en": "frilled kimono",
+       "zh": "褶边和服"
+      },
+      {
+       "en": "maid bikini",
+       "zh": "女仆比基尼"
+      },
+      {
+       "en": "two-tone swimsuit",
+       "zh": "双色泳装"
+      },
+      {
+       "en": "orange gloves",
+       "zh": "橙色手套"
+      },
+      {
+       "en": "brown sweater vest",
+       "zh": "棕色毛衣背心(正式)"
+      },
+      {
+       "en": "pink apron",
+       "zh": "粉色围裙"
+      },
+      {
+       "en": "santa dress",
+       "zh": "圣诞装连衣裙"
+      },
+      {
+       "en": "black apron",
+       "zh": "黑色围裙"
+      },
+      {
+       "en": "pink hoodie",
+       "zh": "粉色卫衣"
+      },
+      {
+       "en": "red cloak",
+       "zh": "红色斗篷"
+      },
+      {
+       "en": "blue apron",
+       "zh": "蓝色围裙"
+      },
+      {
+       "en": "purple sweater",
+       "zh": "紫色毛衣"
+      },
+      {
+       "en": "red hoodie",
+       "zh": "红色卫衣"
+      },
+      {
+       "en": "orange kimono",
+       "zh": "橙色和服"
+      },
+      {
+       "en": "brown sailor collar",
+       "zh": "棕色水手服项圈"
+      },
+      {
+       "en": "gold bikini",
+       "zh": "金色比基尼"
+      },
+      {
+       "en": "green hoodie",
+       "zh": "森林绿色卫衣"
+      },
+      {
+       "en": "turtleneck dress",
+       "zh": "高领服饰连衣裙"
+      },
+      {
+       "en": "yellow vest",
+       "zh": "黄色背心(正式)"
+      },
+      {
+       "en": "orange neckerchief",
+       "zh": "橙色领巾"
+      },
+      {
+       "en": "see-through skirt",
+       "zh": "透明短裙"
+      },
+      {
+       "en": "green neckerchief",
+       "zh": "森林绿色领巾"
+      },
+      {
+       "en": "brown cape",
+       "zh": "棕色披肩"
+      },
+      {
+       "en": "purple sailor collar",
+       "zh": "紫色水手服项圈"
+      },
+      {
+       "en": "brown kimono",
+       "zh": "棕色和服"
+      },
+      {
+       "en": "turtleneck shirt",
+       "zh": "高领服饰衬衫"
+      },
+      {
+       "en": "yellow hoodie",
+       "zh": "黄色卫衣"
+      },
+      {
+       "en": "dress flower",
+       "zh": "连衣裙花"
+      },
+      {
+       "en": "santa bikini",
+       "zh": "圣诞装比基尼"
+      },
+      {
+       "en": "pink vest",
+       "zh": "粉色背心(正式)"
+      },
+      {
+       "en": "cropped vest",
+       "zh": "裁剪背心(正式)"
+      },
+      {
+       "en": "blue collar",
+       "zh": "蓝色项圈"
+      },
+      {
+       "en": "cropped hoodie",
+       "zh": "裁剪卫衣"
+      },
+      {
+       "en": "green apron",
+       "zh": "森林绿色围裙"
+      },
+      {
+       "en": "tight shirt",
+       "zh": "衣物紧紧的衬衫"
+      },
+      {
+       "en": "black sweater vest",
+       "zh": "黑色毛衣背心(正式)"
+      },
+      {
+       "en": "fur-trimmed cloak",
+       "zh": "毛边的斗篷"
+      },
+      {
+       "en": "blue cloak",
+       "zh": "蓝色斗篷"
+      },
+      {
+       "en": "pink collar",
+       "zh": "粉色项圈"
+      },
+      {
+       "en": "pink sailor collar",
+       "zh": "粉色水手服项圈"
+      },
+      {
+       "en": "blue robe",
+       "zh": "蓝色长袍"
+      },
+      {
+       "en": "plaid jacket",
+       "zh": "格子呢图案夹克衫"
+      },
+      {
+       "en": "checkered kimono",
+       "zh": "格子花纹和服"
+      },
+      {
+       "en": "brown cloak",
+       "zh": "棕色斗篷"
+      },
+      {
+       "en": "purple hoodie",
+       "zh": "紫色卫衣"
+      },
+      {
+       "en": "gradient dress",
+       "zh": "人物倾斜连衣裙"
+      },
+      {
+       "en": "striped kimono",
+       "zh": "横条纹和服"
+      },
+      {
+       "en": "fur-trimmed kimono",
+       "zh": "毛边的和服"
+      },
+      {
+       "en": "fishnet gloves",
+       "zh": "渔网袜手套"
+      },
+      {
+       "en": "purple neckerchief",
+       "zh": "紫色领巾"
+      },
+      {
+       "en": "orange hoodie",
+       "zh": "橙色卫衣"
+      },
+      {
+       "en": "cropped sweater",
+       "zh": "裁剪毛衣"
+      },
+      {
+       "en": "brown apron",
+       "zh": "棕色围裙"
+      },
+      {
+       "en": "red apron",
+       "zh": "红色围裙"
+      },
+      {
+       "en": "layered kimono",
+       "zh": "分层的和服"
+      },
+      {
+       "en": "floating cape",
+       "zh": "悬浮披肩"
+      },
+      {
+       "en": "brown hoodie",
+       "zh": "棕色卫衣"
+      },
+      {
+       "en": "diving suit",
+       "zh": "潜水西装"
+      },
+      {
+       "en": "holding jacket",
+       "zh": "拿着某物夹克衫"
+      },
+      {
+       "en": "yellow apron",
+       "zh": "黄色围裙"
+      },
+      {
+       "en": "yellow cape",
+       "zh": "黄色披肩"
+      },
+      {
+       "en": "orange sailor collar",
+       "zh": "橙色水手服项圈"
+      },
+      {
+       "en": "yellow sweater vest",
+       "zh": "黄色毛衣背心(正式)"
+      },
+      {
+       "en": "brown bikini",
+       "zh": "棕色比基尼"
+      },
+      {
+       "en": "orange sweater",
+       "zh": "橙色毛衣"
+      },
+      {
+       "en": "orange vest",
+       "zh": "橙色背心(正式)"
+      },
+      {
+       "en": "see-through jacket",
+       "zh": "透明夹克衫"
+      },
+      {
+       "en": "two-tone cape",
+       "zh": "双色披肩"
+      },
+      {
+       "en": "fur cape",
+       "zh": "毛皮披肩"
+      },
+      {
+       "en": "armored gloves",
+       "zh": "装甲的手套"
+      },
+      {
+       "en": "pink cape",
+       "zh": "粉色披肩"
+      },
+      {
+       "en": "lace gloves",
+       "zh": "蕾丝手套"
+      },
+      {
+       "en": "frilled sailor collar",
+       "zh": "褶边水手服项圈"
+      },
+      {
+       "en": "tight dress",
+       "zh": "衣物紧紧的连衣裙"
+      },
+      {
+       "en": "two-tone hoodie",
+       "zh": "双色卫衣"
+      },
+      {
+       "en": "green cloak",
+       "zh": "森林绿色斗篷"
+      },
+      {
+       "en": "red robe",
+       "zh": "红色长袍"
+      },
+      {
+       "en": "fur-trimmed collar",
+       "zh": "毛边的项圈"
+      },
+      {
+       "en": "brown collar",
+       "zh": "棕色项圈"
+      },
+      {
+       "en": "purple collar",
+       "zh": "紫色项圈"
+      },
+      {
+       "en": "santa gloves",
+       "zh": "圣诞装手套"
+      },
+      {
+       "en": "frilled jacket",
+       "zh": "褶边夹克衫"
+      },
+      {
+       "en": "red mittens",
+       "zh": "红色连指手套(两指手套)"
+      },
+      {
+       "en": "dress pants",
+       "zh": "连衣裙长裤"
+      },
+      {
+       "en": "layered shirt",
+       "zh": "分层的衬衫"
+      },
+      {
+       "en": "striped hoodie",
+       "zh": "横条纹卫衣"
+      },
+      {
+       "en": "fur cloak",
+       "zh": "毛皮斗篷"
+      },
+      {
+       "en": "orange cape",
+       "zh": "橙色披肩"
+      },
+      {
+       "en": "blue suit",
+       "zh": "蓝色西装"
+      },
+      {
+       "en": "turtleneck jacket",
+       "zh": "高领服饰夹克衫"
+      },
+      {
+       "en": "rubber gloves",
+       "zh": "橡胶手套"
+      },
+      {
+       "en": "dress swimsuit",
+       "zh": "连衣裙泳装"
+      },
+      {
+       "en": "blue sweater vest",
+       "zh": "蓝色毛衣背心(正式)"
+      },
+      {
+       "en": "red suit",
+       "zh": "红色西装"
+      },
+      {
+       "en": "purple robe",
+       "zh": "紫色长袍"
+      },
+      {
+       "en": "green sweater vest",
+       "zh": "森林绿色毛衣背心(正式)"
+      },
+      {
+       "en": "checkered shirt",
+       "zh": "格子花纹衬衫"
+      },
+      {
+       "en": "fur-trimmed shirt",
+       "zh": "毛边的衬衫"
+      },
+      {
+       "en": "holding swimsuit",
+       "zh": "拿着某物泳装"
+      },
+      {
+       "en": "striped vest",
+       "zh": "横条纹背心(正式)"
+      },
+      {
+       "en": "fur jacket",
+       "zh": "毛皮夹克衫"
+      },
+      {
+       "en": "holding shirt",
+       "zh": "拿着某物衬衫"
+      },
+      {
+       "en": "argyle sweater",
+       "zh": "阿盖尔菱形花纹毛衣"
+      },
+      {
+       "en": "two-tone sweater",
+       "zh": "双色毛衣"
+      },
+      {
+       "en": "brown neckerchief",
+       "zh": "棕色领巾"
+      },
+      {
+       "en": "brown mittens",
+       "zh": "棕色连指手套(两指手套)"
+      },
+      {
+       "en": "lowleg skirt",
+       "zh": "M字摆腿短裙"
+      },
+      {
+       "en": "bikini shorts",
+       "zh": "比基尼短裤"
+      },
+      {
+       "en": "purple cloak",
+       "zh": "紫色斗篷"
+      },
+      {
+       "en": "o-ring swimsuit",
+       "zh": "带O型环的衣物泳装"
+      },
+      {
+       "en": "silver dress",
+       "zh": "银色连衣裙"
+      },
+      {
+       "en": "checkered dress",
+       "zh": "格子花纹连衣裙"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "props",
+   "name": "props",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "holding weapon",
+       "zh": "拿着某物武器"
+      },
+      {
+       "en": "doll joints",
+       "zh": "人偶关节"
+      },
+      {
+       "en": "beach umbrella",
+       "zh": "海边雨伞"
+      },
+      {
+       "en": "wine bottle",
+       "zh": "葡萄酒瓶子"
+      },
+      {
+       "en": "energy sword",
+       "zh": "能量刀"
+      },
+      {
+       "en": "holding drink",
+       "zh": "拿着某物饮料"
+      },
+      {
+       "en": "glowing weapon",
+       "zh": "发光武器"
+      },
+      {
+       "en": "holding leash",
+       "zh": "拿着某物皮带"
+      },
+      {
+       "en": "holding hammer",
+       "zh": "拿着某物锤子"
+      },
+      {
+       "en": "sake bottle",
+       "zh": "日本清酒瓶子"
+      },
+      {
+       "en": "red umbrella",
+       "zh": "红色雨伞"
+      },
+      {
+       "en": "purple umbrella",
+       "zh": "紫色雨伞"
+      },
+      {
+       "en": "glowing sword",
+       "zh": "发光刀"
+      },
+      {
+       "en": "holding cane",
+       "zh": "拿着某物手杖"
+      },
+      {
+       "en": "holding scissors",
+       "zh": "拿着某物剪刀"
+      },
+      {
+       "en": "holding gohei",
+       "zh": "拿着某物神社"
+      },
+      {
+       "en": "holding guitar",
+       "zh": "拿着某物吉他"
+      },
+      {
+       "en": "holding ladle",
+       "zh": "拿着某物长柄勺"
+      },
+      {
+       "en": "cup ramen",
+       "zh": "杯子拉面"
+      },
+      {
+       "en": "picnic basket",
+       "zh": "野餐篮子"
+      },
+      {
+       "en": "master sword",
+       "zh": "主人刀"
+      },
+      {
+       "en": "stone lantern",
+       "zh": "石头灯笼"
+      },
+      {
+       "en": "holding bucket",
+       "zh": "拿着某物桶"
+      },
+      {
+       "en": "holding violin",
+       "zh": "拿着某物小提琴"
+      },
+      {
+       "en": "holding cotton candy",
+       "zh": "拿着某物棉糖果"
+      },
+      {
+       "en": "drawing sword",
+       "zh": "绘画刀"
+      },
+      {
+       "en": "soda bottle",
+       "zh": "汽水瓶子"
+      },
+      {
+       "en": "holding notebook",
+       "zh": "拿着某物笔记本"
+      },
+      {
+       "en": "black umbrella",
+       "zh": "黑色雨伞"
+      },
+      {
+       "en": "holding chocolate",
+       "zh": "拿着某物巧克力色"
+      },
+      {
+       "en": "holding fireworks",
+       "zh": "拿着某物焰火"
+      },
+      {
+       "en": "holding legs",
+       "zh": "拿着某物双腿"
+      },
+      {
+       "en": "floating weapon",
+       "zh": "悬浮武器"
+      },
+      {
+       "en": "holding branch",
+       "zh": "拿着某物树枝"
+      },
+      {
+       "en": "holding money",
+       "zh": "拿着某物钱"
+      },
+      {
+       "en": "holding teapot",
+       "zh": "拿着某物茶壶"
+      },
+      {
+       "en": "glass bottle",
+       "zh": "玻璃瓶子"
+      },
+      {
+       "en": "holding coin",
+       "zh": "拿着某物硬币"
+      },
+      {
+       "en": "blue umbrella",
+       "zh": "蓝色雨伞"
+      },
+      {
+       "en": "holding chain",
+       "zh": "拿着某物锁链"
+      },
+      {
+       "en": "holding cake",
+       "zh": "拿着某物蛋糕"
+      },
+      {
+       "en": "pink umbrella",
+       "zh": "粉色雨伞"
+      },
+      {
+       "en": "plastic bottle",
+       "zh": "塑料瓶子"
+      },
+      {
+       "en": "holding fish",
+       "zh": "拿着某物鱼"
+      },
+      {
+       "en": "floating book",
+       "zh": "悬浮书"
+      },
+      {
+       "en": "holding burger",
+       "zh": "拿着某物汉堡"
+      },
+      {
+       "en": "bicycle basket",
+       "zh": "自行车篮子"
+      },
+      {
+       "en": "holding cross",
+       "zh": "拿着某物十字"
+      },
+      {
+       "en": "soap bottle",
+       "zh": "肥皂瓶子"
+      },
+      {
+       "en": "holding mirror",
+       "zh": "拿着某物镜前"
+      },
+      {
+       "en": "holding photo",
+       "zh": "拿着某物照片"
+      },
+      {
+       "en": "frilled umbrella",
+       "zh": "褶边雨伞"
+      },
+      {
+       "en": "holding toothbrush",
+       "zh": "拿着某物牙刷"
+      },
+      {
+       "en": "holding key",
+       "zh": "拿着某物钥匙"
+      },
+      {
+       "en": "holding trident",
+       "zh": "拿着某物三叉戟"
+      },
+      {
+       "en": "holding bra",
+       "zh": "拿着某物胸罩"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "detail",
+   "name": "细节·补充",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "english text",
+       "zh": "英文文字"
+      },
+      {
+       "en": "highleg leotard",
+       "zh": "高开衩的衣物连衣裤"
+      },
+      {
+       "en": "mature male",
+       "zh": "成熟男性"
+      },
+      {
+       "en": "furry female",
+       "zh": "兽人女性"
+      },
+      {
+       "en": "furry male",
+       "zh": "兽人男性"
+      },
+      {
+       "en": "chinese text",
+       "zh": "中文文字"
+      },
+      {
+       "en": "female masturbation",
+       "zh": "女性自慰"
+      },
+      {
+       "en": "sample watermark",
+       "zh": "图上有字样水印"
+      },
+      {
+       "en": "wedding ring",
+       "zh": "婚礼戒指"
+      },
+      {
+       "en": "facial tattoo",
+       "zh": "颜射纹身"
+      },
+      {
+       "en": "pov crotch",
+       "zh": "第一人称视角胯部"
+      },
+      {
+       "en": "handheld game console",
+       "zh": "掌上游戏机"
+      },
+      {
+       "en": "chest tattoo",
+       "zh": "胸部纹身"
+      },
+      {
+       "en": "chest harness",
+       "zh": "胸部背带；挽具"
+      },
+      {
+       "en": "mouse girl",
+       "zh": "鼠标女孩"
+      },
+      {
+       "en": "fur-trimmed capelet",
+       "zh": "毛边的披肩"
+      },
+      {
+       "en": "monster boy",
+       "zh": "怪物男孩"
+      },
+      {
+       "en": "female ejaculation",
+       "zh": "女性射出"
+      },
+      {
+       "en": "two-tone fur",
+       "zh": "双色毛皮"
+      },
+      {
+       "en": "striped bowtie",
+       "zh": "横条纹蝴蝶结领带"
+      },
+      {
+       "en": "chest sarashi",
+       "zh": "胸部缠胸布"
+      },
+      {
+       "en": "school chair",
+       "zh": "学校椅子"
+      },
+      {
+       "en": "machine gun",
+       "zh": "机械枪"
+      },
+      {
+       "en": "male masturbation",
+       "zh": "男性自慰"
+      },
+      {
+       "en": "soap bubbles",
+       "zh": "肥皂气泡"
+      },
+      {
+       "en": "tiger girl",
+       "zh": "老虎女孩"
+      },
+      {
+       "en": "blowing bubbles",
+       "zh": "吹气泡"
+      },
+      {
+       "en": "dark nipples",
+       "zh": "暗的乳头"
+      },
+      {
+       "en": "dragon boy",
+       "zh": "龙男孩"
+      },
+      {
+       "en": "see-through silhouette",
+       "zh": "透明剪影"
+      },
+      {
+       "en": "frilled pillow",
+       "zh": "褶边枕头"
+      },
+      {
+       "en": "humanoid robot",
+       "zh": "类人机器人"
+      },
+      {
+       "en": "energy gun",
+       "zh": "能量枪"
+      },
+      {
+       "en": "chest belt",
+       "zh": "胸部皮带"
+      },
+      {
+       "en": "female pov",
+       "zh": "女性第一人称视角"
+      },
+      {
+       "en": "fur-trimmed hood",
+       "zh": "毛边的兜帽"
+      },
+      {
+       "en": "tongue piercing",
+       "zh": "舌头穿孔"
+      },
+      {
+       "en": "slime girl",
+       "zh": "史莱姆女孩"
+      },
+      {
+       "en": "tiger boy",
+       "zh": "老虎男孩"
+      },
+      {
+       "en": "aerial fireworks",
+       "zh": "空中焰火"
+      },
+      {
+       "en": "squirrel girl",
+       "zh": "松鼠女孩"
+      },
+      {
+       "en": "belly chain",
+       "zh": "肚链"
+      },
+      {
+       "en": "crotch rope",
+       "zh": "胯部绳子"
+      },
+      {
+       "en": "computer mouse",
+       "zh": "电脑鼠标"
+      },
+      {
+       "en": "head back",
+       "zh": "头背影像"
+      },
+      {
+       "en": "back tattoo",
+       "zh": "背影像纹身"
+      },
+      {
+       "en": "cellphone photo",
+       "zh": "手机照片"
+      },
+      {
+       "en": "striped bra",
+       "zh": "横条纹胸罩"
+      },
+      {
+       "en": "robot girl",
+       "zh": "机器人女孩"
+      },
+      {
+       "en": "nose piercing",
+       "zh": "鼻子穿孔"
+      },
+      {
+       "en": "tall female",
+       "zh": "高大女性"
+      },
+      {
+       "en": "frilled capelet",
+       "zh": "褶边披肩"
+      },
+      {
+       "en": "disembodied head",
+       "zh": "断肢错绘头"
+      },
+      {
+       "en": "champagne flute",
+       "zh": "香槟长笛"
+      },
+      {
+       "en": "goatee stubble",
+       "zh": "山羊胡茬"
+      },
+      {
+       "en": "see-through leotard",
+       "zh": "透明连衣裤"
+      },
+      {
+       "en": "bisexual female",
+       "zh": "双性向女性"
+      },
+      {
+       "en": "space helmet",
+       "zh": "太空头盔"
+      },
+      {
+       "en": "cooking pot",
+       "zh": "烹饪锅"
+      },
+      {
+       "en": "censored nipples",
+       "zh": "打码乳头"
+      },
+      {
+       "en": "mustache stubble",
+       "zh": "小胡子茬"
+      },
+      {
+       "en": "crotch plate",
+       "zh": "胯部盘子"
+      },
+      {
+       "en": "pocky day",
+       "zh": "百奇白天"
+      },
+      {
+       "en": "straddling paizuri",
+       "zh": "跨坐乳交"
+      },
+      {
+       "en": "halloween bucket",
+       "zh": "万圣节桶"
+      },
+      {
+       "en": "futanari masturbation",
+       "zh": "双性自慰"
+      },
+      {
+       "en": "frilled cuffs",
+       "zh": "褶边袖口"
+      },
+      {
+       "en": "neck fur",
+       "zh": "脖子毛皮"
+      },
+      {
+       "en": "frilled shorts",
+       "zh": "褶边短裤"
+      },
+      {
+       "en": "school emblem",
+       "zh": "学校徽章"
+      },
+      {
+       "en": "two-tone bowtie",
+       "zh": "双色蝴蝶结领带"
+      },
+      {
+       "en": "sleeveless turtleneck leotard",
+       "zh": "无袖高领服饰连衣裤"
+      },
+      {
+       "en": "striped headwear",
+       "zh": "横条纹头饰"
+      },
+      {
+       "en": "photo inset",
+       "zh": "照片插入其他镜头或图片"
+      },
+      {
+       "en": "chocolate bar",
+       "zh": "巧克力色酒吧"
+      },
+      {
+       "en": "plant girl",
+       "zh": "植物女孩"
+      },
+      {
+       "en": "belt bra",
+       "zh": "皮带胸罩"
+      },
+      {
+       "en": "kissing forehead",
+       "zh": "接吻露额头"
+      },
+      {
+       "en": "deer antlers",
+       "zh": "鹿鹿角"
+      },
+      {
+       "en": "bat girl",
+       "zh": "蝙蝠女孩"
+      },
+      {
+       "en": "turtleneck leotard",
+       "zh": "高领服饰连衣裤"
+      },
+      {
+       "en": "rainbow gradient",
+       "zh": "彩虹人物倾斜"
+      },
+      {
+       "en": "two-tone headwear",
+       "zh": "双色头饰"
+      },
+      {
+       "en": "cow boy",
+       "zh": "牛男孩"
+      },
+      {
+       "en": "dark halo",
+       "zh": "暗的光环"
+      },
+      {
+       "en": "two-tone leotard",
+       "zh": "双色连衣裤"
+      },
+      {
+       "en": "inset border",
+       "zh": "插入其他镜头或图片边框"
+      },
+      {
+       "en": "dark aura",
+       "zh": "暗的气场"
+      },
+      {
+       "en": "deer girl",
+       "zh": "鹿女孩"
+      },
+      {
+       "en": "fur-trimmed shorts",
+       "zh": "毛边的短裤"
+      },
+      {
+       "en": "sweaty armpits",
+       "zh": "汗湿腋下"
+      },
+      {
+       "en": "male maid",
+       "zh": "男性女仆"
+      },
+      {
+       "en": "western dragon",
+       "zh": "西部风格龙"
+      },
+      {
+       "en": "angel and devil",
+       "zh": "天使AND 组合：两段提示词并列合成魔鬼"
+      },
+      {
+       "en": "frilled leotard",
+       "zh": "褶边连衣裤"
+      },
+      {
+       "en": "teacher and student",
+       "zh": "老师AND 组合：两段提示词并列合成学生"
+      },
+      {
+       "en": "monster energy",
+       "zh": "怪物能量"
+      },
+      {
+       "en": "neck tassel",
+       "zh": "脖子流苏"
+      },
+      {
+       "en": "dark anus",
+       "zh": "暗的菊花"
+      },
+      {
+       "en": "legs folded",
+       "zh": "双腿抬腿露阴"
+      },
+      {
+       "en": "bar stool",
+       "zh": "酒吧凳子"
+      },
+      {
+       "en": "frilled ascot",
+       "zh": "褶边领巾状宽领带"
+      },
+      {
+       "en": "clitoris piercing",
+       "zh": "阴蒂穿孔"
+      },
+      {
+       "en": "vampire costume",
+       "zh": "吸血鬼套装"
+      },
+      {
+       "en": "bunny day",
+       "zh": "兔子白天"
+      },
+      {
+       "en": "riding pokemon",
+       "zh": "骑宝可梦"
+      },
+      {
+       "en": "ribbed leotard",
+       "zh": "棱纹连衣裤"
+      },
+      {
+       "en": "two-tone sports bra",
+       "zh": "双色运动胸罩"
+      },
+      {
+       "en": "dark areolae",
+       "zh": "暗的乳晕"
+      },
+      {
+       "en": "cross pasties",
+       "zh": "十字阴贴/乳贴"
+      },
+      {
+       "en": "frilled headwear",
+       "zh": "褶边头饰"
+      },
+      {
+       "en": "head chain",
+       "zh": "头锁链"
+      },
+      {
+       "en": "frilled camisole",
+       "zh": "褶边吊帶背心(小可愛)"
+      },
+      {
+       "en": "french text",
+       "zh": "法文文字"
+      },
+      {
+       "en": "rope belt",
+       "zh": "绳子皮带"
+      },
+      {
+       "en": "hanging plant",
+       "zh": "吊起来的植物"
+      },
+      {
+       "en": "glowing tattoo",
+       "zh": "发光纹身"
+      },
+      {
+       "en": "nose ring",
+       "zh": "鼻子戒指"
+      },
+      {
+       "en": "o-ring belt",
+       "zh": "带O型环的衣物皮带"
+      },
+      {
+       "en": "logo parody",
+       "zh": "商标模仿"
+      },
+      {
+       "en": "police badge",
+       "zh": "警察徽章"
+      },
+      {
+       "en": "maid day",
+       "zh": "女仆白天"
+      },
+      {
+       "en": "sparkling aura",
+       "zh": "闪光气场"
+      },
+      {
+       "en": "teardrop tattoo",
+       "zh": "泪珠纹身"
+      },
+      {
+       "en": "forehead tattoo",
+       "zh": "露额头纹身"
+      },
+      {
+       "en": "energy cannon",
+       "zh": "能量大炮"
+      },
+      {
+       "en": "reptile girl",
+       "zh": "爬行动物女孩"
+      },
+      {
+       "en": "sand castle",
+       "zh": "沙子城堡"
+      },
+      {
+       "en": "kissing neck",
+       "zh": "接吻脖子"
+      },
+      {
+       "en": "chain headband",
+       "zh": "锁链头带"
+      },
+      {
+       "en": "gag harness",
+       "zh": "堵嘴背带；挽具"
+      },
+      {
+       "en": "mouth piercing",
+       "zh": "嘴穿孔"
+      },
+      {
+       "en": "penguin hood",
+       "zh": "企鹅兜帽"
+      },
+      {
+       "en": "nail bat",
+       "zh": "钉子|指甲蝙蝠"
+      },
+      {
+       "en": "censored text",
+       "zh": "打码文字"
+      },
+      {
+       "en": "checkered sash",
+       "zh": "格子花纹饰带"
+      },
+      {
+       "en": "ring gag",
+       "zh": "戒指堵嘴"
+      },
+      {
+       "en": "gyaru v",
+       "zh": "辣妹耶"
+      },
+      {
+       "en": "midriff sarashi",
+       "zh": "腹部缠胸布"
+      },
+      {
+       "en": "armored leotard",
+       "zh": "装甲的连衣裤"
+      },
+      {
+       "en": "striped fur",
+       "zh": "横条纹毛皮"
+      },
+      {
+       "en": "happy aura",
+       "zh": "快乐|幸福气场"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ornament",
+   "name": "ornament",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "red bow",
+       "zh": "红色服装饰品/头部饰品"
+      },
+      {
+       "en": "red ribbon",
+       "zh": "红色丝带"
+      },
+      {
+       "en": "black bow",
+       "zh": "黑色服装饰品/头部饰品"
+      },
+      {
+       "en": "black ribbon",
+       "zh": "黑色丝带"
+      },
+      {
+       "en": "blue bow",
+       "zh": "蓝色服装饰品/头部饰品"
+      },
+      {
+       "en": "black hat",
+       "zh": "黑色帽子"
+      },
+      {
+       "en": "blue ribbon",
+       "zh": "蓝色丝带"
+      },
+      {
+       "en": "red necktie",
+       "zh": "红色领带"
+      },
+      {
+       "en": "pink bow",
+       "zh": "粉色服装饰品/头部饰品"
+      },
+      {
+       "en": "black necktie",
+       "zh": "黑色领带"
+      },
+      {
+       "en": "yellow bow",
+       "zh": "黄色服装饰品/头部饰品"
+      },
+      {
+       "en": "blue necktie",
+       "zh": "蓝色领带"
+      },
+      {
+       "en": "pink ribbon",
+       "zh": "粉色丝带"
+      },
+      {
+       "en": "green bow",
+       "zh": "森林绿色服装饰品/头部饰品"
+      },
+      {
+       "en": "purple bow",
+       "zh": "紫色服装饰品/头部饰品"
+      },
+      {
+       "en": "red hat",
+       "zh": "红色帽子"
+      },
+      {
+       "en": "yellow ribbon",
+       "zh": "黄色丝带"
+      },
+      {
+       "en": "blue hat",
+       "zh": "蓝色帽子"
+      },
+      {
+       "en": "red scarf",
+       "zh": "红色围巾"
+      },
+      {
+       "en": "striped bow",
+       "zh": "横条纹服装饰品/头部饰品"
+      },
+      {
+       "en": "purple ribbon",
+       "zh": "紫色丝带"
+      },
+      {
+       "en": "green ribbon",
+       "zh": "森林绿色丝带"
+      },
+      {
+       "en": "orange bow",
+       "zh": "橙色服装饰品/头部饰品"
+      },
+      {
+       "en": "brown hat",
+       "zh": "棕色帽子"
+      },
+      {
+       "en": "red choker",
+       "zh": "红色颈部饰品"
+      },
+      {
+       "en": "green hat",
+       "zh": "森林绿色帽子"
+      },
+      {
+       "en": "frilled bow",
+       "zh": "褶边服装饰品/头部饰品"
+      },
+      {
+       "en": "bow bra",
+       "zh": "服装饰品/头部饰品胸罩"
+      },
+      {
+       "en": "blue scarf",
+       "zh": "蓝色围巾"
+      },
+      {
+       "en": "green necktie",
+       "zh": "森林绿色领带"
+      },
+      {
+       "en": "pink hat",
+       "zh": "粉色帽子"
+      },
+      {
+       "en": "black scarf",
+       "zh": "黑色围巾"
+      },
+      {
+       "en": "yellow necktie",
+       "zh": "黄色领带"
+      },
+      {
+       "en": "blue choker",
+       "zh": "蓝色颈部饰品"
+      },
+      {
+       "en": "tassel earrings",
+       "zh": "流苏耳环"
+      },
+      {
+       "en": "striped necktie",
+       "zh": "横条纹领带"
+      },
+      {
+       "en": "purple hat",
+       "zh": "紫色帽子"
+      },
+      {
+       "en": "purple necktie",
+       "zh": "紫色领带"
+      },
+      {
+       "en": "pink choker",
+       "zh": "粉色颈部饰品"
+      },
+      {
+       "en": "plaid bow",
+       "zh": "格子呢图案服装饰品/头部饰品"
+      },
+      {
+       "en": "brown bow",
+       "zh": "棕色服装饰品/头部饰品"
+      },
+      {
+       "en": "pink necktie",
+       "zh": "粉色领带"
+      },
+      {
+       "en": "frilled hat",
+       "zh": "褶边帽子"
+      },
+      {
+       "en": "black mask",
+       "zh": "黑色面具"
+      },
+      {
+       "en": "striped ribbon",
+       "zh": "横条纹丝带"
+      },
+      {
+       "en": "gold earrings",
+       "zh": "金色耳环"
+      },
+      {
+       "en": "pink scarf",
+       "zh": "粉色围巾"
+      },
+      {
+       "en": "yellow scarf",
+       "zh": "黄色围巾"
+      },
+      {
+       "en": "orange necktie",
+       "zh": "橙色领带"
+      },
+      {
+       "en": "orange ribbon",
+       "zh": "橙色丝带"
+      },
+      {
+       "en": "o-ring choker",
+       "zh": "带O型环的衣物颈部饰品"
+      },
+      {
+       "en": "green scarf",
+       "zh": "森林绿色围巾"
+      },
+      {
+       "en": "purple choker",
+       "zh": "紫色颈部饰品"
+      },
+      {
+       "en": "yellow hat",
+       "zh": "黄色帽子"
+      },
+      {
+       "en": "checkered scarf",
+       "zh": "格子花纹围巾"
+      },
+      {
+       "en": "two-tone bow",
+       "zh": "双色服装饰品/头部饰品"
+      },
+      {
+       "en": "gold bracelet",
+       "zh": "金色手镯"
+      },
+      {
+       "en": "purple scarf",
+       "zh": "紫色围巾"
+      },
+      {
+       "en": "crescent earrings",
+       "zh": "月牙耳环"
+      },
+      {
+       "en": "brown ribbon",
+       "zh": "棕色丝带"
+      },
+      {
+       "en": "frilled ribbon",
+       "zh": "褶边丝带"
+      },
+      {
+       "en": "pendant choker",
+       "zh": "吊坠颈部饰品"
+      },
+      {
+       "en": "feather earrings",
+       "zh": "羽毛耳环"
+      },
+      {
+       "en": "plaid necktie",
+       "zh": "格子呢图案领带"
+      },
+      {
+       "en": "green choker",
+       "zh": "森林绿色颈部饰品"
+      },
+      {
+       "en": "orange hat",
+       "zh": "橙色帽子"
+      },
+      {
+       "en": "brown necktie",
+       "zh": "棕色领带"
+      },
+      {
+       "en": "orange scarf",
+       "zh": "橙色围巾"
+      },
+      {
+       "en": "gold choker",
+       "zh": "金色颈部饰品"
+      },
+      {
+       "en": "orange choker",
+       "zh": "橙色颈部饰品"
+      },
+      {
+       "en": "mouth veil",
+       "zh": "嘴面纱"
+      },
+      {
+       "en": "yellow choker",
+       "zh": "黄色颈部饰品"
+      },
+      {
+       "en": "two-tone ribbon",
+       "zh": "双色丝带"
+      },
+      {
+       "en": "checkered necktie",
+       "zh": "格子花纹领带"
+      },
+      {
+       "en": "bow choker",
+       "zh": "服装饰品/头部饰品颈部饰品"
+      },
+      {
+       "en": "bow earrings",
+       "zh": "服装饰品/头部饰品耳环"
+      },
+      {
+       "en": "red mask",
+       "zh": "红色面具"
+      },
+      {
+       "en": "flower necklace",
+       "zh": "花项链"
+      },
+      {
+       "en": "lace choker",
+       "zh": "蕾丝颈部饰品"
+      },
+      {
+       "en": "black veil",
+       "zh": "黑色面纱"
+      },
+      {
+       "en": "holding ribbon",
+       "zh": "拿着某物丝带"
+      },
+      {
+       "en": "gold crown",
+       "zh": "金色皇冠"
+      },
+      {
+       "en": "brown choker",
+       "zh": "棕色颈部饰品"
+      },
+      {
+       "en": "holding jewelry",
+       "zh": "拿着某物首饰"
+      },
+      {
+       "en": "plaid hat",
+       "zh": "格子呢图案帽子"
+      },
+      {
+       "en": "chinese hairpin",
+       "zh": "中文发夹"
+      },
+      {
+       "en": "cross choker",
+       "zh": "十字颈部饰品"
+      },
+      {
+       "en": "flower choker",
+       "zh": "花颈部饰品"
+      },
+      {
+       "en": "bow skirt",
+       "zh": "服装饰品/头部饰品短裙"
+      },
+      {
+       "en": "two-tone scarf",
+       "zh": "双色围巾"
+      },
+      {
+       "en": "hat tassel",
+       "zh": "帽子流苏"
+      },
+      {
+       "en": "red crown",
+       "zh": "红色皇冠"
+      },
+      {
+       "en": "hat belt",
+       "zh": "帽子皮带"
+      },
+      {
+       "en": "plaid ribbon",
+       "zh": "格子呢图案丝带"
+      },
+      {
+       "en": "purple veil",
+       "zh": "紫色面纱"
+      },
+      {
+       "en": "blue veil",
+       "zh": "蓝色面纱"
+      },
+      {
+       "en": "teardrop earrings",
+       "zh": "泪珠耳环"
+      },
+      {
+       "en": "cat mask",
+       "zh": "猫面具"
+      },
+      {
+       "en": "two-tone necktie",
+       "zh": "双色领带"
+      },
+      {
+       "en": "checkered bow",
+       "zh": "格子花纹服装饰品/头部饰品"
+      },
+      {
+       "en": "snake earrings",
+       "zh": "蛇耳环"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "env",
+   "name": "env",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "blue sky",
+       "zh": "蓝色天空"
+      },
+      {
+       "en": "window",
+       "zh": "窗"
+      },
+      {
+       "en": "cloudy sky",
+       "zh": "多云天空"
+      },
+      {
+       "en": "red flower",
+       "zh": "红色花"
+      },
+      {
+       "en": "pink flower",
+       "zh": "粉色花"
+      },
+      {
+       "en": "blue flower",
+       "zh": "蓝色花"
+      },
+      {
+       "en": "yellow flower",
+       "zh": "黄色花"
+      },
+      {
+       "en": "purple flower",
+       "zh": "紫色花"
+      },
+      {
+       "en": "checkered floor",
+       "zh": "格子花纹地板"
+      },
+      {
+       "en": "black flower",
+       "zh": "黑色花"
+      },
+      {
+       "en": "flower pot",
+       "zh": "花锅"
+      },
+      {
+       "en": "purple sky",
+       "zh": "紫色天空"
+      },
+      {
+       "en": "beach towel",
+       "zh": "海边只裹浴巾"
+      },
+      {
+       "en": "reflective floor",
+       "zh": "镜面反光地板"
+      },
+      {
+       "en": "red sky",
+       "zh": "红色天空"
+      },
+      {
+       "en": "flower tattoo",
+       "zh": "花纹身"
+      },
+      {
+       "en": "park bench",
+       "zh": "公园长凳"
+      },
+      {
+       "en": "green flower",
+       "zh": "森林绿色花"
+      },
+      {
+       "en": "stone floor",
+       "zh": "石头地板"
+      },
+      {
+       "en": "flower brooch",
+       "zh": "花胸针"
+      },
+      {
+       "en": "pink sky",
+       "zh": "粉色天空"
+      },
+      {
+       "en": "yellow sky",
+       "zh": "黄色天空"
+      },
+      {
+       "en": "brick floor",
+       "zh": "砖墙地板"
+      },
+      {
+       "en": "black sky",
+       "zh": "黑色天空"
+      },
+      {
+       "en": "neck flower",
+       "zh": "脖子花"
+      },
+      {
+       "en": "glowing flower",
+       "zh": "发光花"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "color",
+   "name": "color",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "black pants",
+       "zh": "黑色长裤"
+      },
+      {
+       "en": "black shorts",
+       "zh": "黑色短裤"
+      },
+      {
+       "en": "black leotard",
+       "zh": "黑色连衣裤"
+      },
+      {
+       "en": "red bowtie",
+       "zh": "红色蝴蝶结领带"
+      },
+      {
+       "en": "black bra",
+       "zh": "黑色胸罩"
+      },
+      {
+       "en": "black belt",
+       "zh": "黑色皮带"
+      },
+      {
+       "en": "blue shorts",
+       "zh": "蓝色短裤"
+      },
+      {
+       "en": "black bowtie",
+       "zh": "黑色蝴蝶结领带"
+      },
+      {
+       "en": "blue pants",
+       "zh": "蓝色长裤"
+      },
+      {
+       "en": "blue bowtie",
+       "zh": "蓝色蝴蝶结领带"
+      },
+      {
+       "en": "black serafuku",
+       "zh": "黑色水手服"
+      },
+      {
+       "en": "red rose",
+       "zh": "红色玫瑰"
+      },
+      {
+       "en": "pink lips",
+       "zh": "粉色嘴唇"
+      },
+      {
+       "en": "brown belt",
+       "zh": "棕色皮带"
+      },
+      {
+       "en": "blue halo",
+       "zh": "蓝色光环"
+      },
+      {
+       "en": "pink halo",
+       "zh": "粉色光环"
+      },
+      {
+       "en": "red lips",
+       "zh": "红唇"
+      },
+      {
+       "en": "yellow ascot",
+       "zh": "黄色领巾状宽领带"
+      },
+      {
+       "en": "blue leotard",
+       "zh": "蓝色连衣裤"
+      },
+      {
+       "en": "pink bra",
+       "zh": "粉色胸罩"
+      },
+      {
+       "en": "brown pants",
+       "zh": "棕色长裤"
+      },
+      {
+       "en": "red halo",
+       "zh": "红色光环"
+      },
+      {
+       "en": "blue rose",
+       "zh": "蓝色玫瑰"
+      },
+      {
+       "en": "red ascot",
+       "zh": "红色领巾状宽领带"
+      },
+      {
+       "en": "black border",
+       "zh": "黑色边框"
+      },
+      {
+       "en": "yellow halo",
+       "zh": "黄色光环"
+      },
+      {
+       "en": "red shorts",
+       "zh": "红色短裤"
+      },
+      {
+       "en": "red leotard",
+       "zh": "红色连衣裤"
+      },
+      {
+       "en": "pink bowtie",
+       "zh": "粉色蝴蝶结领带"
+      },
+      {
+       "en": "red pants",
+       "zh": "红色长裤"
+      },
+      {
+       "en": "pink rose",
+       "zh": "粉色玫瑰"
+      },
+      {
+       "en": "brown shorts",
+       "zh": "棕色短裤"
+      },
+      {
+       "en": "blue bra",
+       "zh": "蓝色胸罩"
+      },
+      {
+       "en": "black capelet",
+       "zh": "黑色披肩"
+      },
+      {
+       "en": "green shorts",
+       "zh": "森林绿色短裤"
+      },
+      {
+       "en": "purple bowtie",
+       "zh": "紫色蝴蝶结领带"
+      },
+      {
+       "en": "red capelet",
+       "zh": "红色披肩"
+      },
+      {
+       "en": "yellow bowtie",
+       "zh": "黄色蝴蝶结领带"
+      },
+      {
+       "en": "green pants",
+       "zh": "森林绿色长裤"
+      },
+      {
+       "en": "brown fur",
+       "zh": "棕色毛皮"
+      },
+      {
+       "en": "green bowtie",
+       "zh": "森林绿色蝴蝶结领带"
+      },
+      {
+       "en": "red eyeliner",
+       "zh": "红色眼线"
+      },
+      {
+       "en": "purple lips",
+       "zh": "紫色嘴唇"
+      },
+      {
+       "en": "red bra",
+       "zh": "红色胸罩"
+      },
+      {
+       "en": "black fur",
+       "zh": "黑色毛皮"
+      },
+      {
+       "en": "purple bra",
+       "zh": "紫色胸罩"
+      },
+      {
+       "en": "black ascot",
+       "zh": "黑色领巾状宽领带"
+      },
+      {
+       "en": "yellow fur",
+       "zh": "黄色毛皮"
+      },
+      {
+       "en": "blue capelet",
+       "zh": "蓝色披肩"
+      },
+      {
+       "en": "purple leotard",
+       "zh": "紫色连衣裤"
+      },
+      {
+       "en": "blue buruma",
+       "zh": "蓝色女式灯笼裤"
+      },
+      {
+       "en": "pink cardigan",
+       "zh": "粉色开襟毛衣衫"
+      },
+      {
+       "en": "blue ascot",
+       "zh": "蓝色领巾状宽领带"
+      },
+      {
+       "en": "red buruma",
+       "zh": "红色女式灯笼裤"
+      },
+      {
+       "en": "red sash",
+       "zh": "红色饰带"
+      },
+      {
+       "en": "green halo",
+       "zh": "森林绿色光环"
+      },
+      {
+       "en": "blue belt",
+       "zh": "蓝色皮带"
+      },
+      {
+       "en": "yellow shorts",
+       "zh": "黄色短裤"
+      },
+      {
+       "en": "red belt",
+       "zh": "红色皮带"
+      },
+      {
+       "en": "red headband",
+       "zh": "红色头带"
+      },
+      {
+       "en": "black armor",
+       "zh": "黑色盔甲"
+      },
+      {
+       "en": "purple rose",
+       "zh": "紫色玫瑰"
+      },
+      {
+       "en": "pink shorts",
+       "zh": "粉色短裤"
+      },
+      {
+       "en": "red rope",
+       "zh": "红色绳子"
+      },
+      {
+       "en": "black corset",
+       "zh": "黑色束腰(马甲)"
+      },
+      {
+       "en": "black halo",
+       "zh": "黑色光环"
+      },
+      {
+       "en": "pink leotard",
+       "zh": "粉色连衣裤"
+      },
+      {
+       "en": "blue serafuku",
+       "zh": "蓝色水手服"
+      },
+      {
+       "en": "purple pants",
+       "zh": "紫色长裤"
+      },
+      {
+       "en": "black camisole",
+       "zh": "黑色吊帶背心(小可愛)"
+      },
+      {
+       "en": "black headband",
+       "zh": "黑色头带"
+      },
+      {
+       "en": "red armband",
+       "zh": "红色袖章(臂带)"
+      },
+      {
+       "en": "black lips",
+       "zh": "黑色嘴唇"
+      },
+      {
+       "en": "blue fur",
+       "zh": "蓝色毛皮"
+      },
+      {
+       "en": "yellow cardigan",
+       "zh": "黄色开襟毛衣衫"
+      },
+      {
+       "en": "yellow rose",
+       "zh": "黄色玫瑰"
+      },
+      {
+       "en": "red moon",
+       "zh": "红色月亮"
+      },
+      {
+       "en": "green leotard",
+       "zh": "森林绿色连衣裤"
+      },
+      {
+       "en": "gold chain",
+       "zh": "金色锁链"
+      },
+      {
+       "en": "purple shorts",
+       "zh": "紫色短裤"
+      },
+      {
+       "en": "blue cardigan",
+       "zh": "蓝色开襟毛衣衫"
+      },
+      {
+       "en": "black cardigan",
+       "zh": "黑色开襟毛衣衫"
+      },
+      {
+       "en": "black sash",
+       "zh": "黑色饰带"
+      },
+      {
+       "en": "black leggings",
+       "zh": "黑色裤袜"
+      },
+      {
+       "en": "pink pants",
+       "zh": "粉色长裤"
+      },
+      {
+       "en": "black undershirt",
+       "zh": "黑色汗衫"
+      },
+      {
+       "en": "purple halo",
+       "zh": "紫色光环"
+      },
+      {
+       "en": "green bra",
+       "zh": "森林绿色胸罩"
+      },
+      {
+       "en": "blue lips",
+       "zh": "蓝色嘴唇"
+      },
+      {
+       "en": "brown capelet",
+       "zh": "棕色披肩"
+      },
+      {
+       "en": "red armor",
+       "zh": "红色盔甲"
+      },
+      {
+       "en": "blue sash",
+       "zh": "蓝色饰带"
+      },
+      {
+       "en": "black rose",
+       "zh": "黑色玫瑰"
+      },
+      {
+       "en": "purple belt",
+       "zh": "紫色皮带"
+      },
+      {
+       "en": "red fur",
+       "zh": "红色毛皮"
+      },
+      {
+       "en": "pink fur",
+       "zh": "粉色毛皮"
+      },
+      {
+       "en": "red bandana",
+       "zh": "红色头巾"
+      },
+      {
+       "en": "green lips",
+       "zh": "森林绿色嘴唇"
+      },
+      {
+       "en": "pink belt",
+       "zh": "粉色皮带"
+      },
+      {
+       "en": "yellow belt",
+       "zh": "黄色皮带"
+      },
+      {
+       "en": "pink pajamas",
+       "zh": "粉色睡衣"
+      },
+      {
+       "en": "blue armor",
+       "zh": "蓝色盔甲"
+      },
+      {
+       "en": "pink blood",
+       "zh": "粉色血"
+      },
+      {
+       "en": "yellow sash",
+       "zh": "黄色饰带"
+      },
+      {
+       "en": "blue headband",
+       "zh": "蓝色头带"
+      },
+      {
+       "en": "purple capelet",
+       "zh": "紫色披肩"
+      },
+      {
+       "en": "red hood",
+       "zh": "红色兜帽"
+      },
+      {
+       "en": "black buruma",
+       "zh": "黑色女式灯笼裤"
+      },
+      {
+       "en": "gold armor",
+       "zh": "金色盔甲"
+      },
+      {
+       "en": "purple sash",
+       "zh": "紫色饰带"
+      },
+      {
+       "en": "purple fur",
+       "zh": "紫色毛皮"
+      },
+      {
+       "en": "yellow pants",
+       "zh": "黄色长裤"
+      },
+      {
+       "en": "yellow bra",
+       "zh": "黄色胸罩"
+      },
+      {
+       "en": "blue brooch",
+       "zh": "蓝色胸针"
+      },
+      {
+       "en": "blue tongue",
+       "zh": "蓝色舌头"
+      },
+      {
+       "en": "red cross",
+       "zh": "红色十字"
+      },
+      {
+       "en": "yellow armband",
+       "zh": "黄色袖章(臂带)"
+      },
+      {
+       "en": "brown bowtie",
+       "zh": "棕色蝴蝶结领带"
+      },
+      {
+       "en": "pink border",
+       "zh": "粉色边框"
+      },
+      {
+       "en": "blue border",
+       "zh": "蓝色边框"
+      },
+      {
+       "en": "green capelet",
+       "zh": "森林绿色披肩"
+      },
+      {
+       "en": "brown corset",
+       "zh": "棕色束腰(马甲)"
+      },
+      {
+       "en": "blue armband",
+       "zh": "蓝色袖章(臂带)"
+      },
+      {
+       "en": "blue tunic",
+       "zh": "蓝色束腰外衣"
+      },
+      {
+       "en": "pink camisole",
+       "zh": "粉色吊帶背心(小可愛)"
+      },
+      {
+       "en": "green fur",
+       "zh": "森林绿色毛皮"
+      },
+      {
+       "en": "pink capelet",
+       "zh": "粉色披肩"
+      },
+      {
+       "en": "red border",
+       "zh": "红色边框"
+      },
+      {
+       "en": "green tunic",
+       "zh": "森林绿色束腰外衣"
+      },
+      {
+       "en": "black hood",
+       "zh": "黑色兜帽"
+      },
+      {
+       "en": "yellow leotard",
+       "zh": "黄色连衣裤"
+      },
+      {
+       "en": "purple ascot",
+       "zh": "紫色领巾状宽领带"
+      },
+      {
+       "en": "black armband",
+       "zh": "黑色袖章(臂带)"
+      },
+      {
+       "en": "pink ascot",
+       "zh": "粉色领巾状宽领带"
+      },
+      {
+       "en": "yellow raincoat",
+       "zh": "黄色雨衣"
+      },
+      {
+       "en": "yellow border",
+       "zh": "黄色边框"
+      },
+      {
+       "en": "blue sports bra",
+       "zh": "蓝色运动胸罩"
+      },
+      {
+       "en": "brown leotard",
+       "zh": "棕色连衣裤"
+      },
+      {
+       "en": "red outline",
+       "zh": "红色轮廓线"
+      },
+      {
+       "en": "green belt",
+       "zh": "森林绿色皮带"
+      },
+      {
+       "en": "blue pajamas",
+       "zh": "蓝色睡衣"
+      },
+      {
+       "en": "purple cardigan",
+       "zh": "紫色开襟毛衣衫"
+      },
+      {
+       "en": "green headband",
+       "zh": "森林绿色头带"
+      },
+      {
+       "en": "green armband",
+       "zh": "森林绿色袖章(臂带)"
+      },
+      {
+       "en": "purple serafuku",
+       "zh": "紫色水手服"
+      },
+      {
+       "en": "brown border",
+       "zh": "棕色边框"
+      },
+      {
+       "en": "black scales",
+       "zh": "黑色秤"
+      },
+      {
+       "en": "blue bandana",
+       "zh": "蓝色头巾"
+      },
+      {
+       "en": "purple tongue",
+       "zh": "紫色舌头"
+      },
+      {
+       "en": "green visor",
+       "zh": "森林绿色面罩|遮阳帽舌|遮阳板"
+      },
+      {
+       "en": "blue camisole",
+       "zh": "蓝色吊帶背心(小可愛)"
+      },
+      {
+       "en": "black eyeshadow",
+       "zh": "黑色眼影"
+      },
+      {
+       "en": "blue hood",
+       "zh": "蓝色兜帽"
+      },
+      {
+       "en": "black outline",
+       "zh": "黑色轮廓线"
+      },
+      {
+       "en": "purple rope",
+       "zh": "紫色绳子"
+      },
+      {
+       "en": "blue helmet",
+       "zh": "蓝色头盔"
+      },
+      {
+       "en": "gold coin",
+       "zh": "金色硬币"
+      },
+      {
+       "en": "red nose",
+       "zh": "红色鼻子"
+      },
+      {
+       "en": "blue outline",
+       "zh": "蓝色轮廓线"
+      },
+      {
+       "en": "pink sash",
+       "zh": "粉色饰带"
+      },
+      {
+       "en": "brown bra",
+       "zh": "棕色胸罩"
+      },
+      {
+       "en": "black eyeliner",
+       "zh": "黑色眼线"
+      },
+      {
+       "en": "gold ring",
+       "zh": "金色戒指"
+      },
+      {
+       "en": "red sports bra",
+       "zh": "红色运动胸罩"
+      },
+      {
+       "en": "red brooch",
+       "zh": "红色胸针"
+      },
+      {
+       "en": "red cardigan",
+       "zh": "红色开襟毛衣衫"
+      },
+      {
+       "en": "black male swimwear",
+       "zh": "黑色男性泳衣"
+      },
+      {
+       "en": "green cardigan",
+       "zh": "森林绿色开襟毛衣衫"
+      },
+      {
+       "en": "brown lips",
+       "zh": "棕色嘴唇"
+      },
+      {
+       "en": "red wine",
+       "zh": "红色葡萄酒"
+      },
+      {
+       "en": "blue jumpsuit",
+       "zh": "蓝色(尤指女式)连衫裤"
+      },
+      {
+       "en": "brown sash",
+       "zh": "棕色饰带"
+      },
+      {
+       "en": "green armor",
+       "zh": "森林绿色盔甲"
+      },
+      {
+       "en": "yellow outline",
+       "zh": "黄色轮廓线"
+      },
+      {
+       "en": "red helmet",
+       "zh": "红色头盔"
+      },
+      {
+       "en": "purple armor",
+       "zh": "紫色盔甲"
+      },
+      {
+       "en": "pink outline",
+       "zh": "粉色轮廓线"
+      },
+      {
+       "en": "green border",
+       "zh": "森林绿色边框"
+      },
+      {
+       "en": "yellow camisole",
+       "zh": "黄色吊帶背心(小可愛)"
+      },
+      {
+       "en": "black helmet",
+       "zh": "黑色头盔"
+      },
+      {
+       "en": "green sash",
+       "zh": "森林绿色饰带"
+      },
+      {
+       "en": "green ascot",
+       "zh": "森林绿色领巾状宽领带"
+      },
+      {
+       "en": "black jumpsuit",
+       "zh": "黑色(尤指女式)连衫裤"
+      },
+      {
+       "en": "green rose",
+       "zh": "森林绿色玫瑰"
+      },
+      {
+       "en": "black babydoll",
+       "zh": "黑色情趣睡衣"
+      },
+      {
+       "en": "green bandana",
+       "zh": "森林绿色头巾"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "name": "body",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "muscular male",
+       "zh": "肌肉男性"
+      },
+      {
+       "en": "black horns",
+       "zh": "黑色兽角"
+      },
+      {
+       "en": "muscular female",
+       "zh": "肌肉女性"
+      },
+      {
+       "en": "bird wings",
+       "zh": "鸟翅膀"
+      },
+      {
+       "en": "cow horns",
+       "zh": "牛兽角"
+      },
+      {
+       "en": "red horns",
+       "zh": "红色兽角"
+      },
+      {
+       "en": "navel piercing",
+       "zh": "肚脐穿孔"
+      },
+      {
+       "en": "red wings",
+       "zh": "红色翅膀"
+      },
+      {
+       "en": "dragon wings",
+       "zh": "龙翅膀"
+      },
+      {
+       "en": "blue wings",
+       "zh": "蓝色翅膀"
+      },
+      {
+       "en": "purple wings",
+       "zh": "紫色翅膀"
+      },
+      {
+       "en": "brown horns",
+       "zh": "棕色兽角"
+      },
+      {
+       "en": "bikini tan",
+       "zh": "比基尼日晒"
+      },
+      {
+       "en": "cross scar",
+       "zh": "十字疤痕"
+      },
+      {
+       "en": "energy wings",
+       "zh": "能量翅膀"
+      },
+      {
+       "en": "yellow horns",
+       "zh": "黄色兽角"
+      },
+      {
+       "en": "blue horns",
+       "zh": "蓝色兽角"
+      },
+      {
+       "en": "striped horns",
+       "zh": "横条纹兽角"
+      },
+      {
+       "en": "purple horns",
+       "zh": "紫色兽角"
+      },
+      {
+       "en": "yellow wings",
+       "zh": "黄色翅膀"
+      },
+      {
+       "en": "pink wings",
+       "zh": "粉色翅膀"
+      },
+      {
+       "en": "crystal wings",
+       "zh": "水晶翅膀"
+      },
+      {
+       "en": "brown wings",
+       "zh": "棕色翅膀"
+      },
+      {
+       "en": "transparent wings",
+       "zh": "透明的翅膀"
+      },
+      {
+       "en": "green wings",
+       "zh": "森林绿色翅膀"
+      },
+      {
+       "en": "glowing wings",
+       "zh": "发光翅膀"
+      },
+      {
+       "en": "glowing horns",
+       "zh": "发光兽角"
+      },
+      {
+       "en": "green horns",
+       "zh": "森林绿色兽角"
+      },
+      {
+       "en": "pink horns",
+       "zh": "粉色兽角"
+      },
+      {
+       "en": "gradient horns",
+       "zh": "人物倾斜兽角"
+      },
+      {
+       "en": "gradient wings",
+       "zh": "人物倾斜翅膀"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legwear",
+   "name": "legwear",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "black socks",
+       "zh": "黑色短袜"
+      },
+      {
+       "en": "pink socks",
+       "zh": "粉色短袜"
+      },
+      {
+       "en": "brown socks",
+       "zh": "棕色短袜"
+      },
+      {
+       "en": "pink pantyhose",
+       "zh": "粉色连裤袜|裤袜"
+      },
+      {
+       "en": "green socks",
+       "zh": "森林绿色短袜"
+      },
+      {
+       "en": "yellow socks",
+       "zh": "黄色短袜"
+      },
+      {
+       "en": "purple socks",
+       "zh": "紫色短袜"
+      },
+      {
+       "en": "orange pantyhose",
+       "zh": "橙色连裤袜|裤袜"
+      },
+      {
+       "en": "argyle pantyhose",
+       "zh": "阿盖尔菱形花纹连裤袜|裤袜"
+      },
+      {
+       "en": "gradient legwear",
+       "zh": "人物倾斜裤袜(泛指裤袜或长筒袜)"
+      },
+      {
+       "en": "argyle thighhighs",
+       "zh": "阿盖尔菱形花纹长筒袜(过膝高筒袜)"
+      },
+      {
+       "en": "green pantyhose",
+       "zh": "森林绿色连裤袜|裤袜"
+      },
+      {
+       "en": "orange socks",
+       "zh": "橙色短袜"
+      },
+      {
+       "en": "fishnet socks",
+       "zh": "渔网袜短袜"
+      },
+      {
+       "en": "ribbed socks",
+       "zh": "棱纹短袜"
+      },
+      {
+       "en": "two-tone thighhighs",
+       "zh": "双色长筒袜(过膝高筒袜)"
+      },
+      {
+       "en": "yellow pantyhose",
+       "zh": "黄色连裤袜|裤袜"
+      },
+      {
+       "en": "ribbed thighhighs",
+       "zh": "棱纹长筒袜(过膝高筒袜)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hair",
+   "name": "hair",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "folded ponytail",
+       "zh": "抬腿露阴马尾辫"
+      },
+      {
+       "en": "green hairband",
+       "zh": "森林绿色发_带"
+      },
+      {
+       "en": "brown hairband",
+       "zh": "棕色发_带"
+      },
+      {
+       "en": "gold hairband",
+       "zh": "金色发_带"
+      },
+      {
+       "en": "two-tone hairband",
+       "zh": "双色发_带"
+      },
+      {
+       "en": "drill ponytail",
+       "zh": "钻头马尾辫"
+      },
+      {
+       "en": "ribbon braid",
+       "zh": "丝带辫子"
+      },
+      {
+       "en": "metal hairband",
+       "zh": "金属发_带"
+      },
+      {
+       "en": "striped hairband",
+       "zh": "横条纹发_带"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vehicle",
+   "name": "vehicle",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "ship turret",
+       "zh": "船舶塔楼"
+      },
+      {
+       "en": "motorcycle helmet",
+       "zh": "摩托车头盔"
+      },
+      {
+       "en": "riding bicycle",
+       "zh": "骑自行车"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "name": "emotion",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "light frown",
+       "zh": "亮的皱眉/蹙额"
+      },
+      {
+       "en": "evil grin",
+       "zh": "邪恶的露齿咧嘴笑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "food",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "drink can",
+       "zh": "饮料罐子"
+      },
+      {
+       "en": "orange flower",
+       "zh": "橙色花"
+      },
+      {
+       "en": "orange bowtie",
+       "zh": "橙色蝴蝶结领带"
+      },
+      {
+       "en": "orange sky",
+       "zh": "橙色天空"
+      },
+      {
+       "en": "orange shorts",
+       "zh": "橙色短裤"
+      },
+      {
+       "en": "orange fur",
+       "zh": "橙色毛皮"
+      },
+      {
+       "en": "orange pants",
+       "zh": "橙色长裤"
+      },
+      {
+       "en": "cotton candy",
+       "zh": "棉花糖"
+      },
+      {
+       "en": "orange belt",
+       "zh": "橙色皮带"
+      },
+      {
+       "en": "orange ascot",
+       "zh": "橙色领巾状宽领带"
+      },
+      {
+       "en": "tropical drink",
+       "zh": "热带特征的饮料"
+      },
+      {
+       "en": "energy drink",
+       "zh": "能量饮料"
+      },
+      {
+       "en": "orange rose",
+       "zh": "橙色玫瑰"
+      },
+      {
+       "en": "green tea",
+       "zh": "森林绿色茶"
+      },
+      {
+       "en": "chocolate cake",
+       "zh": "巧克力色蛋糕"
+      },
+      {
+       "en": "orange jumpsuit",
+       "zh": "橙色(尤指女式)连衫裤"
+      },
+      {
+       "en": "orange leotard",
+       "zh": "橙色连衣裤"
+      },
+      {
+       "en": "orange headband",
+       "zh": "橙色头带"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "name": "eyes",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "red pupils",
+       "zh": "红色瞳孔"
+      },
+      {
+       "en": "two-tone eyes",
+       "zh": "双色眼睛"
+      },
+      {
+       "en": "pink pupils",
+       "zh": "粉色瞳孔"
+      },
+      {
+       "en": "yellow pupils",
+       "zh": "黄色瞳孔"
+      },
+      {
+       "en": "green pupils",
+       "zh": "森林绿色瞳孔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "name": "animal",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "cat boy",
+       "zh": "猫男孩"
+      },
+      {
+       "en": "blue butterfly",
+       "zh": "蓝色蝴蝶"
+      },
+      {
+       "en": "dog boy",
+       "zh": "狗男孩"
+      },
+      {
+       "en": "fox boy",
+       "zh": "狐狸男孩"
+      },
+      {
+       "en": "wolf boy",
+       "zh": "狼男孩"
+      },
+      {
+       "en": "cat lingerie",
+       "zh": "猫女用贴身内衣裤"
+      },
+      {
+       "en": "cat hood",
+       "zh": "猫兜帽"
+      },
+      {
+       "en": "bird girl",
+       "zh": "鸟女孩"
+      },
+      {
+       "en": "bird legs",
+       "zh": "鸟双腿"
+      },
+      {
+       "en": "bear girl",
+       "zh": "熊女孩"
+      },
+      {
+       "en": "fish girl",
+       "zh": "鱼女孩"
+      },
+      {
+       "en": "cat day",
+       "zh": "猫白天"
+      },
+      {
+       "en": "tropical fish",
+       "zh": "热带特征的鱼"
+      },
+      {
+       "en": "yellow butterfly",
+       "zh": "黄色蝴蝶"
+      },
+      {
+       "en": "glowing butterfly",
+       "zh": "发光蝴蝶"
+      },
+      {
+       "en": "bear boy",
+       "zh": "熊男孩"
+      },
+      {
+       "en": "fish boy",
+       "zh": "鱼男孩"
+      },
+      {
+       "en": "bird boy",
+       "zh": "鸟男孩"
+      },
+      {
+       "en": "purple butterfly",
+       "zh": "紫色蝴蝶"
+      },
+      {
+       "en": "flying fish",
+       "zh": "飞行鱼"
+      },
+      {
+       "en": "butterfly brooch",
+       "zh": "蝴蝶胸针"
+      },
+      {
+       "en": "fish bone",
+       "zh": "鱼骨头"
+      },
+      {
+       "en": "bear hood",
+       "zh": "熊兜帽"
+      },
+      {
+       "en": "butterfly tattoo",
+       "zh": "蝴蝶纹身"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "material",
+   "name": "material",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "plaid bowtie",
+       "zh": "格子呢图案蝴蝶结领带"
+      },
+      {
+       "en": "lace bra",
+       "zh": "蕾丝胸罩"
+      },
+      {
+       "en": "leather belt",
+       "zh": "皮制皮带"
+      },
+      {
+       "en": "leather pants",
+       "zh": "皮制长裤"
+      },
+      {
+       "en": "stone stairs",
+       "zh": "石头楼梯"
+      },
+      {
+       "en": "leather armor",
+       "zh": "皮制盔甲"
+      },
+      {
+       "en": "plaid bra",
+       "zh": "格子呢图案胸罩"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "effect",
+   "name": "effect",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "light areolae",
+       "zh": "亮的乳晕"
+      },
+      {
+       "en": "light machine gun",
+       "zh": "亮的机械枪"
+      },
+      {
+       "en": "hanging light",
+       "zh": "吊起来的亮的"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shoes",
+   "name": "shoes",
+   "groups": [
+    {
+     "name": "Danbooru 高频",
+     "tags": [
+      {
+       "en": "dress shoes",
+       "zh": "连衣裙运动鞋"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

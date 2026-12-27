@@ -1,0 +1,129 @@
+{
+ "desc": "真人向（韩系/写实摄影）补词：来自用户指定的一套 chilloutmix 韩系女生起手式，按分类 id 并入主库",
+ "categories": [
+  {
+   "id": "common",
+   "groups": [
+    {
+     "name": "韩系真人·质量词",
+     "tags": [
+      {
+       "en": "ultra-detailed",
+       "zh": "超精细"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "groups": [
+    {
+     "name": "韩系真人",
+     "tags": [
+      {
+       "en": "beautiful korean girl",
+       "zh": "漂亮的韩国女孩"
+      },
+      {
+       "en": "korean beauty",
+       "zh": "韩系美人"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "groups": [
+    {
+     "name": "韩系真人·面部",
+     "tags": [
+      {
+       "en": "beautiful face",
+       "zh": "漂亮的脸"
+      },
+      {
+       "en": "delicate features",
+       "zh": "精致五官"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "groups": [
+    {
+     "name": "皮肤质感",
+     "tags": [
+      {
+       "en": "realistic skin",
+       "zh": "真实皮肤"
+      },
+      {
+       "en": "soft skin",
+       "zh": "柔滑肌肤"
+      },
+      {
+       "en": "skin texture",
+       "zh": "皮肤纹理"
+      },
+      {
+       "en": "skin pores",
+       "zh": "皮肤毛孔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "groups": [
+    {
+     "name": "写实",
+     "tags": [
+      {
+       "en": "photorealistic",
+       "zh": "照片级写实"
+      },
+      {
+       "en": "ultra realistic",
+       "zh": "超写实"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negative",
+   "groups": [
+    {
+     "name": "风格排除·漫画向",
+     "tags": [
+      {
+       "en": "cartoon",
+       "zh": "卡通",
+       "neg": true
+      },
+      {
+       "en": "anime",
+       "zh": "日式动画",
+       "neg": true
+      },
+      {
+       "en": "painting",
+       "zh": "绘画",
+       "neg": true
+      },
+      {
+       "en": "illustration",
+       "zh": "插画",
+       "neg": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
