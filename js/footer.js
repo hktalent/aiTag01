@@ -1,11 +1,11 @@
 /*
  * 站点页脚公共链接 —— 【自动生成，请勿直接修改本文件】
  *
- * 数据源：/Users/51pwn/MyWork/site-links/links.json
- * 模板　：/Users/51pwn/MyWork/site-links/footer.template.js
- * 重新生成：python3 /Users/51pwn/MyWork/site-links/sync.py
+ * 数据源：site-links/links.json
+ * 模板　：site-links/footer.template.js
+ * 重新生成：python3 site-links/sync.py
  *
- * 生成时间：2026-12-27 14:45:18　版本：20261227a　站点：aiTag01
+ * 生成时间：2026-12-27 14:45:54　版本：20261227a　站点：aiTag01
  */
 (function () {
   var CFG = {
