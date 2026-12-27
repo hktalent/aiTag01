@@ -73,8 +73,8 @@
     ],
     "extras": [
       {
-        "label": "免费在线生图",
-        "href": "https://aitags.fun/",
+        "label": "git",
+        "href": "https://github.com/hktalent/aiTag01",
         "external": true
       }
     ],
