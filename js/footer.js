@@ -1,11 +1,11 @@
 /*
  * 站点页脚公共链接 —— 【自动生成，请勿直接修改本文件】
  *
- * 数据源：站点公共链接配置（links.json）
- * 模板　：footer.template.js
- * 重新生成：由站点链接同步脚本生成；本仓库内为静态副本，可直接手改或替换
+ * 数据源：/Users/51pwn/MyWork/site-links/links.json
+ * 模板　：/Users/51pwn/MyWork/site-links/footer.template.js
+ * 重新生成：python3 /Users/51pwn/MyWork/site-links/sync.py
  *
- * 生成时间：2026-12-17 22:31:30　版本：20261127b　站点：aiTag01
+ * 生成时间：2026-12-27 14:45:18　版本：20261227a　站点：aiTag01
  */
 (function () {
   var CFG = {
@@ -73,7 +73,7 @@
     ],
     "extras": [
       {
-        "label": "git",
+        "label": "GitHub",
         "href": "https://github.com/hktalent/aiTag01",
         "external": true
       }
