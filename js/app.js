@@ -231,6 +231,80 @@
     markSelected();
   }
 
+  /* ---------------- 颜色色块：配色·色彩（mjcolor）分类前的小方块 ---------------- */
+
+  var COLOR_BASE = {
+    "white": "#ffffff", "gray": "#9aa0a6", "black": "#1c1d21", "brown": "#8b5a2b",
+    "maroon": "#7b1d2b", "red": "#e53935", "scarlet": "#d32f2f", "orange": "#f57c00",
+    "yellow": "#fdd835", "lime": "#9ccc65", "olive-green": "#6b8e23", "green": "#2e9e4f",
+    "cyan": "#00acc1", "aqua": "#26c6da", "blue": "#1e88e5", "purple": "#8e24aa",
+    "magenta": "#d81b60", "pink": "#f48fb1"
+  };
+  var COLOR_DIRECT = {
+    "white": "#ffffff", "light-gray": "#c3c9d1", "dark-gray": "#5c6470",
+    "scarlet": "#d32f2f", "olive-green": "#6b8e23", "aqua": "#26c6da"
+  };
+  var COLOR_EXTRA = {
+    "Spectrum": "linear-gradient(90deg,#e53935,#f57c00,#fdd835,#43a047,#1e88e5,#8e24aa)",
+    "Color Wheel": "conic-gradient(#e53935,#f57c00,#fdd835,#43a047,#00acc1,#1e88e5,#8e24aa,#e53935)",
+    "Variegated": "linear-gradient(135deg,#e53935 0 25%,#fdd835 25% 50%,#43a047 50% 75%,#1e88e5 75% 100%)"
+  };
+  var COLOR_TAG_SET = null;
+
+  function hexToHsl(hex) {
+    var r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
+    var mx = Math.max(r, g, b), mn = Math.min(r, g, b), h = 0, s = 0, l = (mx + mn) / 2;
+    if (mx !== mn) {
+      var d = mx - mn;
+      s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+      if (mx === r) h = (g - b) / d + (g < b ? 6 : 0);
+      else if (mx === g) h = (b - r) / d + 2;
+      else h = (r - g) / d + 4;
+      h *= 60;
+    }
+    return [h, s * 100, l * 100];
+  }
+  function hslToHex(h, s, l) {
+    h = ((h % 360) + 360) % 360; s = Math.max(0, Math.min(100, s)) / 100; l = Math.max(0, Math.min(100, l)) / 100;
+    var c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs(((h / 60) % 2) - 1)), m = l - c / 2;
+    var rgb = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x];
+    return "#" + rgb.map(function (v) { var n = Math.round((v + m) * 255); return (n < 16 ? "0" : "") + n.toString(16); }).join("");
+  }
+
+  /** 返回标签对应的色块背景（十六进制或渐变），非颜色标签返回空串 */
+  function colorSwatch(en) {
+    if (COLOR_EXTRA[en]) return COLOR_EXTRA[en];
+    var key = String(en || "").toLowerCase();
+    if (COLOR_DIRECT[key]) return COLOR_DIRECT[key];
+    var m = /^(dark|light|vivid)-(.+)$/.exec(key);
+    if (!m) return "";
+    var base = COLOR_BASE[m[2]];
+    if (!base) return "";
+    var hsl = hexToHsl(base), h = hsl[0], s = hsl[1], l = hsl[2];
+    if (m[1] === "dark") { s = Math.min(100, s * 1.05); l = Math.max(6, l * 0.42); }
+    else if (m[1] === "light") { l = l + (100 - l) * 0.55; s = s * 0.9; }
+    else { s = Math.max(s, 88); l = Math.min(58, Math.max(46, l)); }
+    return hslToHex(h, s, l);
+  }
+
+  function isColorCategoryTag(en) {
+    if (!COLOR_TAG_SET) {
+      COLOR_TAG_SET = {};
+      CATS.forEach(function (c) {
+        if (c.id !== "mjcolor") return;
+        c.groups.forEach(function (g) { g.tags.forEach(function (t) { COLOR_TAG_SET[t.en] = 1; }); });
+      });
+    }
+    return !!COLOR_TAG_SET[en];
+  }
+
+  function swatchHtml(en) {
+    if (!isColorCategoryTag(en)) return "";
+    var bg = colorSwatch(en);
+    if (!bg) return "";
+    return '<span class="swatch" style="background:' + bg + '" aria-hidden="true"></span>';
+  }
+
   var ON_MAP = {};
   function tagHtml(t, catName) {
     var cls = "tag";
@@ -244,7 +318,7 @@
     if (!state.settings.en) en = "";
     return '<button class="' + cls + '" data-en="' + esc(t.en) + '" data-zh="' + esc(t.zh || "") +
       '"' + (t.neg ? ' data-neg="1"' : "") + (t.insert ? ' data-insert="1"' : "") +
-      ' title="' + esc(t.en + (t.zh ? " · " + t.zh : "")) + '">' + en + zh + badge + cat + "</button>";
+      ' title="' + esc(t.en + (t.zh ? " · " + t.zh : "")) + '">' + swatchHtml(t.en) + en + zh + badge + cat + "</button>";
   }
 
   function markSelected() {
