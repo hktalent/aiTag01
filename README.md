@@ -9,6 +9,7 @@
 > Chinese docs: [README.zh-CN.md](README.zh-CN.md) · Live demo: [https://aitag.51pwn.com/](https://aitag.51pwn.com/)
 
 ---
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1053d6df-6c1f-409a-9384-42b28a6b3570" />
 
 ## What it is
 
